@@ -21,7 +21,7 @@ The cBioPortal requires a MySQL database in place.  We provided a cBioPortal dat
 
 The cBioPortal requires a running Apache Tomcat.  More information can be found on the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page.
 
-## 3. [Configure cBioPortal Software](configure-cbioportal-software)
+## [3. Configure cBioPortal Software](configure-cbioportal-software)
 
 The cBioPortal software requires some configuration prior to use.  This entails setting up the proper environment variables and making changes to various property files.  See the [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration) wiki page for more information on how to properly configure the software.
 
