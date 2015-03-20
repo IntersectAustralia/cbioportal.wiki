@@ -1,6 +1,6 @@
 * [Introduction][1]
 * [Formats][2]
-    * [Cancer Study](#ff-cancer-study)
+    * [Cancer Study](#cancer-study)
     * [Discrete Copy Number Data][4]
     * [Log2 Copy Number Data][5]
     * [Segmented Data][6]
@@ -20,7 +20,7 @@
 
 # Formats
 
-## [Cancer Study](Cancer Study)
+## [Cancer Study](ff-cancer-study)
 
 For each cancer study to be importer by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
 
