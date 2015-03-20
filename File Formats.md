@@ -22,7 +22,7 @@
 
 ## Cancer Study
 
-For each cancer study to be importer by the [Importer Tool](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
+For each cancer study to be importer by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
 
 * ***cancer_type.txt***: This file contains a single record describing the cancer study's cancer type.  This file is necessary if the cancer type does not already exist in the type_of_cancer database table.  The file is comprised of the following columns in the order specified:
     1. ***type_of_cancer***: The cancer type abbreviation, e.g., "brca".
@@ -169,7 +169,7 @@ An expression data file is a two dimensional matrix with a gene per row and a sa
 2. ***Entrez_Gene_Id***: A [Entrez Gene](http://www.ncbi.nlm.nih.gov/gene) identifier.
 3. A real number for each sample id (column) in the dataset.
 
-For mRNA and microRNA expression data, we typically compute the relative expression of an individual gene and tumor to the gene's expression distribution in a reference population. That reference population is either all tumors that are diploid for the gene in question, or, when available, normal adjacent tissue. The returned value indicates the number of standard deviations away from the mean of expression in the reference population (Z-score). This measure is useful to determine whether a gene is up- or down-regulated relative to the normal samples or all other tumor samples.  **Note, the importer tool can create normalized (z-score) expression data on your behalf.  Please visit the [Importer Tool](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Importer%20Tool) wiki page for more information.**
+For mRNA and microRNA expression data, we typically compute the relative expression of an individual gene and tumor to the gene's expression distribution in a reference population. That reference population is either all tumors that are diploid for the gene in question, or, when available, normal adjacent tissue. The returned value indicates the number of standard deviations away from the mean of expression in the reference population (Z-score). This measure is useful to determine whether a gene is up- or down-regulated relative to the normal samples or all other tumor samples.  **Note, the importer tool can create normalized (z-score) expression data on your behalf.  Please visit the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page for more information.**
 
 An example data file which includes the required column header would look like:
 ```
@@ -246,9 +246,9 @@ An example MAF ([MAF_example.txt](https://bitbucket.org/cbio_mskcc/cbioportal.or
 35. ***n_alt_count (Optional)***: Variant allele count (normal).
 36. ***n_ref_count (Optional)***: Reference allele count (normal).
 
-*** Mutation data that you find on cBioPortal.org comes from MAF files that have been enriched with information from external services including [mutationassessor.org](http://mutationassessor.org/) and [Oncotator](http://www.broadinstitute.org/oncotator/).  We have provided a snapshot of our annotation database which can be used via our [Importer Tool](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your own mutation data files with this additional information.***
+*** Mutation data that you find on cBioPortal.org comes from MAF files that have been enriched with information from external services including [mutationassessor.org](http://mutationassessor.org/) and [Oncotator](http://www.broadinstitute.org/oncotator/).  We have provided a snapshot of our annotation database which can be used via our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your own mutation data files with this additional information.***
 
-*** If your mutation data files are based on build 36 (hg18) human reference sequence, you will need to download the UCSC liftover tool and associated chain file. See the [System Requirements](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/System%20Requirements) wiki page for more information. ***
+*** If your mutation data files are based on build 36 (hg18) human reference sequence, you will need to download the UCSC liftover tool and associated chain file. See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page for more information. ***
 
 The mutation metadata file should contain the following fields:
 
