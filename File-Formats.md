@@ -20,7 +20,7 @@
 
 # Formats
 
-## [ff (cancer-study)](Cancer Study)
+## [Cancer Study](Cancer Study)
 
 For each cancer study to be importer by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
 
