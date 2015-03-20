@@ -36,7 +36,7 @@ Example usage:
 $JAVA_HOME/bin/java -cp "*" org.mskcc.cbio.importer.PortalImporterTool -v /path/to/cancerstudy
 ```
 
-## [Import (i)](import)
+## [Import](import)
 
 This command imports cancer study data.  Cancer study data should conform to the file formats as described on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page. Like the validate command, this command takes a directory argument which specifies where the cancer study data resides.  It will traverse all subdirectories specified by the cancer study directory looking for cancer studies to import.  For each cancer study it finds, it will validate the study, then import the study.  Depending on the setting of the skip & force options, the tool may prompt a user before replacing an existing cancer study.  The following arguments are supported:
 
@@ -50,7 +50,7 @@ Example usage:
 $JAVA_HOME/bin/java -cp "*" org.mskcc.cbio.importer.PortalImporterTool -i /path/to/cancerstudy:t:f
 ```
 
-## [Annotation (a)](annotation)
+## [Annotation](annotation)
 
 This command enriches a mutation data file (MAF) with annotations from the [mutationassessor.org](http://mutationassessor.org/) and [Oncotator](http://www.broadinstitute.org/oncotator/) services.  This command takes an input filename and optional output filename as arguments.  If the output filename is not given, the input filename with  a ".annotated" suffix will be created.  The following arguments are supported:
 
@@ -64,7 +64,7 @@ $JAVA_HOME/bin/java -cp "*" org.mskcc.cbio.importer.PortalImporterTool -a ./MAF_
 ```
 *** Note, this command will not work properly if canonical paths are not used.  That is, the use of a tilde '~' within the file path will cause problems.  Additionally, this command will only work if you have downloaded and properly installed our annotation database.  See the [Database Setup](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup) wiki page for more information. ***
 
-## [Normalize (n)](normalize)
+## [Normalize](normalize)
 
 Given copy number data and expression data that conform to the file formats as described on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page, this command will generate a file consisting of normalized (z-score) expression values.
 
@@ -89,7 +89,7 @@ $JAVA_HOME/bin/java -cp "*" org.mskcc.cbio.importer.PortalImporterTool -n ./data
 
 where "-11" is the suffix used by normal sample TCGA barcodes.
 
-## [Remove Cancer Study (d)](remove-cancer-study)
+## [Remove Cancer Study](remove-cancer-study)
 
 This commands removes the given cancer study from the database.  The following arguments are supported:
 
