@@ -24,7 +24,7 @@ $JAVA_HOME/bin/java -cp "*" org.mskcc.cbio.importer.PortalImporterTool
 
 The following commands are recognized by the portal importer tool:
 
-## [Validate (v)](validate)
+## [Validate](validate)
 
 This commands validates cancer study data.  Cancer study data should conform to the file formats as described on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  The validation is restricted to the metadata files. This command takes a directory argument which specifies where the cancer study data resides.  The directory may contain sub-directories of cancer study data.  The following arguments are supported:
 
