@@ -9,7 +9,7 @@
     * [Fusion Data](#fusion-data)
     * [Methylation Data](#methylation-data)
     * [RPPA Data](#rppa-data)
-    * [Clinical Data](#clinical_data)
+    * [Clinical Data](#clinical-data)
     * [Case Lists](#case-lists)
 
 # [Introduction](introduction)
