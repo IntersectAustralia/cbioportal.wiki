@@ -1,7 +1,5 @@
 * [Introduction](#introduction)
 * [Environment Variables](#environment-variables)
-    * [CATALINA_HOME](#catalina-home)
-    * [PORTAL_HOME](#portal-home)
 * [Portal Properties](#portal-properties)
     * [Database Settings](#database-settings)
     * [Segment File URL](#segment-file-url)
@@ -20,7 +18,7 @@ This page describes environment variables and property files that need to be pre
 
 The following environment variable is referenced in this document and is required for successful portal setup:
 
-* [CATALINA_HOME: points to the home directory of your Apache Tomcat installation.](cataline-home)
+* CATALINA_HOME: points to the home directory of your Apache Tomcat installation.
 
 To make it available to your bash shell, run the export command from a bash shell. For example: 
 ```
@@ -28,7 +26,7 @@ To make it available to your bash shell, run the export command from a bash shel
     export CATALINA_HOME=/path/to/tomcat
 ```
 
-* [PORTAL_HOME: points to a directory which contains the following portal configuration files:](portal-home)
+* PORTAL_HOME: points to a directory which contains the following portal configuration files:
     * portal.properties (here is an example [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-portal-properties) file)
     * log4j.properties (here is an example [log4j.properties](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-log4j-properties) file) 
 
