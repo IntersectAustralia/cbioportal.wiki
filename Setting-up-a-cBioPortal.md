@@ -1,11 +1,11 @@
 * [Introduction](#introduction)
 * [Steps](#steps)
-    * [A. Database Setup](#database-setup)
-    * [2. Apache Tomcat Setup](#apache-tomcat-setup)
-    * [3. Configure cBioPortal Software](#configure-cbioportal-software)
-    * [4. Import Cancer Study Data](#import-cancer-study-data)
-    * [5. Deploy WAR](#deploy-war)
-    * [6. Troubleshooting](#troubleshooting)
+    * [Database Setup](#database-setup)
+    * [Apache Tomcat Setup](#apache-tomcat-setup)
+    * [Configure cBioPortal Software](#configure-cbioportal-software)
+    * [Import Cancer Study Data](#import-cancer-study-data)
+    * [Deploy WAR](#deploy-war)
+    * [Troubleshooting](#troubleshooting)
 
 # [Introduction](introduction)
 
@@ -13,25 +13,25 @@ This page describes all the steps necessary for setting up and deploying a local
 
 # [Steps](steps)
 
-## [A. Database Setup](database-setup)
+## [Database Setup](database-setup)
 
 The cBioPortal requires a MySQL database in place.  We provided a cBioPortal database dump for seeding a local database.  More information can be found on the [Database Setup](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup) wiki page.
 
-## [2. Setup Apache Tomcat](apache-tomcat-setup)
+## [Setup Apache Tomcat](apache-tomcat-setup)
 
 The cBioPortal requires a running Apache Tomcat.  More information can be found on the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page.
 
-## [3. Configure cBioPortal Software](configure-cbioportal-software)
+## [Configure cBioPortal Software](configure-cbioportal-software)
 
 The cBioPortal software requires some configuration prior to use.  This entails setting up the proper environment variables and making changes to various property files.  See the [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration) wiki page for more information on how to properly configure the software.
 
-## [4. Import Cancer Study Data](import-cancer-study-data)
+## [Import Cancer Study Data](import-cancer-study-data)
 
 Private cancer study data can be installed into the cBioPortal database. Cancer study data needs to conform to specific formats describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  After the cancer study data is properly formatted, it can be imported using the provided importer tool.  See the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page to learn how to use the importer tool.  Note - we have provided an [example dataset](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/brca-example-study.tar.gz) for use as reference when creating data files.
 
 ***Note: The cbioportal.war file needs to be (re)deployed each time a database update occurs.***
 
-## [5. Deploy WAR](deploy-war)
+## [Deploy WAR](deploy-war)
 
 A tomcat server is usually started by running the following command:
 
@@ -51,7 +51,7 @@ After doing this, you can look in the tomcat log file ($CATALINA_HOME/logs/catal
 
 Note, if you are using precompiled binaries found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads) page, and you intend to run an instance of the portal that supports password authentication, please download the cbioportal-password-protected.war file and rename that to cbioportal.war before deployment.  See the [Web application ARchive](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-web-application-archive) section on the Download page for more information.
 
-## [6. Troubleshooting](troubleshooting)
+## [Troubleshooting](troubleshooting)
 
 After a successful installation if one browses the website they will get an error msg:
 **Oops! An error occurred while trying to connect to the database.**
