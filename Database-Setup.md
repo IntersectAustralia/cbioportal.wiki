@@ -12,11 +12,11 @@
 
 This page describes the steps necessary to setup the cBioPortal database.
 
-# Download and Install MySQL
+# [Download and Install MySQL](download-and-install-mysql)
 
 Download and install MySQL (and respective JDBC driver) for your platform.  See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#markdown-header-mysql) wiki page for more information.
 
-# Create a Database and User
+# [Create a Database and User](create-a-database-and-user)
 
 Connect to mysql as root (or any other user with admin privleges and create the database and user that will access the database:
 
