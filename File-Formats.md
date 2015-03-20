@@ -1,18 +1,18 @@
-* [Introduction][1]
-* [Formats][2]
+* [Introduction](#introduction)
+* [Formats](#formats)
     * [Cancer Study](#cancer-study)
-    * [Discrete Copy Number Data][4]
-    * [Log2 Copy Number Data][5]
-    * [Segmented Data][6]
-    * [Expression Data][7]
-    * [Mutation Data][8]
-    * [Fusion Data][9]
-    * [Methylation Data][10]
-    * [RPPA Data][11]
-    * [Clinical Data][12]
-    * [Case Lists][13]
+    * [Discrete Copy Number Data](#discrete-copy-number-data)
+    * [Log2 Copy Number Data](#log2-copy-number-data)
+    * [Segmented Data](#segmented-data)
+    * [Expression Data](#expression-data)
+    * [Mutation Data](#mutation-data)
+    * [Fusion Data](#fusion-data)
+    * [Methylation Data](#methylation-data)
+    * [RPPA Data](#rppa-data)
+    * [Clinical Data](#clinical_data)
+    * [Case Lists](#case-lists)
 
-# Introduction
+# [Introduction](introduction)
 
 **This page describes the file formats that cancer study data should assume in order to be successfully imported into the database.  Unless otherwise noted, all data files are in tabular-TSV (tab separated value) format and have an associated metadata file which is in a multiline record format.  The metadata and data files should follow the same naming convention and end with a ".txt" extension.  For example, if the data file is called data_CNA.txt, there should be a respective meta_CNA.txt file within the same directory.  We have provided an [example dataset](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/brca-example-study.tar.gz) for use as reference when creating data files.**
 
