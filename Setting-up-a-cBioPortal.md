@@ -1,6 +1,6 @@
 * [Introduction](#introduction)
 * [Steps](#steps)
-    * [Database Setup](#database-setup)
+    * [A. Database Setup](#database-setup)
     * [2. Apache Tomcat Setup](#apache-tomcat-setup)
     * [3. Configure cBioPortal Software](#configure-cbioportal-software)
     * [4. Import Cancer Study Data](#import-cancer-study-data)
@@ -13,7 +13,7 @@ This page describes all the steps necessary for setting up and deploying a local
 
 # [Steps](steps)
 
-## [Database Setup](database-setup)
+## [A. Database Setup](database-setup)
 
 The cBioPortal requires a MySQL database in place.  We provided a cBioPortal database dump for seeding a local database.  More information can be found on the [Database Setup](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup) wiki page.
 
