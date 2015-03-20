@@ -1,11 +1,11 @@
 * [Introduction](introduction)
 * [Steps](steps)
-    * [1. Database Setup](database-setup)
-    * [2. Apache Tomcat Setup](apache-tomcat-setup)
-    * [3. Configure cBioPortal Software](configure-cbioportal-software)
-    * [4. Import Cancer Study Data](import-cancer-study-data)
-    * [5. Deploy WAR](deploy-war)
-    * [6. Troubleshooting](deploy-war)
+    * [1. Database Setup](#database-setup)
+    * [2. Apache Tomcat Setup](#apache-tomcat-setup)
+    * [3. Configure cBioPortal Software](#configure-cbioportal-software)
+    * [4. Import Cancer Study Data](#import-cancer-study-data)
+    * [5. Deploy WAR](#deploy-war)
+    * [6. Troubleshooting](#deploy-war)
 
 # [Introduction](introduction)
 

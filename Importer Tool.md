@@ -1,10 +1,10 @@
-* [Introduction](introduction)
-* [Importer Tool](importer-tool)
-    * [Validate](validate)
-    * [Import](import)
-    * [Annotation](annotation)
-    * [Normalize](normalize)
-    * [Remove Cancer Study](remove-cancer-study)
+* [Introduction](#introduction)
+* [Importer Tool](#importer-tool)
+    * [Validate](#validate)
+    * [Import](#import)
+    * [Annotation](#annotation)
+    * [Normalize](#normalize)
+    * [Remove Cancer Study](#remove-cancer-study)
 
 # [Introduction](introduction)
 

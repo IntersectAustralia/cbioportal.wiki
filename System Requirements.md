@@ -1,9 +1,9 @@
-* [Introduction](introduction)
-* [Hardware](hardware)
-* [MySQL](mysql)
-* [Apache Tomcat](apache-tomcat)
-* [Java](java)
-* [UCSC liftover](ucsc-liftover)
+* [Introduction](#introduction)
+* [Hardware](#hardware)
+* [MySQL](#mysql)
+* [Apache Tomcat](#apache-tomcat)
+* [Java](#java)
+* [UCSC liftover](#ucsc-liftover)
 
 # [Introduction](introduction)
 
