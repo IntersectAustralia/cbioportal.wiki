@@ -1,5 +1,5 @@
-* [Introduction](introduction)
-* [Steps](steps)
+* [Introduction](#introduction)
+* [Steps](#steps)
     * [1. Database Setup](#database-setup)
     * [2. Apache Tomcat Setup](#apache-tomcat-setup)
     * [3. Configure cBioPortal Software](#configure-cbioportal-software)
