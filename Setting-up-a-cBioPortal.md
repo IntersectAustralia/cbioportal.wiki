@@ -5,7 +5,7 @@
     * [3. Configure cBioPortal Software](#configure-cbioportal-software)
     * [4. Import Cancer Study Data](#import-cancer-study-data)
     * [5. Deploy WAR](#deploy-war)
-    * [6. Troubleshooting](#deploy-war)
+    * [6. Troubleshooting](#troubleshooting)
 
 # [Introduction](introduction)
 
@@ -51,7 +51,7 @@ After doing this, you can look in the tomcat log file ($CATALINA_HOME/logs/catal
 
 Note, if you are using precompiled binaries found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads) page, and you intend to run an instance of the portal that supports password authentication, please download the cbioportal-password-protected.war file and rename that to cbioportal.war before deployment.  See the [Web application ARchive](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-web-application-archive) section on the Download page for more information.
 
-## [6. Troubleshooting](trouble-shooting)
+## [6. Troubleshooting](troubleshooting)
 
 After a successful installation if one browses the website they will get an error msg:
 **Oops! An error occurred while trying to connect to the database.**
