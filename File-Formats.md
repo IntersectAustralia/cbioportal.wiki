@@ -1,6 +1,6 @@
 * [Introduction][1]
 * [Formats][2]
-    * [Cancer Study][3]
+    * [Cancer Study](#ff-cancer-study)
     * [Discrete Copy Number Data][4]
     * [Log2 Copy Number Data][5]
     * [Segmented Data][6]
@@ -20,7 +20,7 @@
 
 # Formats
 
-## Cancer Study
+## [ff (cancer-study)](Cancer Study)
 
 For each cancer study to be importer by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
 
@@ -468,17 +468,3 @@ In order for sample counts to propagate to the data sets widget on the home page
 * ***Methylation (HM27)***: "_methylation_hm27" e.g. "brca_tcga_pub_methylation_hm27".
 * ***RPPA***: "_rppa" e.g. "brca_tcga_pub_rppa".
 * ***Complete***: "_3way_complete" e.g. "brca_tcga_pub_3way_complete", (mRNA, CNA, & sequencing). 
-
-[1]: File%20Formats#markdown-header-introduction
-[2]: File%20Formats#markdown-header-formats
-[3]: File%20Formats#markdown-header-cancer-study
-[4]: File%20Formats#markdown-header-discrete-copy-number-data
-[5]: File%20Formats#markdown-header-log2-copy-number-data
-[6]: File%20Formats#markdown-header-segmented-data
-[7]: File%20Formats#markdown-header-expression-data
-[8]: File%20Formats#markdown-header-mutation-data
-[9]: File%20Formats#markdown-header-fusion-data
-[10]: File%20Formats#markdown-header-methylation-data
-[11]: File%20Formats#markdown-header-rppa-data
-[12]: File%20Formats#markdown-header-clinical-data
-[13]: File%20Formats#markdown-header-case-lists
