@@ -1,22 +1,22 @@
-* [Introduction][1]
-* [Environment Variables][2]
-    * [CATALINA_HOME][3]
-    * [PORTAL_HOME][4]
-* [Portal Properties][5]
-    * [Database Settings][6]
-    * [Segment File URL][7]
-    * [UCSC liftover][8]
-    * [Bitly API Username and Key][9]
-    * [Google Analytics][10]
-    * [Password Authentication][11]
-* [Logging Properties][12]
-* [Apache Tomcat][13]
+* [Introduction](introduction)
+* [Environment Variables](environment-variables)
+    * [CATALINA_HOME](catalina-home)
+    * [PORTAL_HOME](portal-home)
+* [Portal Properties](portal-properties)
+    * [Database Settings](database-settings)
+    * [Segment File URL](segment-file-url)
+    * [UCSC liftover](ucsc-liftover)
+    * [Bitly API Username and Key](bitly)
+    * [Google Analytics](google-analytics)
+    * [Password Authentication](password-authentication)
+* [Logging Properties](logging-properties)
+* [Apache Tomcat](apache-tomcat)
 
-# Introduction
+# [Introduction](introduction)
 
 This page describes environment variables and property files that need to be present in order for the cBioPortal software to function properly.
 
-# Environment Variables
+# [Environment Variables](environment-variables)
 
 The following environment variable is referenced in this document and is required for successful portal setup:
 
@@ -38,11 +38,11 @@ To make it available to your bash shell, run the export command from a bash shel
     export PORTAL_HOME=/path/to/properties
 ```
 
-# Portal Properties
+# [Portal Properties](portal-properties)
 
 $PORTAL_HOME/portal.properties needs to be updated:
 
-### Database Settings (credentials and location to your local database):
+### [Database Settings (credentials and location to your local database):](database-settings)
 
 ```
 db.user=
@@ -64,7 +64,7 @@ annotate.db.host=
 annotate.db.name=
 ```
 
-### Segment File URL:
+### [Segment File URL:](segment-file-url)
 
 This is a root URL to where segment files can be found.  This is used when you want to provide segment file viewing via external tools such as [IGV](http://www.broadinstitute.org/igv/).
 
@@ -72,7 +72,7 @@ This is a root URL to where segment files can be found.  This is used when you w
 segfile.url=
 ```
 
-### UCSC liftover
+### [UCSC liftover](ucsc-liftover)
 
 If you plan to use our [importer tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) and your data files are based on build 36 (hg18) human reference sequence, you will need to download the [UCSC liftover tool](http://genome.ucsc.edu/cgi-bin/hgLiftOver) and associated [chain file](http://hgdownload.cse.ucsc.edu/goldenPath/hg18/liftOver/hg18ToHg19.over.chain.gz) and set the proper path to these resources:
 
@@ -81,7 +81,7 @@ liftover_binary=
 liftover_chain_file=
 ```
 
-### Bitly API Username and Key
+### [Bitly API Username and Key](bitly)
 
 The following properties are used to provide shortened bookmarks to the cBioPortal:
 
@@ -90,14 +90,14 @@ bitly.user=
 bitly.api_key=
 ```
 
-### Google Analytics
+### [Google Analytics](google-analytics)
 
 If you so desire, the following property is used to track your site's usage via google analytics.
 ```
 google_analytics_profile_id
 ```
 
-### Password Authentication
+### [Password Authentication](password-authentication)
 
 The portal supports password authentication via Google+.  To active password authentication, then the following properties are required:
 ```
@@ -132,7 +132,7 @@ This instructs the Spring Security framework to also initialize the authenticati
 4. finally, re-zip the war-file. (or instruct your archive-manager to "update" the original archive with your changes)
 
 
-# Logging Properties
+# [Logging Properties](logging-properties)
 
 If logging is desired, $PORTAL_HOME/log4j.properties needs to be updated with the proper log file location:
 
@@ -141,7 +141,7 @@ log4j.appender.a.rollingPolicy.FileNamePattern=/path/to/log/file.log.%d.gz
 log4j.appender.a.File=/path/to/log/file.log
 ```
 
-# Apache Tomcat
+# [Apache Tomcat](apache-tomcat)
 
 * The PORTAL_HOME environment variable described above needs to be available to the cbioportal.war file which runs within the Tomcat server.  To make it available to Tomcat, edit your Tomcat startup file (typically $CATALINA_HOME/bin/catalina.sh) and add the following line anywhere within this file (we typically add it near the JAVA_OPTS statements):
 
@@ -171,17 +171,3 @@ log4j.appender.a.File=/path/to/log/file.log
 More information on configuring Apache Tomcat connection pooling can be found [here](http://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html).
 
 ****We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.****
-
-[1]: Software%20Configuration#markdown-header-introduction
-[2]: Software%20Configuration#markdown-header-environment-variables
-[3]: Software%20Configuration#markdown-header-environment-variables
-[4]: Software%20Configuration#markdown-header-environment-variables
-[5]: Software%20Configuration#markdown-header-portal-properties
-[6]: Software%20Configuration#markdown-header-portal-properties
-[7]: Software%20Configuration#markdown-header-portal-properties
-[8]: Software%20Configuration#markdown-header-portal-properties
-[9]: Software%20Configuration#markdown-header-portal-properties
-[10]: Software%20Configuration#markdown-header-portal-properties
-[11]: Software%20Configuration#markdown-header-portal-properties
-[12]: Software%20Configuration#markdown-header-logging-properties
-[13]: Software%20Configuration#markdown-header-apache-tomcat

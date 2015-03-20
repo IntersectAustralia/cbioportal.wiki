@@ -1,14 +1,14 @@
-* [Introduction][1]
-* [Download and Install MySQL][2]
-* [Create a Database and User][3]
-* [Download the cBioPortal Database][4]
-* [Import the cBioPortal Database][5]
-* [Password Authentication][6]
-* [Download the Annotation Database][7]
-* [Import the Annotation Database][8]
-* [Drug-target and Clinical Trial Data Sets][9]
+* [Introduction](introduction)
+* [Download and Install MySQL](download-and-install-mysql)
+* [Create a Database and User](create-a-database-and-user)
+* [Download the cBioPortal Database](download-the-cbioportal-database)
+* [Import the cBioPortal Database](import-the-cbioportal-database)
+* [Password Authentication](password-authentication)
+* [Download the Annotation Database](download-the-annotation-database)
+* [Import the Annotation Database](import-the-annotation-database)
+* [Drug-target and Clinical Trial Data Sets](drug-target-and-clinical-trial-data-sets)
 
-# Introduction
+# [Introduction](introduction)
 
 This page describes the steps necessary to setup the cBioPortal database.
 
@@ -46,7 +46,7 @@ Query OK, 0 rows affected (0.00 sec)
 mysql> flush privileges; Query OK, 0 rows affected (0.06 sec)
 ```
 
-# Download the cBioPortal Database
+# [Download the cBioPortal Database](download-the-cbioportal-database)
 
 A cBioPortal seed database can be found here:
 
@@ -59,7 +59,7 @@ After download, this file can be unzipped by entering the following command:
 gunzip cbioportal-seed.sql.gz
 ```
 
-# Import the cBioPortal Database
+# [Import the cBioPortal Database](import-the-cbioportal-database)
 
 ```
 #!shell
@@ -67,7 +67,7 @@ gunzip cbioportal-seed.sql.gz
 user@host$ mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
 ```
 
-# Password Authentication
+# [Password Authentication](password-authentication)
 
 This step is only required if you intend on running an instance of the portal that supports password authentication.
 
@@ -143,7 +143,7 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 ```
 
 
-# Download the Annotation Database
+# [Download the Annotation Database](download-the-annotation-database)
 
 This is an optional step.
 
@@ -186,7 +186,7 @@ Query OK, 0 rows affected (0.00 sec)
 mysql> flush privileges; Query OK, 0 rows affected (0.06 sec)
 ```
 
-# Import the Annotation Database
+# [Import the Annotation Database](import-the-annotation-database)
 
 This is an optional step.
 
@@ -196,16 +196,5 @@ This is an optional step.
 user@host$ mysql --user=cbioportal_user --password=somepassword annotation < annotation.sql
 ```
 
-# Drug-target and Clinical Trial Data
+# [Drug-target and Clinical Trial Data](drug-target-and-clinical-trial-data)
 Due to data provider specific restrictions on data re-distribution, the database setup, as outlined above, will lack some of the drug-gene relationships from specific data-resources and also the whole clinical trial information. If you would like to obtain the complete the data sets from these resources, we encourage you to take advantage of [PiHelper](http://bitbucket.org/armish/pihelper) for aggregating drug-target associations and [NCI's Data Dissemination Program](http://www.cancer.gov/cancertopics/pdq/cancerdatabase), PDQ, for clinical trials data; and use the corresponding data importers, `importPiHelperData.sh` and `importClinicalTrialData.pl`, that are distributed as part of cBioPortal.
-
-
-[1]: Database%20Setup#markdown-header-introduction
-[2]: Database%20Setup#markdown-header-download-and-install-mysql
-[3]: Database%20Setup#markdown-header-create-a-database-and-user
-[4]: Database%20Setup#markdown-header-download-the-cbioportal-database
-[5]: Database%20Setup#markdown-header-import-the-cbioportal-database
-[6]: Database%20Setup#markdown-header-password-authentication
-[7]: Database%20Setup#markdown-header-download-the-annotation-database
-[8]: Database%20Setup#markdown-header-import-the-annotation-database
-[9]: Database%20Setup#markdown-header-drug-target-and-clinical-trial-data
