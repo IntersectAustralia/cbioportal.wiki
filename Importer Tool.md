@@ -8,7 +8,7 @@
 
 # Introduction
 
-This page describes how to use the cBioPortal importer tool.  It assumes that the cbioPortal software has been properly [configured](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration) and that a cBioPortal [database](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Database%20Setup) exists.
+This page describes how to use the cBioPortal importer tool.  It assumes that the cbioPortal software has been properly [configured](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration) and that a cBioPortal [database](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup) exists.
 
 # Importer Tool
 

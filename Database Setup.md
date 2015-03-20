@@ -131,7 +131,7 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
 5 rows in set (0.00 sec)
 ```
-The value in the EMAIL column should be the same email address contained in the USER table.  The value in the AUTHORITY column is made of two parts.  The first part is the name of the portal instance that the right applies.  This name should also match the app.name property found in the [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration#markdown-header-portal-properties) file.  Following a colon delimiter, the second part is the [cancer_study_identifier](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/File%20Formats#markdown-header-cancer-study) of the cancer study this user has rights to access.  **The cancer_study_identifier entered in this column should be entered in capital letters**.  If the user has rights to all available cancer studies, a single entry with the keyword "ALL" is sufficient:
+The value in the EMAIL column should be the same email address contained in the USER table.  The value in the AUTHORITY column is made of two parts.  The first part is the name of the portal instance that the right applies.  This name should also match the app.name property found in the [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration#markdown-header-portal-properties) file.  Following a colon delimiter, the second part is the [cancer_study_identifier](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-cancer-study) of the cancer study this user has rights to access.  **The cancer_study_identifier entered in this column should be entered in capital letters**.  If the user has rights to all available cancer studies, a single entry with the keyword "ALL" is sufficient:
 ```
 mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
@@ -147,7 +147,7 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 
 This is an optional step.
 
-If you would like to provide additional annotations to your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) using our [Importer Tool](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Importer%20Tool), a snapshot of our annotation database needs to be downloaded and installed. The latest version of our annotation database can be found here: 
+If you would like to provide additional annotations to your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) using our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), a snapshot of our annotation database needs to be downloaded and installed. The latest version of our annotation database can be found here: 
 
 [annotation.sql.gz](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/annotation.sql.gz)
 

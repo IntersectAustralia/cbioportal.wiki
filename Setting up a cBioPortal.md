@@ -26,7 +26,7 @@ The cBioPortal software requires some configuration prior to use.  This entails 
 
 ## 4. Import Cancer Study Data
 
-Private cancer study data can be installed into the cBioPortal database. Cancer study data needs to conform to specific formats describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  After the cancer study data is properly formatted, it can be imported using the provided importer tool.  See the [Importer Tool](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Importer%20Tool) wiki page to learn how to use the importer tool.  Note - we have provided an [example dataset](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/brca-example-study.tar.gz) for use as reference when creating data files.
+Private cancer study data can be installed into the cBioPortal database. Cancer study data needs to conform to specific formats describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  After the cancer study data is properly formatted, it can be imported using the provided importer tool.  See the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page to learn how to use the importer tool.  Note - we have provided an [example dataset](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/brca-example-study.tar.gz) for use as reference when creating data files.
 
 ***Note: The cbioportal.war file needs to be (re)deployed each time a database update occurs.***
 
@@ -48,7 +48,7 @@ cp cbioportal.war $CATALINA_HOME/webapps/
 
 After doing this, you can look in the tomcat log file ($CATALINA_HOME/logs/catalina.out) to see if the portal has been proper deployed.
 
-Note, if you are using precompiled binaries found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads) page, and you intend to run an instance of the portal that supports password authentication, please download the cbioportal-password-protected.war file and rename that to cbioportal.war before deployment.  See the [Web application ARchive](https://bitbucket.org/cbio_mskcc/cbioportal.org/wiki/Downloads#markdown-header-web-application-archive) section on the Download page for more information.
+Note, if you are using precompiled binaries found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads) page, and you intend to run an instance of the portal that supports password authentication, please download the cbioportal-password-protected.war file and rename that to cbioportal.war before deployment.  See the [Web application ARchive](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-web-application-archive) section on the Download page for more information.
 
 ## 6. Trouble Shooting
 
