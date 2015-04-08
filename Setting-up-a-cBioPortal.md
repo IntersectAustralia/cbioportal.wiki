@@ -27,7 +27,7 @@ The cBioPortal software requires some configuration prior to use.  This entails 
 
 ## [Import Cancer Study Data](import-cancer-study-data)
 
-Private cancer study data can be installed into the cBioPortal database. Cancer study data needs to conform to specific formats describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  After the cancer study data is properly formatted, it can be imported using the provided importer tool.  See the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page to learn how to use the importer tool.  Note - we have provided an [example dataset](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/brca-example-study.tar.gz) for use as reference when creating data files.
+Private cancer study data can be installed into the cBioPortal database. Cancer study data needs to conform to specific formats describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  After the cancer study data is properly formatted, it can be imported using the provided importer tool.  See the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page to learn how to use the importer tool.  Note - an example dataset is available on our [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#cancer-study-example) page for use as reference when creating data files.
 
 ***Note: The cbioportal.war file needs to be (re)deployed each time a database update occurs.***
 
