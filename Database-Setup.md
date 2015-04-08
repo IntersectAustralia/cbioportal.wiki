@@ -145,7 +145,7 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 
 This is an optional step.
 
-If you would like to provide additional annotations to your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) using our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), a snapshot of our annotation database needs to be downloaded and installed. The latest version of our annotation database can be found on the [Downloads](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/annotation.sql.gz) page.
+If you would like to provide additional annotations to your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) using our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), a snapshot of our annotation database needs to be downloaded and installed. The latest version of our annotation database can be found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#annotation-database) page.
 
 After download, this file can be unzipped by entering the following command:
 
