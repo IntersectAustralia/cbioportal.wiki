@@ -9,7 +9,7 @@
 
 # [Introduction](introduction)
 
-This page describes all the steps necessary for setting up and deploying a local instance of the cBioPortal.  It is written to support those users who wish to install a local instance of the cBioPortal using the precompiled binaries available on the [Downloads](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads) page.  **At this time, we do not provide documentation or technical support for users trying to install a local instance of the cBioPortal from source.**  It assumes all the necessary system software has been properly installed.  Please see the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page for more information on required system software.
+This page describes all the steps necessary for setting up and deploying a local instance of the cBioPortal.  It is written to support those users who wish to install a local instance of the cBioPortal using the precompiled binaries available on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads) page.  **At this time, we do not provide documentation or technical support for users trying to install a local instance of the cBioPortal from source.**  It assumes all the necessary system software has been properly installed.  Please see the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page for more information on required system software.
 
 # [Steps](steps)
 
