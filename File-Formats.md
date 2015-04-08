@@ -207,7 +207,7 @@ profile_name: mRNA expression (microarray)
 
 The mutation data file follows the [Mutation Annotation Format](https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+%28MAF%29+Specification) (MAF) created as part of the [Cancer Genome Atlas](https://wiki.nci.nih.gov/display/TCGA/TCGA+Home) project.  If your mutation data is already in [VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) format (which by default most variant callers produce) you can use this  [vcf2maf](https://github.com/ckandoth/vcf2maf) converter.
 
-An example MAF ([MAF_example.txt](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/MAF_example.txt)) is available for download.  It has 32 columns + 4 columns with information on reference and variant allele counts in tumor and normal samples.  For each mutation (row) in the MAF file, the following columns (unless marked optional) are required:
+An example MAF can be found on our ([Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#maf-example)) page.  It has 32 columns + 4 columns with information on reference and variant allele counts in tumor and normal samples.  For each mutation (row) in the MAF file, the following columns (unless marked optional) are required:
 
 1. ***Hugo_Symbol***: A [HUGO](http://www.genenames.org/) gene symbol.
 2. ***Entrez_Gene_Id (Optional, but desired)***: A [Entrez Gene](http://www.ncbi.nlm.nih.gov/gene) identifier.
