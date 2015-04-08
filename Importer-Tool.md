@@ -12,7 +12,7 @@ This page describes how to use the cBioPortal importer tool.  It assumes that th
 
 # [Importer Tool](importer-tool)
 
-The importer tool is a command line java application.  Note the examples below assume that the [cbioportal-importer.jar](https://bitbucket.org/cbio_mskcc/cbioportal.org/downloads/cbioportal-importer.jar) and **JDBC driver jar** are present in the current directory.
+The importer tool is a command line java application.  Note the examples below assume that the cbioportal-importer.jar (found in [cbioportal-importer.zip]) (https://github.com/cBioPortal/cbioportal/wiki/Downloads#importer-tool) and **JDBC driver jar** are present in the current directory.
 
 A list of commands that are recognized by the importer tool can be found by running the following command:
 
