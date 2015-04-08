@@ -37,7 +37,7 @@ Note, in previous versions of the cbioportal, password authentication was suppor
 
 The importer tool is a command line java application used to validate and import cancer study data into the cBioPortal database.  For more information, visit the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-portal-importer-tool) wiki page.  The file is available for download here:
 
-[cbioportal-importer.jar](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal-importer.jar)
+[cbioportal-importer.zip](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal-importer.zip)
 
 # [Portal Properties](portal-properties)
 
