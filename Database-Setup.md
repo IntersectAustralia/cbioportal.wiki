@@ -48,9 +48,7 @@ mysql> flush privileges; Query OK, 0 rows affected (0.06 sec)
 
 # [Download the cBioPortal Database](download-the-cbioportal-database)
 
-A cBioPortal seed database can be found here:
-
-[cbioportal-seed.sql.gz](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal-seed.sql.gz)
+A cBioPortal seed database can be found on the [Downloads page](https://github.com/cBioPortal/cbioportal/wiki/Downloads#seed-database)
 
 After download, this file can be unzipped by entering the following command:
 
