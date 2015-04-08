@@ -29,7 +29,7 @@ This file is a MySQL database dump used by our [Importer Tool](https://github.co
 
 This is the cBio Portal web application in Web application ARchive (WAR) format.  This file is suitable for deployment in a Java EE container like Apache Tomcat.  For more information, see our [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#markdown-header-apache-tomcat) wiki page.  The file is available for download here:
 
-[cbioportal.war](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal.war)
+[cbioportal.zip](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal.zip)
 
 Note, in previous versions of the cbioportal, password authentication was supported in a separate archive.  This is no longer the case.  cbioportal.war supports password authentication with minor changes to the portal.properties file.  See the  [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration) wiki page for more information.
 
