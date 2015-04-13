@@ -11,7 +11,7 @@ This page describes various system software required to run the cBioPortal.
 
 # [Hardware](hardware)
 
-Hardware requirements will vary depending on the volume of users you anticipate will access your cBioPortal instance.  As a guideline, we run [cbioportal.org](http://www.cbioportal.org) on an Intel Xeon 2.60HGz/8-core processor with 64GB of RAM.  The public database consumes ~11 GB of disk space.
+Hardware requirements will vary depending on the volume of users you anticipate will access your cBioPortal instance.  As a guideline, we run [cbioportal.org](http://www.cbioportal.org) on an Intel Xeon 2.60GHz/8-core processor with 64GB of RAM.  The public database consumes ~11 GB of disk space.
 
 # [MySQL](mysql)
 
