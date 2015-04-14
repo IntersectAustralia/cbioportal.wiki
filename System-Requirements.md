@@ -24,11 +24,11 @@ As of this writing, the cBioPortal runs properly on Apache Tomcat version 6 and 
 
 # [Java](java)
 
-As of this writing, the cBioPortal can be compiled and run from Java 7.0 and above.  The software can be found and download from the [Oracle website](http://www.oracle.com/us/technologies/java/overview/index.html).
+As of this writing, the cBioPortal can be compiled and run from Java 7.0 and above.  The software can be found and download from the [Oracle] website(http://www.oracle.com/us/technologies/java/overview/index.html) website.
 
 #[Apache Maven](apache-maven)
 
-The cBioPortal source code is an [Apache Maven](https://maven.apache.org/) driven project.  The software needs to be downloaded and installed prior to building the application from source code.
+The cBioPortal source code is an [Apache Maven](https://maven.apache.org/) driven project.  The software needs to be downloaded and installed prior to building the application from source code.  It can be found on the [Apache Maven](https://maven.apache.org/download.cgi) website.
 
 # [UCSC liftover](ucsc-liftover)
 
