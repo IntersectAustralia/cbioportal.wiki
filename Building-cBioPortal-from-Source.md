@@ -20,7 +20,7 @@ Prior to building from source, a PORTAL_HOME environment variable needs to be de
 
 ## [Compiling the Code](software-configuration)
 
-AFter properly setting PORTAL_HOME and configuring your portal.properties file, you can compile the code with the following maven command:
+After properly setting PORTAL_HOME and configuring your portal.properties file, you can compile the code with the following maven command:
 
 ```
 mvn -DskipTests clean install
