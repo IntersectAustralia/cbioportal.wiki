@@ -2,6 +2,7 @@
 * [Steps](#steps)
     * [Database Setup](#database-setup)
     * [Apache Tomcat Setup](#apache-tomcat-setup)
+    * [Build cBioPortal Software](#build-cbioportal-software)
     * [Configure cBioPortal Software](#configure-cbioportal-software)
     * [Import Cancer Study Data](#import-cancer-study-data)
     * [Deploy WAR](#deploy-war)
@@ -20,6 +21,10 @@ The cBioPortal requires a MySQL database in place.  We provided a cBioPortal dat
 ## [Setup Apache Tomcat](apache-tomcat-setup)
 
 The cBioPortal requires a running Apache Tomcat.  More information can be found on the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page.
+
+## [Build cBioPortal Software](build-cbioportal-software)
+
+The cBioPortal Software consists of the cBioPortal website and cBioPortal command line importer tool.  To build these components you will need to download the source code and install Java and Maven.  See the [Building cBioPortal from Source](https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source) wiki page for more information.
 
 ## [Configure cBioPortal Software](configure-cbioportal-software)
 
