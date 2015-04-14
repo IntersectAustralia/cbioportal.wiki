@@ -49,7 +49,7 @@ db.driver=[this is the name of your JDBC driver, e.g., com.mysql.jdbc.Driver]
 db.connection_string=jdbc:mysql://localhost/
 db.tomcat_resource_name=jdbc/cbioportal
 ```
-db.tomcat_resource_name is required in order to work with the tomcat database connection pool (see below) and should have the default value jdbc/cbioportal in order to work correctly with the provide WAR file(s).
+db.tomcat_resource_name is required in order to work with the tomcat database connection pool (see below) and should have the default value jdbc/cbioportal in order to work correctly with the your WAR file.
 
 If you choose to annotate your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) with our [importer tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool), the following properties need to be updated:
 
