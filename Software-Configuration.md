@@ -36,7 +36,7 @@ To make it available to your bash shell, run the export command from a bash shel
 
 # [Portal Properties](portal-properties)
 
-$PORTAL_HOME/src/main/resources/portal.properties needs to be created.  You can use portal.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your portal property file.
+$PORTAL_HOME/src/main/resources/portal.properties needs to be created.  You can use the portal.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your portal property file.
 
 ### [Database Settings (credentials and location to your local database):](database-settings)
 
