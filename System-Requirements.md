@@ -24,7 +24,7 @@ As of this writing, the cBioPortal runs properly on Apache Tomcat version 6 and 
 
 # [Java](java)
 
-As of this writing, the cBioPortal can be compiled and run from Java 7.0 and above.  The software can be found and download from the [Oracle] website(http://www.oracle.com/us/technologies/java/overview/index.html) website.
+As of this writing, the cBioPortal can be compiled and run from Java 7.0 and above.  The software can be found and download from the [Oracle](http://www.oracle.com/us/technologies/java/overview/index.html) website.
 
 #[Apache Maven](apache-maven)
 
