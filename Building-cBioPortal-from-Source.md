@@ -26,4 +26,4 @@ AFter properly setting PORTAL_HOME and configuring your portal.properties file, 
 mvn -DskipTests clean install
 ```
 
-After this command completes, you will find a deploythis will result in 
+After this command completes, you will find a .WAR file suitable for Apache Tomcat deployment in $PORTAL_HOME/portal/target/cbioportal.war. 
