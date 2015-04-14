@@ -26,19 +26,17 @@ To make it available to your bash shell, run the export command from a bash shel
     export CATALINA_HOME=/path/to/tomcat
 ```
 
-* PORTAL_HOME: points to a directory which contains the following portal configuration files:
-    * portal.properties (here is an example [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-portal-properties) file)
-    * log4j.properties (here is an example [log4j.properties](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-log4j-properties) file) 
+* PORTAL_HOME: points to the directory to which you downloaded the source code.
 
 To make it available to your bash shell, run the export command from a bash shell. For example: 
 ```
 #!shell
-    export PORTAL_HOME=/path/to/properties
+    export PORTAL_HOME=/path/to/cbioportal
 ```
 
 # [Portal Properties](portal-properties)
 
-$PORTAL_HOME/portal.properties needs to be updated:
+$PORTAL_HOME/src/main/resources/portal.properties needs to be created.  You can use portal.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your portal property file.
 
 ### [Database Settings (credentials and location to your local database):](database-settings)
 
@@ -105,34 +103,9 @@ authorization=true
 ```
 app.name should be set to the name of the portal instance referenced in the "AUTHORITY" column of the "AUTHORITIES" table.  See the [Password Authentication](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup#markdown-header-password-authentication) section of the cBioPortal database setup for more information.
 
-To enable password authentication in the downloaded cbioportal.war from the central repo you will also need to update web.xml inside the war (the default version is hardcoded to no-authentication).
-
-To update the web.xml, 
-
-1. unzip the cbioportal.war 
-(some smarter archive-managers also support transparent editing, be sure to choose "update file inside archive" when asked)
-2. open <cbioportal-war>/WEB-INF/web.xml
-3. find the section 
-```
-#!xml
-<context-param>
-  <param-name>spring.profiles.active</param-name>
-  <param-value>jndi,false</param-value>
-</context-param>
-<context-param>
-  <param-name>spring.liveBeansView.mbeanDomain</param-name>
-  <param-value>jndi,false</param-value>
-</context-param>
-```
-And in both parameters, change "jndi,false" into "jndi,googleplus".
-This instructs the Spring Security framework to also initialize the authentication infrastructure at deploy-time.
-
-4. finally, re-zip the war-file. (or instruct your archive-manager to "update" the original archive with your changes)
-
-
 # [Logging Properties](logging-properties)
 
-If logging is desired, $PORTAL_HOME/log4j.properties needs to be updated with the proper log file location:
+If logging is desired, $PORTAL_HOME/src/main/resources/log4j.properties needs to be created with the proper log file location.  You can use log4j.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your log4j property file:
 
 ```
 log4j.appender.a.rollingPolicy.FileNamePattern=/path/to/log/file.log.%d.gz
@@ -141,14 +114,7 @@ log4j.appender.a.File=/path/to/log/file.log
 
 # [Apache Tomcat](apache-tomcat)
 
-* The PORTAL_HOME environment variable described above needs to be available to the cbioportal.war file which runs within the Tomcat server.  To make it available to Tomcat, edit your Tomcat startup file (typically $CATALINA_HOME/bin/catalina.sh) and add the following line anywhere within this file (we typically add it near the JAVA_OPTS statements):
-
-```
-#!shell
-    export PORTAL_HOME="/path/to/properties"
-```
-
-* Apache Tomcat provides the database database connection pool to the CbioPortal.  To setup a database connection pool managed by Tomcat, add the following line to $CATALINA_HOME/conf/context.xml, where USER, PASSWORD, DRIVER_NAME, LOCALHOST, and DATABASE_NAME are properties described above (note if using the MySQL Connector/J driver described below, the DRIVER_NAME would be com.mysql.jdbc.Driver) :
+* Apache Tomcat provides the database database connection pool to the cBioPortal.  To setup a database connection pool managed by Tomcat, add the following line to $CATALINA_HOME/conf/context.xml, where USER, PASSWORD, DRIVER_NAME, LOCALHOST, and DATABASE_NAME are properties described above (note if using the MySQL Connector/J driver described below, the DRIVER_NAME would be com.mysql.jdbc.Driver) :
 
 ```
 #!shell
