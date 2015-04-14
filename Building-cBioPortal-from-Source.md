@@ -1,13 +1,29 @@
 * [Introduction](#introduction)
 * [Steps](#steps)
-    * [Software Installation](#software-installation)
+    * [System Software Installation](#systems-software-installation)
+    * [Software Configuration](#software-configuration)
+    * [Compiling the Code](#software-configuration)
 
 # [Introduction](introduction)
 
-This page describes how to build both the cBioPortal website and the cBioPortal [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer-Tool).
+This page describes how to build the cBioPortal website.
 
 # [Steps](steps)
 
-## [Software Installation](software-installation)
+## [System Software Installation](system-software-installation)
 
-The cBioPortal website and importer tool are Apache Maven driven Java based software.  Both of these packages need to be installed prior to building from source code.  See our [Systems Requirements](https://github.com/cBioPortal/cbioportal/wiki/System-Requirements#java) wiki page for more information.
+The cBioPortal website is a Apache Maven driven Java based software application.  Both of these packages need to be installed prior to building from source code.  See the [Systems Requirements](https://github.com/cBioPortal/cbioportal/wiki/System-Requirements#java) wiki page for more information and where these packages can be downloaded.
+
+## [Software Configuration](software-configuration)
+
+Prior to building from source, a PORTAL_HOME environment variable needs to be defined and a portal.properties file needs to be create.  You may also want to configure logging.  See the [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software-Configuration) wiki page for more information.
+
+## [Compiling the Code](software-configuration)
+
+AFter properly setting PORTAL_HOME and configuring your portal.properties file, you can compile the code with the following maven command:
+
+```
+mvn -DskipTests clean install
+```
+
+After this command completes, you will find a deploythis will result in 
