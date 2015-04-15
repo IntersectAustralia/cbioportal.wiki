@@ -51,30 +51,12 @@ db.tomcat_resource_name=jdbc/cbioportal
 ```
 db.tomcat_resource_name is required in order to work with the tomcat database connection pool (see below) and should have the default value jdbc/cbioportal in order to work correctly with the your WAR file.
 
-If you choose to annotate your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) with our [importer tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool), the following properties need to be updated:
-
-```
-annotate.db.user=
-annotate.db.password=
-annotate.db.host=
-annotate.db.name=
-```
-
 ### [Segment File URL:](segment-file-url)
 
 This is a root URL to where segment files can be found.  This is used when you want to provide segment file viewing via external tools such as [IGV](http://www.broadinstitute.org/igv/).
 
 ```
 segfile.url=
-```
-
-### [UCSC liftover](ucsc-liftover)
-
-If you plan to use our [importer tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) and your data files are based on build 36 (hg18) human reference sequence, you will need to download the [UCSC liftover tool](http://genome.ucsc.edu/cgi-bin/hgLiftOver) and associated [chain file](http://hgdownload.cse.ucsc.edu/goldenPath/hg18/liftOver/hg18ToHg19.over.chain.gz) and set the proper path to these resources:
-
-```
-liftover_binary=
-liftover_chain_file=
 ```
 
 ### [Bitly API Username and Key](bitly)
