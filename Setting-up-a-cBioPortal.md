@@ -24,7 +24,7 @@ The cBioPortal requires a running Apache Tomcat.  More information can be found 
 
 ## [Build cBioPortal Software](build-cbioportal-software)
 
-The cBioPortal Software consists of the cBioPortal website and cBioPortal command line [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer-Tool).  To build these components you will need to download the source code and install Java and Maven.  See the [Building cBioPortal from Source](https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source) wiki page for more information.
+To build the cBioPortal Software you will need to download the source code and install Java and Maven.  See the [Building cBioPortal from Source](https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source) wiki page for more information.
 
 ## [Configure cBioPortal Software](configure-cbioportal-software)
 
