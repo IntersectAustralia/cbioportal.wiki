@@ -8,7 +8,7 @@
 
 This page describes the various files available for download.
 
-# Seed Database(seed-database)
+# [Seed Database](seed-database)
 
 This file is a MySQL database dump for seeding a new instance of the cBioPortal.  It contains all the necessary background data for a properly functioning cBioPortal website, including cancer types, gene, uniprot-mappings, drug and network data.  The file is available for download here:
 
