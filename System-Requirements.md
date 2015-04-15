@@ -4,7 +4,6 @@
 * [Apache Tomcat](#apache-tomcat)
 * [Java](#java)
 * [Apache Maven](#apache-maven)
-* [UCSC liftover](#ucsc-liftover)
 
 # [Introduction](introduction)
 
@@ -30,6 +29,3 @@ As of this writing, the cBioPortal can be compiled and run from Java 7.0 and abo
 
 The cBioPortal source code is an [Apache Maven](https://maven.apache.org/) driven project.  The software needs to be downloaded and installed prior to building the application from source code.  It can be found on the [Apache Maven](https://maven.apache.org/download.cgi) website.
 
-# [UCSC liftover](ucsc-liftover)
-
-If you plan to use our [importer tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) and your mutation data files are based on build 36 (hg18) human reference sequence, you will need to download the [UCSC liftover tool](http://genome.ucsc.edu/cgi-bin/hgLiftOver) and associated [chain file](http://hgdownload.cse.ucsc.edu/goldenPath/hg18/liftOver/hg18ToHg19.over.chain.gz).
