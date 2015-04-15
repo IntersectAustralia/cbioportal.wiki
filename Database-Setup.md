@@ -4,8 +4,6 @@
 * [Download the cBioPortal Database](#download-the-cbioportal-database)
 * [Import the cBioPortal Database](#import-the-cbioportal-database)
 * [Password Authentication](#password-authentication)
-* [Download the Annotation Database](#download-the-annotation-database)
-* [Import the Annotation Database](#import-the-annotation-database)
 * [Drug-target and Clinical Trial Data Sets](#drug-target-and-clinical-trial-data-sets)
 
 # [Introduction](introduction)
@@ -138,58 +136,6 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 | john.smith@gmail.com     | cbioportal:ALL            |  
 +--------------------------+---------------------------+
 1 rows in set (0.00 sec)
-```
-
-
-# [Download the Annotation Database](download-the-annotation-database)
-
-This is an optional step.
-
-If you would like to provide additional annotations to your [mutation data](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-mutation-data) using our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), a snapshot of our annotation database needs to be downloaded and installed. The latest version of our annotation database can be found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#annotation-database) page.
-
-After download, this file can be unzipped by entering the following command:
-
-```
-#!shell
-gunzip annotation.sql.gz
-```
-
-As with the cBioPortal seed database, a database needs to be created using the MySQL console into which the annotation data will be imported:
-
-```
-#!shell
-
-mysql -u cbio -p
-Enter password: 
-Welcome to the MySQL monitor.  Commands end with ; or \g.
-Your MySQL connection id is 12869
-Server version: 5.0.95 Source distribution
-
-Copyright (c) 2000, 2011, Oracle and/or its affiliates. All rights reserved.
-
-Oracle is a registered trademark of Oracle Corporation and/or its
-affiliates. Other names may be trademarks of their respective
-owners.
-
-Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
-
-mysql> create database annotation;
-Query OK, 1 row affected (0.00 sec)
-
-mysql> GRANT ALL ON annotation.* TO 'cbioportal_user'@'localhost' IDENTIFIED BY 'somepassword';
-Query OK, 0 rows affected (0.00 sec)
-
-mysql> flush privileges; Query OK, 0 rows affected (0.06 sec)
-```
-
-# [Import the Annotation Database](import-the-annotation-database)
-
-This is an optional step.
-
-```
-#!shell
-
-user@host$ mysql --user=cbioportal_user --password=somepassword annotation < annotation.sql
 ```
 
 # [Drug-target and Clinical Trial Data](drug-target-and-clinical-trial-data)
