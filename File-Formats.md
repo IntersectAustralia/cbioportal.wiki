@@ -248,8 +248,6 @@ An example MAF can be found on our [Downloads](https://github.com/cBioPortal/cbi
 
 ***Mutation data that you find on cBioPortal.org comes from MAF files that have been enriched with information from [mutationassessor.org](http://mutationassessor.org/)***
 
-***If your mutation data files are based on build 36 (hg18) human reference sequence, you will need to download the UCSC liftover tool and associated chain file. See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page for more information.***
-
 The mutation metadata file should contain the following fields:
 
 1. ***cancer_study_identifier***: same value specified in meta_study.txt.
