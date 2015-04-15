@@ -246,7 +246,7 @@ An example MAF can be found on our [Downloads](https://github.com/cBioPortal/cbi
 35. ***n_alt_count (Optional)***: Variant allele count (normal).
 36. ***n_ref_count (Optional)***: Reference allele count (normal).
 
-*** Mutation data that you find on cBioPortal.org comes from MAF files that have been enriched with information from external services including [mutationassessor.org](http://mutationassessor.org/) and [Oncotator](http://www.broadinstitute.org/oncotator/).  We have provided a snapshot of our annotation database which can be used via our [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool#markdown-header-importer-tool) to annotate your own mutation data files with this additional information.***
+*** Mutation data that you find on cBioPortal.org comes from MAF files that have been enriched with information from external services including [mutationassessor.org](http://mutationassessor.org/)***
 
 *** If your mutation data files are based on build 36 (hg18) human reference sequence, you will need to download the UCSC liftover tool and associated chain file. See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements) wiki page for more information. ***
 
