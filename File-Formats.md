@@ -33,7 +33,6 @@ For each cancer study to be importer by the [Importer Tool](https://github.com/c
 
     An example record would be:
 ```
-#!shell
 brca<TAB>Breast Invasive Carcinoma<TAB>breast,breast invasive<TAB>HotPink<TAB>Breast
 ```
 
