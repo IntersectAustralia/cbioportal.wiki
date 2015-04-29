@@ -3,7 +3,7 @@
 
 # [Introduction](introduction)
 
-** The page describes how to import data into the cBioPortal using Python scripts found in our [scripts](https://github.com/cBioPortal/cbioportal/tree/stable/core/src/main/scripts) directory.  The follow assumptions have been made:
+The page describes how to import data into the cBioPortal using Python scripts found in our [scripts](https://github.com/cBioPortal/cbioportal/tree/stable/core/src/main/scripts) directory.  The follow assumptions have been made:
 
 1. The cBioPortal software has been correctly [built from source](https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source).
 2. The MySQL [JDBC driver](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#mysql) file is present on your filesystem.
