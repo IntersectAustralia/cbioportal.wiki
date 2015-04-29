@@ -19,8 +19,6 @@ Download and install MySQL (and respective JDBC driver) for your platform.  See 
 Connect to mysql as root (or any other user with admin privleges and create the database and user that will access the database:
 
 ```
-#!shell
-
 mysql -u cbio -p
 Enter password: 
 Welcome to the MySQL monitor.  Commands end with ; or \g.
@@ -51,15 +49,12 @@ A cBioPortal seed database can be found on the [Downloads](https://github.com/cB
 After download, this file can be unzipped by entering the following command:
 
 ```
-#!shell
 gunzip cbioportal-seed.sql.gz
 ```
 
 # [Import the cBioPortal Database](import-the-cbioportal-database)
 
 ```
-#!shell
-
 user@host$ mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
 ```
 
