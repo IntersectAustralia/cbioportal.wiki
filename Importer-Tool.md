@@ -14,6 +14,7 @@ The page describes how to import data into the cBioPortal using Python scripts f
 
 The following command is used to import cancer type data:
 
+```
 #!shell
 
 $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-cancer-type --meta-filename ~/path-to-cancer-type-file/cancer_type.txt
