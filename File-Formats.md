@@ -10,13 +10,13 @@
     * [Methylation Data](#methylation-data)
     * [RPPA Data](#rppa-data)
     * [Clinical Data](#clinical-data)
-    * [Case Lists](#case-lists)
+    * [Patient Lists](#patient-lists)
 
 # [Introduction](introduction)
 
 **This page describes the file formats that cancer study data should assume in order to be successfully imported into the database.  Unless otherwise noted, all data files are in tabular-TSV (tab separated value) format and have an associated metadata file which is in a multiline record format.  The metadata and data files should follow the same naming convention and end with a ".txt" extension.  For example, if the data file is called data_CNA.txt, there should be a respective meta_CNA.txt file within the same directory.  We have provided an example dataset on our [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#cancer-study-example) page for use as reference when creating data files.**
 
-**Note, as of Dec. 9, 2014, the software makes a distinction between patients and their samples.  That is, the software can support multiple samples/patient.  In general, data files should contain sample ids and case lists should contain patient ids.  The [clinical data][12] file is used to capture both clinical attributes and the mapping between patient and sample ids.**
+**Note, as of Dec. 9, 2014, the software makes a distinction between patients and their samples.  That is, the software can support multiple samples/patient.  In general, data files should contain sample ids and patient lists should contain patient ids.  The [clinical data][12] file is used to capture both clinical attributes and the mapping between patient and sample ids.**
 
 # [Formats](formats)
 
@@ -432,19 +432,19 @@ show_profile_in_analysis_tab: false
 profile_name: Clinical
 ```
 
-## [Case Lists](case-lists)
+## [Patient Lists](patient-lists)
 
-There can be zero or more case lists associated with each cancer study, although **it is recommended you have at least one case list which contains all patient ids**.  Each case list file should be placed in a sub-directory called "case_lists" which exists along side all the other cancer study data.  The case list filename must end with a ".txt" extension.
+There can be zero or more patient lists associated with each cancer study, although **it is recommended you have at least one patient list which contains all patient ids**.  Each patient list file should be placed in a sub-directory called "patient_lists" which exists along side all the other cancer study data.  The patient list filename must end with a ".txt" extension.
 
-The case list file should contain the following fields:
+The patient list file should contain the following fields:
 
 1. ***cancer_study_identifier***: same value specified in meta_study.txt.
 2. ***stable_id***: typically the cancer_study_identifier with an relevant suffix, e.g., "_all".
-3. ***case_list_name***: A name for the case list, e.g., "All Tumors".
-4. ***case_list_description***: A description of the case list, e.g., "All tumor samples (825 samples).".
+3. ***case_list_name***: A name for the patient list, e.g., "All Tumors".
+4. ***case_list_description***: A description of the patient list, e.g., "All tumor samples (825 samples).".
 5. ***case_list_ids***: A tab-delimited list of patient ids from the dataset. 
 
-An example case list file would be:
+An example patient list file would be:
 ```
 #!shell
 cancer_study_identifier: brca_tcga_pub
