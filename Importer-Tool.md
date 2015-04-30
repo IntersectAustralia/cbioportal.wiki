@@ -17,3 +17,5 @@ The following command is used to import cancer type data:
 ```
 $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-cancer-type --meta-filename ~/path-to-cancer-type-file/cancer_type.txt
 ```
+
+The cancer_type.txt file should conform to the file format describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) wiki page.
