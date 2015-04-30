@@ -2,6 +2,7 @@
 * [Import Cancer Type](#import-cancer-type)
 * [Import Cancer Study](#import-cancer-study)
 * [Remove Cancer Study](#remove-cancer-study)
+* [Import Study Data](#import-study-data)
 
 # [Introduction](introduction)
 
@@ -41,3 +42,12 @@ $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-t
 ```
 
 The [meta_study.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
+
+# [Import Study Data](import-study-data)
+
+The following command is used to import all types of genomic data described on our [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  Below are examples of import copy number and mutation data:
+
+```
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename /path-to-meta_CNA.txt/meta_CNA.txt --data-filename /path-to-data_CNA.txt/data_CNA.txt
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename /path-to-meta_mutations_extended.txt/meta_mutations_extended.txt --data-filename /path-to-data_mutations_extended.txt/data_mutations_extended.txt
+```
