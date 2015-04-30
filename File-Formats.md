@@ -436,7 +436,7 @@ profile_name: Clinical
 
 There can be zero or more patient lists associated with each cancer study, although **it is recommended you have at least one patient list which contains all patient ids**.  Each patient list file should be placed in a sub-directory called "patient_lists" which exists along side all the other cancer study data.  The patient list filename must end with a ".txt" extension.
 
-The patient list file should contain the following fields:
+The patient list file should contain the following fields (note for historic reasons, the property names in the patient list files refer to case_list):
 
 1. ***cancer_study_identifier***: same value specified in meta_study.txt.
 2. ***stable_id***: typically the cancer_study_identifier with an relevant suffix, e.g., "_all".
