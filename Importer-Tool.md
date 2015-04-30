@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [Import Cancer Type](#import-cancer-type)
 * [Import Cancer Study](#import-cancer-study)
+* [Remove Cancer Study](#remove-cancer-study)
 
 # [Introduction](introduction)
 
@@ -16,7 +17,7 @@ The page describes how to import data into the cBioPortal using Python scripts f
 The following command is used to import cancer type metadata into the cBioPortal database:
 
 ```
-$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-cancer-type --meta-filename ~/path-to-cancer-type-file/cancer_type.txt
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-cancer-type --meta-filename /path-to-cancer-type-file/cancer_type.txt
 ```
 
 The [cancer_type.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
@@ -26,7 +27,17 @@ The [cancer_type.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Forma
 The following command is used to import cancer study metadata into the cBioPortal database:
 
 ```
-/home/grossb/prgs/portal/core//src/main/scripts/cbioportalImporter.py --jvm-args "-Djava.io.tmpdir=/tmp/ben -cp /home/grossb/local/apache-tomcat/lib/mysql-connector-java-5.1.16.jar:/home/grossb/prgs/portal/core/target/core-1.0-SNAPSHOT.jar" --command import-study --meta-filename ~/tmp/portal-study/meta_study.txt
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study --meta-filename /path-to-meta_study-file/meta_study.txt
+```
+
+The [meta_study.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
+
+# [Remove Cancer Study](remove-cancer-study)
+
+The following command is used to remove a cancer study from the cBioPortal database:
+
+```
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command remove-study --meta-filename /path-to-meta_study-file/meta_study.txt
 ```
 
 The [meta_study.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
