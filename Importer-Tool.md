@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Import Cancer Type](#import-cancer-type)
+* [Import Cancer Study](#import-cancer-study)
 
 # [Introduction](introduction)
 
@@ -12,10 +13,20 @@ The page describes how to import data into the cBioPortal using Python scripts f
 
 # [Import Cancer Type](import-cancer-type)
 
-The following command is used to import cancer type data:
+The following command is used to import cancer type metadata into the cBioPortal database:
 
 ```
 $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp /path-to-jdbc-driver/mysql-connector-java-5.1.16.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-cancer-type --meta-filename ~/path-to-cancer-type-file/cancer_type.txt
 ```
 
-The cancer_type.txt file should conform to the file format describe on the [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) wiki page.
+The [cancer_type.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
+
+# [Import Cancer Study](import-cancer-study)
+
+The following command is used to import cancer study metadata into the cBioPortal database:
+
+```
+/home/grossb/prgs/portal/core//src/main/scripts/cbioportalImporter.py --jvm-args "-Djava.io.tmpdir=/tmp/ben -cp /home/grossb/local/apache-tomcat/lib/mysql-connector-java-5.1.16.jar:/home/grossb/prgs/portal/core/target/core-1.0-SNAPSHOT.jar" --command import-study --meta-filename ~/tmp/portal-study/meta_study.txt
+```
+
+The [meta_study.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#cancer-study) file should conform to the file format describe on the File Formats wiki page.
