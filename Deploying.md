@@ -10,14 +10,16 @@ To make it available to your bash shell, add the following to your `.bash_profil
 
 # Set up the Database Connection Pool
 
-Apache Tomcat provides the database database connection pool to the cBioPortal.  To setup a database connection pool managed by Tomcat, add the following line to `$CATALINA_HOME/conf/context.xml`, where USER, PASSWORD, DRIVER_NAME, LOCALHOST, and DATABASE_NAME are properties that should match your system (note if using the MySQL Connector/J driver described below, the DRIVER_NAME would be com.mysql.jdbc.Driver) :
+Apache Tomcat provides the database database connection pool to the cBioPortal.  To setup a database connection pool managed by Tomcat, add the following line to `$CATALINA_HOME/conf/context.xml`, making sure that the properties match your system (note if using the MySQL Connector/J driver described below, the DRIVER_NAME would be com.mysql.jdbc.Driver) :
 
-    <Context>
-    <Resource name="jdbc/cbioportal" auth="Container" type="javax.sql.DataSource"
+     <Context>
+         ...
+         <Resource name="jdbc/cbioportal" auth="Container" type="javax.sql.DataSource"
             maxActive="100" maxIdle="30" maxWait="10000"
-            username="USER" password="PASSWORD" driverClassName="DRIVER_NAME"
+            username="cbio_user" password="somepassword" driverClassName="com.mysql.jdbc.Driver"
             connectionProperties="zeroDateTimeBehavior=convertToNull;"
-            url="jdbc:mysql://LOCALHOST:3306/DATABASE_NAME"/>
+            url="jdbc:mysql://localhost:3306/cbioportal"/>
+    ...
     </Context>
 
 # Deploy the cBioPortal WAR
