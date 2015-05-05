@@ -2,7 +2,7 @@
 * [Prepare the log4j.properties File](#prepare-log4j)
 * [Create the cBioPortal MySQL Databases and User](#prepare-database)
 * [Create a Maven Settings File](#maven-settings)
-* (Set the PORTAL_HOME Variable)[#portal-home]
+* [Set the PORTAL_HOME Variable](#portal-home)
 
 # [Prepare the Property File](prepare-property-file)
 
@@ -68,7 +68,7 @@ A sample file is shown below:
       </servers>
     </settings>
 
-# (Set the PORTAL_HOME Variable)[portal-home]
+# [Set the PORTAL_HOME Variable](portal-home)
 
 Prior to building, you must specify an environment variable for `PORTAL_HOME`.  This must point to the root directory containing the portal source code.
 
