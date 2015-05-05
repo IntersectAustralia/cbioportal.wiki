@@ -1,43 +1,3 @@
-* [Introduction](#introduction)
-* [Environment Variables](#environment-variables)
-* [Portal Properties](#portal-properties)
-    * [Database Settings](#database-settings)
-    * [Segment File URL](#segment-file-url)
-    * [UCSC liftover](#ucsc-liftover)
-    * [Bitly API Username and Key](#bitly)
-    * [Google Analytics](#google-analytics)
-    * [Password Authentication](#password-authentication)
-* [Logging Properties](#logging-properties)
-* [Apache Tomcat](#apache-tomcat)
-
-# [Introduction](introduction)
-
-This page describes environment variables and property files that need to be present in order for the cBioPortal software to function properly.
-
-# [Environment Variables](environment-variables)
-
-The following environment variable is referenced in this document and is required for successful portal setup:
-
-* CATALINA_HOME: points to the home directory of your Apache Tomcat installation.
-
-To make it available to your bash shell, run the export command from a bash shell. For example: 
-```
-#!shell
-    export CATALINA_HOME=/path/to/tomcat
-```
-
-* PORTAL_HOME: points to the directory to which you downloaded the source code.
-
-To make it available to your bash shell, run the export command from a bash shell. For example: 
-```
-#!shell
-    export PORTAL_HOME=/path/to/cbioportal
-```
-
-# [Portal Properties](portal-properties)
-
-$PORTAL_HOME/src/main/resources/portal.properties needs to be created.  You can use the portal.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your portal property file.
-
 ### [Database Settings (credentials and location to your local database):](database-settings)
 
 ```
@@ -85,35 +45,3 @@ authorization=true
 ```
 app.name should be set to the name of the portal instance referenced in the "AUTHORITY" column of the "AUTHORITIES" table.  See the [Password Authentication](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup#markdown-header-password-authentication) section of the cBioPortal database setup for more information.
 
-# [Logging Properties](logging-properties)
-
-If logging is desired, $PORTAL_HOME/src/main/resources/log4j.properties needs to be created with the proper log file location.  You can use log4j.properties.EXAMPLE file found in $PORTAL_HOME/src/main/resources/ for the basis of your log4j property file:
-
-```
-log4j.appender.a.rollingPolicy.FileNamePattern=/path/to/log/file.log.%d.gz
-log4j.appender.a.File=/path/to/log/file.log
-```
-
-# [Apache Tomcat](apache-tomcat)
-
-* Apache Tomcat provides the database database connection pool to the cBioPortal.  To setup a database connection pool managed by Tomcat, add the following line to $CATALINA_HOME/conf/context.xml, where USER, PASSWORD, DRIVER_NAME, LOCALHOST, and DATABASE_NAME are properties described above (note if using the MySQL Connector/J driver described below, the DRIVER_NAME would be com.mysql.jdbc.Driver) :
-
-```
-#!shell
-<Context>
-
- <Resource name="jdbc/cbioportal" auth="Container" type="javax.sql.DataSource"
-            maxActive="100" maxIdle="30" maxWait="10000"
-            username="USER" password="PASSWORD" driverClassName="DRIVER_NAME"
-            connectionProperties="zeroDateTimeBehavior=convertToNull;"
-            url="jdbc:mysql://LOCALHOST:3306/DATABASE_NAME"/>
-...
-...
-</Context>
-```
-
-* A proper JDBC driver will also need to be accessible by Apache Tomcat.  If using MySQL, the [Connector/J](http://dev.mysql.com/downloads/connector/j/) driver jar file should be placed in $CATALINA_HOME/lib.  See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#markdown-header-mysql) wiki page for more information.
-
-More information on configuring Apache Tomcat connection pooling can be found [here](http://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html).
-
-***We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.***
