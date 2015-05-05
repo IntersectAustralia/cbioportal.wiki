@@ -4,7 +4,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 
 ## Table of Contents
 
-* Step 1:  [System Requirements](System%20Requirements)
+* Step 1:  [Install System Requirements](System%20Requirements)
 * [Software Configuration](Software%20Configuration)
 * [Database Setup](Database%20Setup)
 * [File Formats](File%20Formats)
