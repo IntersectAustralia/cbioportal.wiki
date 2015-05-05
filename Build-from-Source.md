@@ -1,5 +1,5 @@
 
-## [Compiling the Code](software-configuration)
+## Building with Maven
 
 You can compile the cBioPortal source code with the following maven command:
 
