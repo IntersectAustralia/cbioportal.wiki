@@ -13,9 +13,10 @@ These wiki pages describe all the steps necessary for configuring, building, and
 * Step 5:  [Load a Sample Cancer Study](Load-Sample-Cancer-Study)
 * Step 6:  [Deploying the Web Application](Deploying)
 
-## Reference Information
+## Reference Pages
 
 * [Downloads](Downloads)
 * [Software Configuration](Software%20Configuration)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
+* [User Authentication](User-Authentication)
