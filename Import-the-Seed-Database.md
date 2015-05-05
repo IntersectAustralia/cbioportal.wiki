@@ -14,7 +14,7 @@ After download, this file can be unzipped by entering the following command:
 
 Then import the seed database via the `mysql` command:
 
-    > mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
+    > mysql --user=cbio_user --password=somepassword cbioportal  < cbioportal-seed.sql
 
 # Drug-target and Clinical Trial Data
 
