@@ -1,6 +1,6 @@
 # Prepare the Property File
 
-The portal requires two properties files:  one for global configuration (portal.properties) and one for logging (log4j.properties).  Example files are available within GitHub, but you must take the following steps to prepare them.
+The portal requires two properties files:  one for global configuration (`portal.properties`) and one for logging (`log4j.properties`).  Example files are available within GitHub, but you must take the following steps to prepare them.
 
     cd src/main/resources
     cp portal.properties.EXAMPLE portal.properties
@@ -40,7 +40,7 @@ Update the following lines with paths that make sense for your local system.
 
 In order to access your database, you must create a Maven settings.xml file, and populate it with your database username and password.
 
-The file must be located under:  ~/.m2, and named:  settings.xml.
+The file must be located under:  `~/.m2`, and named:  `settings.xml`.
 
 A sample file is shown below:
 
@@ -58,7 +58,7 @@ A sample file is shown below:
 
 Prior to building, you must specify an environment variable for PORTAL_HOME.  This must point to the root directory containing the portal source code.
 
-For example, add the following to your .bash_profile:
+For example, add the following to your `.bash_profile`:
 
     export PORTAL_HOME=/Users/ecerami/dev/cbioportal
     export PORTAL_DATA_HOME=/Users/ecerami/dev/cbioportal
