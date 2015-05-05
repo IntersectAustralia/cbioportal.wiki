@@ -63,4 +63,3 @@ Prior to building, you must specify an environment variable for `PORTAL_HOME`.  
 For example, add the following to your `.bash_profile`:
 
     export PORTAL_HOME=/Users/ecerami/dev/cbioportal
-    export PORTAL_DATA_HOME=/Users/ecerami/dev/cbioportal
