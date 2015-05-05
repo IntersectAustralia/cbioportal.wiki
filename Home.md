@@ -18,9 +18,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 
 * [Downloads](Downloads)
 
-## Reference Information
-
-* In Transition
+## In Transition
 
 * [Software Configuration](Software%20Configuration)
 * [File Formats](File%20Formats)
