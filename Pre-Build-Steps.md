@@ -58,7 +58,7 @@ A sample file is shown below:
 
 # Set the PORTAL_HOME Variables
 
-Prior to building, you must specify an environment variable for PORTAL_HOME.  This must point to the root directory containing the portal source code.
+Prior to building, you must specify an environment variable for `PORTAL_HOME`.  This must point to the root directory containing the portal source code.
 
 For example, add the following to your `.bash_profile`:
 
