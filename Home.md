@@ -13,8 +13,11 @@ These wiki pages describe all the steps necessary for configuring, building, and
 
 ## Reference Pages
 
-* [Downloads](Downloads)
-* [Software Configuration](Software%20Configuration)
+* [portal.properties Reference](portal.properties-Reference)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
 * [User Authentication](User-Authentication)
+
+## Downloads
+
+* [Downloads](Downloads)
