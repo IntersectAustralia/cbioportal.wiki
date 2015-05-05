@@ -8,4 +8,9 @@ Then, unpack and move into your root cbio portal development directory.  Once un
 
 # Import the Sample Study
 
+This is done in a few steps:
+
+First, load the meta-data for the sample study:
+
+    $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp $CATALINA_HOME/lib/mysql-connector-java-5.0.8-bin.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study --meta-filename portal-study/meta_study.txt
 
