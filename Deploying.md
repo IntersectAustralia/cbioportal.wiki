@@ -10,9 +10,13 @@ To make it available to your bash shell, add the following to your `.bash_profil
 
 # Adding PORTAL_HOME to Tomcat
 
-The `PORTAL_HOME` environment variable needs to be available to the cbioportal.war file which runs within the Tomcat server. To make it available to Tomcat, edit your Tomcat startup file (typically `$CATALINA_HOME/bin/catalina.sh`) and add the following line anywhere within this file (we typically add it near the `JAVA_OPTS` statements):
+The `PORTAL_HOME` environment variable needs to be available to the `cbioportal.war` file which runs within the Tomcat server. To make it available to Tomcat, edit your Tomcat startup file (typically `$CATALINA_HOME/bin/catalina.sh`) and add the following line anywhere within this file (we typically add it near the `JAVA_OPTS` statements):
 
     export PORTAL_HOME="/path/to/properties"
+
+**Frequent Pitfall: ** If you have placed your properties in the default location, e.g. `src/main/resources`, your `PORTAL_HOME` must point to this exact directory.  For example:
+
+export PORTAL_HOME="/Users/ecerami/dev/cbioportal/src/main/resources"
 
 # Set up the Database Connection Pool
 
