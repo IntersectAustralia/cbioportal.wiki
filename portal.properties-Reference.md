@@ -37,7 +37,7 @@ If you so desire, the following property is used to track your site's usage via 
 google_analytics_profile_id
 ```
 
-# [Password Authentication](password-authentication)
+# Password Authentication
 
 The portal supports password authentication via Google+.  To active password authentication, then the following properties are required:
 ```
