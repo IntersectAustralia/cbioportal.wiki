@@ -1,4 +1,4 @@
-# Password Authentication
+# User Authentication
 
 This step is only required if you intend on running an instance of the portal that supports password authentication.
 
