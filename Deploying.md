@@ -22,7 +22,7 @@ Apache Tomcat provides the database database connection pool to the cBioPortal. 
 
 # Add the MySQL JDBC Driver to Apache Tomcat
 
-A proper JDBC driver will also need to be accessible by Apache Tomcat.  If using MySQL, the [Connector/J](http://dev.mysql.com/downloads/connector/j/) driver jar file should be placed in `$CATALINA_HOME/lib`.  See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#markdown-header-mysql) wiki page for more information.
+A proper JDBC driver will also need to be accessible by Apache Tomcat.  If using MySQL, the [Connector/J](http://dev.mysql.com/downloads/connector/j/) driver jar file should be placed in `$CATALINA_HOME/lib`.
 
 More information on configuring Apache Tomcat connection pooling can be found [here](http://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html).
 
