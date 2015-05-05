@@ -28,7 +28,7 @@ More information on configuring Apache Tomcat connection pooling can be found [h
 
 ***We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.***
 
-## Deploy WAR
+# Deploy the cBioPortal WAR
 
 A tomcat server is usually started by running the following command:
 
