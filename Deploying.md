@@ -27,3 +27,15 @@ A proper JDBC driver will also need to be accessible by Apache Tomcat.  If using
 More information on configuring Apache Tomcat connection pooling can be found [here](http://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html).
 
 ***We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.***
+
+## Deploy WAR
+
+A tomcat server is usually started by running the following command:
+
+    $CATALINA_HOME/bin/catalina.sh start
+
+After the tomcat server has been started, to deploy the WAR file, run the following command:
+
+    cp cbioportal.war $CATALINA_HOME/webapps/
+
+After doing this, you can look in the tomcat log file (`$CATALINA_HOME/logs/catalina.out`) to see if the portal has been proper deployed.
