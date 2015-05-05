@@ -13,7 +13,9 @@ Update the following lines with paths that make sense for your local system.
     log4j.appender.a.rollingPolicy.FileNamePattern = /srv/www/sander-tomcat/tomcat6/logs/public-portal.log.%d.gz
     log4j.appender.a.File = /srv/www/sander-tomcat/tomcat6/logs/public-portal.log
 
-#  Create the test database and user
+#  Create the cBioPortal MySQL Database and User
+
+You must create a `cbioportal` database within MySQL, and a user account with rights to access this database.  This is done via the `mysql` shell.
 
     > mysql -u root -p
     Enter password: ********
@@ -24,13 +26,13 @@ Update the following lines with paths that make sense for your local system.
 
     Copyright (c) 2000, 2015, Oracle and/or its affiliates. All rights reserved.
 
-    mysql> create database cgds_test;
+    mysql> create database cbioportal;
     Query OK, 1 row affected (0.00 sec)
 
     mysql> CREATE USER 'cbio_user'@'localhost' IDENTIFIED BY 'somepassword';
     Query OK, 0 rows affected (0.00 sec)
 
-    mysql> GRANT ALL ON cgds_test.* TO 'cbio_user'@'localhost';
+    mysql> GRANT ALL ON cbioportal.* TO 'cbio_user'@'localhost';
     Query OK, 0 rows affected (0.00 sec)
 
     mysql>  flush privileges;
