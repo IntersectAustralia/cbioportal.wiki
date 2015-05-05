@@ -20,14 +20,6 @@ Apache Tomcat provides the database database connection pool to the cBioPortal. 
             url="jdbc:mysql://LOCALHOST:3306/DATABASE_NAME"/>
     </Context>
 
-# Add the MySQL JDBC Driver to Apache Tomcat
-
-A proper JDBC driver will also need to be accessible by Apache Tomcat.  If using MySQL, the [Connector/J](http://dev.mysql.com/downloads/connector/j/) driver jar file should be placed in `$CATALINA_HOME/lib`.
-
-More information on configuring Apache Tomcat connection pooling can be found [here](http://tomcat.apache.org/tomcat-7.0-doc/jndi-datasource-examples-howto.html).
-
-***We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.***
-
 # Deploy the cBioPortal WAR
 
 A tomcat server is usually started by running the following command:
