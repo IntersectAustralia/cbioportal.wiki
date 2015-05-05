@@ -10,7 +10,7 @@ Hardware requirements will vary depending on the volume of users you anticipate 
 
 As of this writing, the cBioPortal software runs properly on MySQL version 5.0.x.  The software can be found and downloaded from the [MySQL website](http://www.mysql.com/).
 
-# [Apache Tomcat](apache-tomcat)
+# Apache Tomcat
 
 As of this writing, the cBioPortal runs properly on Apache Tomcat version 6 and above.  The software can be found and downloaded from the [Apache Tomcat website](http://tomcat.apache.org).
 
