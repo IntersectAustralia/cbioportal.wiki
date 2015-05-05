@@ -53,3 +53,7 @@ After doing this, you can look in the tomcat log file (`$CATALINA_HOME/logs/cata
 Lastly, open a browser and go to:  
 
 [http://localhost:8080/cbioportal/](http://localhost:8080/cbioportal/)
+
+# Important
+
+Each time you add new data or modify any code, you must redeploy the WAR file.
