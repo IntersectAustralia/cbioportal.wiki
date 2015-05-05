@@ -51,3 +51,5 @@ After doing this, you can look in the tomcat log file (`$CATALINA_HOME/logs/cata
 # Verify the Web Application
 
 Lastly, open a browser and go to:  
+
+http://localhost:8080/cbioportal/
