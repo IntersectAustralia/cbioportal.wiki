@@ -10,7 +10,10 @@ After download, this file can be unzipped by entering the following command:
 
 # [Import the cBioPortal Database](import-the-cbioportal-database)
 
-    user@host$ mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
+Import the seed database via the `mysql` command:
 
-# [Drug-target and Clinical Trial Data](drug-target-and-clinical-trial-data)
-Due to data provider specific restrictions on data re-distribution, the database setup, as outlined above, will lack some of the drug-gene relationships from specific data-resources and also the whole clinical trial information. If you would like to obtain the complete the data sets from these resources, we encourage you to take advantage of [PiHelper](http://bitbucket.org/armish/pihelper) for aggregating drug-target associations and [NCI's Data Dissemination Program](http://www.cancer.gov/cancertopics/pdq/cancerdatabase), PDQ, for clinical trials data; and use the corresponding data importers, `importPiHelperData.sh` and `importClinicalTrialData.pl`, that are distributed as part of cBioPortal.
+    > mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
+
+# Drug-target and Clinical Trial Data
+
+Due to data provider specific restrictions on data re-distribution, the database setup, as outlined above, will lack some of the drug-gene relationships from specific data-resources and also all clinical trial information. If you would like to obtain the complete the data sets from these resources, we encourage you to take advantage of [PiHelper](http://bitbucket.org/armish/pihelper) for aggregating drug-target associations and [NCI's Data Dissemination Program](http://www.cancer.gov/cancertopics/pdq/cancerdatabase), PDQ, for clinical trials data; and use the corresponding data importers, `importPiHelperData.sh` and `importClinicalTrialData.pl`, that are distributed as part of cBioPortal.
