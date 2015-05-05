@@ -1,6 +1,6 @@
 The next step is to populate your cBioPortal instance with all the required background data sets.  This includes, for example:  gene data, ID mappings, and network interactions.  Rather than importing each of these data sets individually, we have provided a simpler "seed" database that you can import directly.
 
-# [Download the cBioPortal Database](download-the-cbioportal-database)
+# Download the cBioPortal Database
 
 A cBioPortal seed database can be found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#seed-database) page.
 
@@ -8,9 +8,11 @@ After download, this file can be unzipped by entering the following command:
 
     gunzip cbioportal-seed.sql.gz
 
-# [Import the cBioPortal Database](import-the-cbioportal-database)
+# Import the cBioPortal Database
 
-Import the seed database via the `mysql` command:
+*Important:*  Before importing, make sure that you have [followed the pre-build steps](Pre-Build-Steps) for creating the `cbioportal` database.  
+
+Then import the seed database via the `mysql` command:
 
     > mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
 
