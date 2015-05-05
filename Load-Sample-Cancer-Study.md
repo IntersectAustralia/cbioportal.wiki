@@ -12,7 +12,7 @@ This is done in a few steps:
 
 First set the path to the jar of the JDBC Connector:
 
-    CONNECTOR_JAR=$CATALINA_HOME/lib/mysql-connector-java-*-bin.jar
+    CONNECTOR_JAR=$(echo $CATALINA_HOME/lib/mysql-connector-java-*-bin.jar)
 
 Make sure the ``CONNECTOR_JAR`` variable is pointing to one jar:
 
