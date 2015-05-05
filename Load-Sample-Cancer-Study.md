@@ -17,9 +17,7 @@ First, load the meta-data for the sample study:
 Then, load copy number, mutation data and expression data:
 
     $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp $CATALINA_HOME/lib/mysql-connector-java-5.0.8-bin.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename portal-study/meta_CNA.txt --data-filename portal-study/data_CNA.txt
-
     $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp $CATALINA_HOME/lib/mysql-connector-java-5.0.8-bin.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename portal-study/meta_mutations_extended.txt --data-filename portal-study/data_mutations_extended.txt
-
     $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-cp $CATALINA_HOME/lib/mysql-connector-java-5.0.8-bin.jar:$PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename portal-study/meta_expression_median.txt --data-filename portal-study/data_expression_median.txt
 
 Lastly, load the case sets:
