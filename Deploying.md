@@ -52,4 +52,4 @@ After doing this, you can look in the tomcat log file (`$CATALINA_HOME/logs/cata
 
 Lastly, open a browser and go to:  
 
-http://localhost:8080/cbioportal/
+[http://localhost:8080/cbioportal/](http://localhost:8080/cbioportal/)
