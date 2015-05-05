@@ -56,7 +56,7 @@ A sample file is shown below:
       </servers>
     </settings>
 
-# Set the PORTAL_HOME Variables
+# Set the PORTAL_HOME Variable
 
 Prior to building, you must specify an environment variable for `PORTAL_HOME`.  This must point to the root directory containing the portal source code.
 
