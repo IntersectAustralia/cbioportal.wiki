@@ -10,7 +10,7 @@ After download, this file can be unzipped by entering the following command:
 
 # Import the cBioPortal Database
 
-*Important:*  Before importing, make sure that you have [followed the pre-build steps](Pre-Build-Steps) for creating the `cbioportal` database.  
+*Important:*  Before importing, make sure that you have [followed the pre-build steps](Pre-Build-Steps#prepare_database) for creating the `cbioportal` database.  
 
 Then import the seed database via the `mysql` command:
 
