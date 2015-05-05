@@ -1,4 +1,10 @@
-# Prepare the Property File
+* [Prepare the Property File](#prepare-property-file)
+* [Prepare the log4j.properties File](#prepare-log4j)
+* [Create the cBioPortal MySQL Databases and User](#prepare-database)
+* [Create a Maven Settings File](#maven-settings)
+* (Set the PORTAL_HOME Variable)[#portal-home]
+
+# [Prepare the Property File](prepare-property-file)
 
 The portal requires two properties files:  one for global configuration (`portal.properties`) and one for logging (`log4j.properties`).  Example files are available within GitHub, but you must take the following steps to prepare them.
 
@@ -6,14 +12,14 @@ The portal requires two properties files:  one for global configuration (`portal
     cp portal.properties.EXAMPLE portal.properties
     cp log4j.properties.EXAMPLE log4j.properties
 
-# Prepare the log4j.properties File
+# [Prepare the log4j.properties File](prepare-log4j)
 
 Update the following lines with paths that make sense for your local system.
 
     log4j.appender.a.rollingPolicy.FileNamePattern = /srv/www/sander-tomcat/tomcat6/logs/public-portal.log.%d.gz
     log4j.appender.a.File = /srv/www/sander-tomcat/tomcat6/logs/public-portal.log
 
-#  Create the cBioPortal MySQL Databases and User
+#  [Create the cBioPortal MySQL Databases and User](prepare-database)
 
 You must create a `cbioportal` database and a `cgds_test` database within MySQL, and a user account with rights to access both databases.  This is done via the `mysql` shell.
 
@@ -44,7 +50,7 @@ You must create a `cbioportal` database and a `cgds_test` database within MySQL,
     mysql>  flush privileges;
     Query OK, 0 rows affected (0.00 sec)
 
-# Create a Maven Settings File
+# [Create a Maven Settings File](maven-settings)
 
 In order to access your database, you must create a Maven settings.xml file, and populate it with your database username and password.
 
@@ -62,7 +68,7 @@ A sample file is shown below:
       </servers>
     </settings>
 
-# Set the PORTAL_HOME Variable
+# (Set the PORTAL_HOME Variable)[portal-home]
 
 Prior to building, you must specify an environment variable for `PORTAL_HOME`.  This must point to the root directory containing the portal source code.
 
