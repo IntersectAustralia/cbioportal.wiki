@@ -14,7 +14,7 @@ The `PORTAL_HOME` environment variable needs to be available to the `cbioportal.
 
     export PORTAL_HOME="/path/to/properties"
 
-**Frequent Pitfall: ** If you have placed your properties in the default location, e.g. `src/main/resources`, your `PORTAL_HOME` must point to this exact directory.  For example:
+**Frequent Pitfall:**  If you have placed your properties in the default location, e.g. `src/main/resources`, your `PORTAL_HOME` must point to this exact directory.  For example:
 
 export PORTAL_HOME="/Users/ecerami/dev/cbioportal/src/main/resources"
 
