@@ -9,10 +9,10 @@
 
 The page describes how to import data into the cBioPortal using Python scripts found in our [scripts](https://github.com/cBioPortal/cbioportal/tree/stable/core/src/main/scripts) directory.  The follow assumptions have been made:
 
-1. The cBioPortal software has been correctly [built from source](https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source).
+1. The cBioPortal software has been correctly built from source.(https://github.com/cBioPortal/cbioportal/wiki/Building-cBioPortal-from-Source).
 2. The MySQL [JDBC driver](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#mysql) file is present on your filesystem.
 3. The data to import is in the proper [File Format](https://github.com/cBioPortal/cbioportal/wiki/File-Formats).
-4. The PORTAL_HOME environment variable has been properly defined as described on the [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software-Configuration#environment-variables) wiki page.
+4. The `PORTAL_HOME` environment variable has been properly defined.
 
 # [Import Cancer Type](import-cancer-type)
 
