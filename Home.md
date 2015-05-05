@@ -4,12 +4,16 @@ These wiki pages describe all the steps necessary for configuring, building, and
 
 **Please note that these pages are still under construction! Use with caution.**
 
-## Table of Contents
+## Steps to Build cBioPortal from Source
 
 * Step 1:  [System Requirements](System%20Requirements)
 * Step 2:  [Pre-Build Steps](Pre-Build-Steps)
 * Step 3:  [Build From Source](Build-from-Source)
 * Step 4:  [Import the Seed Database](Import-the-Seed-Database)
+* Step 5:  [Deploying the Web Application](Deploying)
+
+## Reference Information
+
 * [Software Configuration](Software%20Configuration)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
