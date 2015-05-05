@@ -16,10 +16,6 @@ These wiki pages describe all the steps necessary for configuring, building, and
 ## Reference Information
 
 * [Downloads](Downloads)
-
-## Pages Still In Transition
-
 * [Software Configuration](Software%20Configuration)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
-* [Setting up a cBioPortal (start here)](Setting%20up%20a%20cBioPortal)
