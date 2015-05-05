@@ -1,64 +1,4 @@
-* [Introduction](#introduction)
-* [Download and Install MySQL](#download-and-install-mysql)
-* [Create a Database and User](#create-a-database-and-user)
-* [Download the cBioPortal Database](#download-the-cbioportal-database)
-* [Import the cBioPortal Database](#import-the-cbioportal-database)
-* [Password Authentication](#password-authentication)
-* [Drug-target and Clinical Trial Data Sets](#drug-target-and-clinical-trial-data-sets)
-
-# [Introduction](introduction)
-
-This page describes the steps necessary to setup the cBioPortal database.
-
-# [Download and Install MySQL](download-and-install-mysql)
-
-Download and install MySQL (and respective JDBC driver) for your platform.  See the [System Requirements](https://github.com/cBioPortal/cbioportal/wiki/System%20Requirements#markdown-header-mysql) wiki page for more information.
-
-# [Create a Database and User](create-a-database-and-user)
-
-Connect to mysql as root (or any other user with admin privleges and create the database and user that will access the database:
-
-```
-mysql -u cbio -p
-Enter password: 
-Welcome to the MySQL monitor.  Commands end with ; or \g.
-Your MySQL connection id is 12869
-Server version: 5.0.95 Source distribution
-
-Copyright (c) 2000, 2011, Oracle and/or its affiliates. All rights reserved.
-
-Oracle is a registered trademark of Oracle Corporation and/or its
-affiliates. Other names may be trademarks of their respective
-owners.
-
-Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
-
-mysql> create database cbioportal;
-Query OK, 1 row affected (0.00 sec)
-
-mysql> GRANT ALL ON cbioportal.* TO 'cbioportal_user'@'localhost' IDENTIFIED BY 'somepassword';
-Query OK, 0 rows affected (0.00 sec)
-
-mysql> flush privileges; Query OK, 0 rows affected (0.06 sec)
-```
-
-# [Download the cBioPortal Database](download-the-cbioportal-database)
-
-A cBioPortal seed database can be found on the [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#seed-database) page.
-
-After download, this file can be unzipped by entering the following command:
-
-```
-gunzip cbioportal-seed.sql.gz
-```
-
-# [Import the cBioPortal Database](import-the-cbioportal-database)
-
-```
-user@host$ mysql --user=cbioportal_user --password=somepassword cbioportal  < cbioportal-seed.sql
-```
-
-# [Password Authentication](password-authentication)
+# Password Authentication
 
 This step is only required if you intend on running an instance of the portal that supports password authentication.
 
@@ -132,6 +72,3 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
 1 rows in set (0.00 sec)
 ```
-
-# [Drug-target and Clinical Trial Data](drug-target-and-clinical-trial-data)
-Due to data provider specific restrictions on data re-distribution, the database setup, as outlined above, will lack some of the drug-gene relationships from specific data-resources and also the whole clinical trial information. If you would like to obtain the complete the data sets from these resources, we encourage you to take advantage of [PiHelper](http://bitbucket.org/armish/pihelper) for aggregating drug-target associations and [NCI's Data Dissemination Program](http://www.cancer.gov/cancertopics/pdq/cancerdatabase), PDQ, for clinical trials data; and use the corresponding data importers, `importPiHelperData.sh` and `importClinicalTrialData.pl`, that are distributed as part of cBioPortal.
