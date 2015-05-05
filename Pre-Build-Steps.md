@@ -15,7 +15,7 @@ Update the following lines with paths that make sense for your local system.
 
 #  Create the cBioPortal MySQL Database and User
 
-You must create a `cbioportal` database within MySQL, and a user account with rights to access this database.  This is done via the `mysql` shell.
+You must create a `cbioportal` database and a `cgds_test` database within MySQL, and a user account with rights to access both databases.  This is done via the `mysql` shell.
 
     > mysql -u root -p
     Enter password: ********
@@ -29,10 +29,16 @@ You must create a `cbioportal` database within MySQL, and a user account with ri
     mysql> create database cbioportal;
     Query OK, 1 row affected (0.00 sec)
 
+    mysql> create database cgds_test;
+    Query OK, 1 row affected (0.00 sec)
+
     mysql> CREATE USER 'cbio_user'@'localhost' IDENTIFIED BY 'somepassword';
     Query OK, 0 rows affected (0.00 sec)
 
     mysql> GRANT ALL ON cbioportal.* TO 'cbio_user'@'localhost';
+    Query OK, 0 rows affected (0.00 sec)
+
+    mysql> GRANT ALL ON cgds_test.* TO 'cbio_user'@'localhost';
     Query OK, 0 rows affected (0.00 sec)
 
     mysql>  flush privileges;
