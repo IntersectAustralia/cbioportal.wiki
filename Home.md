@@ -2,8 +2,6 @@
 
 These wiki pages describe all the steps necessary for configuring, building, and deploying a local instance of the cBioPortal. 
 
-**Please note that these pages are still under construction! Use with caution.**
-
 ## Steps to Build cBioPortal from Source
 
 * Step 1:  [System Requirements](System%20Requirements)
