@@ -15,7 +15,7 @@ Update the following lines with paths that make sense for your local system.
 
 #  Create the test database and user
 
-    > mysql -u root -p
+    > *mysql -u root -p*
     Enter password: ********
 
     Welcome to the MySQL monitor.  Commands end with ; or \g.
