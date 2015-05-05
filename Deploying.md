@@ -2,7 +2,7 @@
 
 The following environment variable is referenced in this document and is required for successful portal setup:
 
-* CATALINA_HOME: points to the home directory of your Apache Tomcat installation.
+* `CATALINA_HOME`: points to the home directory of your Apache Tomcat installation.
 
 To make it available to your bash shell, add the following to your `.bash_profile`:
 
