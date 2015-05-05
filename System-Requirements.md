@@ -15,11 +15,11 @@ Hardware requirements will vary depending on the volume of users you anticipate 
 
 # [MySQL](mysql)
 
-As of this writing, the cBioPortal software runs properly on MySQL version 5.0.x.  The software can be found and downloaded from the [MySQL website](http://www.mysql.com/).  After MySQL has been downloaded and properly installed, follow the procedure on the [Database Setup](https://github.com/cBioPortal/cbioportal/wiki/Database%20Setup) page to import our [seed database](https://github.com/cBioPortal/cbioportal/wiki/Downloads#markdown-header-seed-database).  If using MySQL, the [Connector/J](http://dev.mysql.com/downloads/connector/j/) JDBC driver is also required.
+As of this writing, the cBioPortal software runs properly on MySQL version 5.0.x.  The software can be found and downloaded from the [MySQL website](http://www.mysql.com/).
 
 # [Apache Tomcat](apache-tomcat)
 
-As of this writing, the cBioPortal runs properly on Apache Tomcat version 6 and above.  The software can be found and downloaded from the [Apache Tomcat website](http://tomcat.apache.org).  After tomcat has been downloaded and properly installed, visit the [Software Configuration](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration#markdown-header-environment-variables) page for information on setting up required environment variables.
+As of this writing, the cBioPortal runs properly on Apache Tomcat version 6 and above.  The software can be found and downloaded from the [Apache Tomcat website](http://tomcat.apache.org).
 
 # [Java](java)
 
