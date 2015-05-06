@@ -6,7 +6,7 @@ The portal requires two properties files:  one for global configuration (`portal
     cp portal.properties.EXAMPLE portal.properties
     cp log4j.properties.EXAMPLE log4j.properties
 
-For more information about the (`portal.properties`) file, see [portal.properties-Reference](https://github.com/cBioPortal/cbioportal/wiki/portal.properties-Reference)
+For more information about the (`portal.properties`) file, see [Reference page].(https://github.com/cBioPortal/cbioportal/wiki/portal.properties-Reference)
 
 # Prepare the log4j.properties File
 
