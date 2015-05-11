@@ -482,7 +482,7 @@ The timeline data is a representation of the various events that occur during th
 
 Based on the type of event, the following attributes can be used:
 
-a)    EVENT_TYPE: TREATMENT
+a)***EVENT_TYPE: TREATMENT***
 * TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
 * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy etc. (for medical therapies) or WPRT, IVRT etc. (for Radiation therapies).
 * AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
