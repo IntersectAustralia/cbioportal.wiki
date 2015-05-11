@@ -482,8 +482,21 @@ The timeline data is a representation of the various events that occur during th
 
 Based on the type of event, the following attributes can be used:
 
-a)***EVENT_TYPE: TREATMENT***
+a) ***EVENT_TYPE: TREATMENT***
 * TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
 * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy etc. (for medical therapies) or WPRT, IVRT etc. (for Radiation therapies).
 * AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
-
+b) ***EVENT_TYPE: STATUS***
+* STATUS: If the EVENT_TYPE is status, data is entered under STATUS to define either the best response from the treatment or if there is a diagnosis of any stage progression etc.
+c) ***EVENT_TYPE: SPECIMEN***
+·      * * SpecimenReferenceNumber: This corresponds to the SAMPLE_ID.
+* * ·      SPECIMEN_SITE: This is the site from where the specimen was collected.
+* * ·      SpecimenType: This can either be tissue or blood.
+d)   EVENT_TYPE: DIAGNOSTICS
+·      DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
+·      DIAGNOSTIC_TARGET: Target site
+·      RESULT: Results of the diagnostic tests
+e)    EVENT_TYPE: SURGERY
+·      TYPE_OF_SURGERY: Define the different types of surgeries (Resection, Biopsy etc.)
+·      SURGERY_DETIALS: Specified surgery procedure (e.g. Craniotomy)
+·      SAMPLE_ID: The resulting sample from the surgery. This ID should be present in the dataset, if there is genomic profiling for it.
