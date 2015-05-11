@@ -470,4 +470,8 @@ In order for sample counts to propagate to the data sets widget on the home page
 # [Timeline Data](#timeline-data)
 The timeline data is a representation of the various events that occur during the course of treatment for a patient from initial diagnosis.For timeline data to be imported, the following files need to be created and maintained:
 
-1.**data_timeline_<event_type>.txt**: This file contains all the events that each patient undergoes. These can be multiple files depending upon the events occurring for the patient set and comprises of the following:
+1. **data_timeline_<event_type>.txt**: This file contains all the events that each patient undergoes. These can be multiple files depending upon the events occurring for the patient set and comprises of the following:
+   i)     PATIENT_ID: The patient ID from the dataset.
+ii)    START_DATE: This is start point of any event, calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+iii)  STOP_DATE (optional): If the event has an end date then it is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+iv)  EVENT_TYPE: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTICS or SURGERY
