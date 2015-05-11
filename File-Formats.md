@@ -468,5 +468,5 @@ In order for sample counts to propagate to the data sets widget on the home page
 * ***Complete***: "_3way_complete" e.g. "brca_tcga_pub_3way_complete", (mRNA, CNA, & sequencing). 
 
 # [Timeline Data](#timeline-data)
-**The timeline data is a representation of the various events that occur during the course of treatment for a patient from initial diagnosis.
-For timeline data to be imported, the following files need to be created and maintained:**
+The timeline data is a representation of the various events that occur during the course of treatment for a patient from initial diagnosis.
+For timeline data to be imported, the following files need to be created and maintained:
