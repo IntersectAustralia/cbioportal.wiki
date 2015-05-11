@@ -505,7 +505,7 @@ The timeline data is a representation of the various events that occur during th
  * SURGERY_DETAILS: Specified surgery procedure (e.g. Craniotomy)
  * SAMPLE_ID: The resulting sample from the surgery. This ID should be present in the dataset, if there is genomic profiling for it.
 
- v) NOTE: Any additional information regarding the event
+ v) ***NOTE***: Any additional information regarding the event
 
 2. **meta_timeline_<event_type>.txt**: This file contains metadata about the timeline data. The file contains the following fields:
 
