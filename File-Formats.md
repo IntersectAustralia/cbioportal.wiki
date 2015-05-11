@@ -472,35 +472,45 @@ The timeline data is a representation of the various events that occur during th
 
 1. **data_timeline_<event_type>.txt**: This file contains all the events that each patient undergoes. These can be multiple files depending upon the events occurring for the patient set and comprises of the following:
 
-   i) ***PATIENT_ID***: The patient ID from the dataset.
+ i) ***PATIENT_ID***: The patient ID from the dataset.
    
-   ii) ***START_DATE***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
+ ii) ***START_DATE***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
    
-   iii) ***STOP_DATE (optional)***: If the event has an end date then it is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+ iii) ***STOP_DATE (optional)***: If the event has an end date then it is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
    
-   iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTICS or SURGERY
+ iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTICS or SURGERY
 
-Based on the type of event, the following attributes can be used:
+   Based on the type of event, the following attributes can be used:
 
-a) ***EVENT_TYPE: TREATMENT***
-* TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
-* SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy etc. (for medical therapies) or WPRT, IVRT etc. (for Radiation therapies).
-* AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
+ a) ***EVENT_TYPE: TREATMENT***
+ * TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
+ * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy  etc. (for medical therapies) or WPRT, IVRT etc. (for Radiation therapies).
+ * AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
 
-b) ***EVENT_TYPE: STATUS***
-* STATUS: If the EVENT_TYPE is status, data is entered under STATUS to define either the best response from the treatment or if there is a diagnosis of any stage progression etc.
+ b) ***EVENT_TYPE: STATUS***
+ * STATUS: If the EVENT_TYPE is status, data is entered under STATUS to define either the best response from the treatment or if there is a diagnosis of any stage progression etc.
 
-c) ***EVENT_TYPE: SPECIMEN***
-* SpecimenReferenceNumber: This corresponds to the SAMPLE_ID.
-* SPECIMEN_SITE: This is the site from where the specimen was collected.
-* SpecimenType: This can either be tissue or blood.
+ c) ***EVENT_TYPE: SPECIMEN***
+ * SpecimenReferenceNumber: This corresponds to the SAMPLE_ID.
+ * SPECIMEN_SITE: This is the site from where the specimen was collected.
+ * SpecimenType: This can either be tissue or blood.
 
-d) ***EVENT_TYPE: DIAGNOSTICS***
-* DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
-* DIAGNOSTIC_TARGET: Target site
-* RESULT: Results of the diagnostic tests
+ d) ***EVENT_TYPE: DIAGNOSTICS***
+ * DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
+ * DIAGNOSTIC_TARGET: Target site
+ * RESULT: Results of the diagnostic tests
 
-e) ***EVENT_TYPE: SURGERY***
-* TYPE_OF_SURGERY: Define the different types of surgeries (Resection, Biopsy etc.)
-* SURGERY_DETIALS: Specified surgery procedure (e.g. Craniotomy)
-* SAMPLE_ID: The resulting sample from the surgery. This ID should be present in the dataset, if there is genomic profiling for it.
+ e) ***EVENT_TYPE: SURGERY***
+ * TYPE_OF_SURGERY: Define the different types of surgeries (Resection, Biopsy etc.)
+ * SURGERY_DETAILS: Specified surgery procedure (e.g. Craniotomy)
+ * SAMPLE_ID: The resulting sample from the surgery. This ID should be present in the dataset, if there is genomic profiling for it.
+
+ v) NOTE: Any additional information regarding the event
+
+2. **meta_timeline_<event_type>.txt**: This file contains metadata about the timeline data. The file contains the following fields:
+
+ i) ***cancer_study_identifier***: A string used to uniquely identify this cancer study within the database, e.g., "brca_joneslab_2013". This identifier will be used throughout the remaining cancer study data files.
+
+ ii) ***event_type***: Defining the timeline as either TREATMENT, SURGERY, STATUS, SPECIMEN or DIAGNOSTICS.
+	
+ iii) ***data_source***: Defines the source of data (e.g, CAISIS, CRDB etc.)
