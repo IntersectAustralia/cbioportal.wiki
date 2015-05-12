@@ -491,9 +491,9 @@ The timeline data is a representation of the various events that occur during th
  * STATUS: If the EVENT_TYPE is status, data is entered under STATUS to define either the best response from the treatment or if there is a diagnosis of any stage progression etc.
 
  c) ***EVENT_TYPE: SPECIMEN***
- * SpecimenReferenceNumber: This corresponds to the SAMPLE_ID.
+ * SPECIMEN_REFERENCE_NUMBER: This corresponds to the SAMPLE_ID.
  * SPECIMEN_SITE: This is the site from where the specimen was collected.
- * SpecimenType: This can either be tissue or blood.
+ * SPECIMEN_TYPE: This can either be tissue or blood.
 
  d) ***EVENT_TYPE: DIAGNOSTICS***
  * DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
