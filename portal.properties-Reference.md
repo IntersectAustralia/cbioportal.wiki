@@ -30,6 +30,12 @@ bitly.user=
 bitly.api_key=
 ```
 
+To obtain a bitly username and key, first register at:  https://bitly.com/
+
+Then, go to:  https://bitly.com/a/your_api_key
+
+**Note:**  If you are developing on a local machine, and using localhost, the bitly URL shortening service will not work.  This is because bitly will not shorten URLs for localhost.  Once you deploy to your final server, the issue should go away.
+
 # Google Analytics
 
 If you so desire, the following property is used to track your site's usage via google analytics.
