@@ -1,6 +1,8 @@
 # Get the Latest Code
 
-Make sure that you have cloned the last code.  These documents also only apply to code obtained from the "master" branch.
+Make sure that you have cloned the last code.
+
+These documents also **only apply to code obtained from the master branch**.
 
 # Prepare the Property File
 
