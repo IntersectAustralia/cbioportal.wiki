@@ -1,3 +1,7 @@
+# Get the Latest Code
+
+Make sure that you have cloned the last code.  These documents also only apply to code obtained from the "master" branch.
+
 # Prepare the Property File
 
 The portal requires two properties files:  one for global configuration (`portal.properties`) and one for logging (`log4j.properties`).  Example files are available within GitHub, but you must take the following steps to prepare them.
