@@ -16,6 +16,16 @@ Then import the seed database via the `mysql` command:
 
     > mysql --user=cbio_user --password=somepassword cbioportal  < cbioportal-seed.sql
 
+# Alter the Mutation Table
+
+**Note:  This is a temporary issue.  We are working to improve this.**
+
+Login to mysql, and run:
+
+     use cbioportal;
+     ALTER TABLE `mutation` ADD `AMINO_ACID_CHANGE` VARCHAR(255)  NULL
+     DEFAULT NULL  AFTER `NORMAL_REF_COUNT`;
+
 # Drug-target and Clinical Trial Data
 
 Due to data provider specific restrictions on data re-distribution, the database setup, as outlined above, will lack some of the drug-gene relationships from specific data-resources and also all clinical trial information. If you would like to obtain the complete the data sets from these resources, we encourage you to take advantage of [PiHelper](http://bitbucket.org/armish/pihelper) for aggregating drug-target associations and [NCI's Data Dissemination Program](http://www.cancer.gov/cancertopics/pdq/cancerdatabase), PDQ, for clinical trials data; and use the corresponding data importers, `importPiHelperData.sh` and `importClinicalTrialData.pl`, that are distributed as part of cBioPortal.
