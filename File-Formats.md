@@ -212,7 +212,7 @@ A minimal mutation file can contain just four columns:
 *   ***Tumor_Sample_Barcode***: This is the sample ID. Either a TCGA barcode (patient identifier will be extracted), or for non-TCGA data, a literal SAMPLE_ID as listed in the clinical data file.
 * ***Hugo_Symbol***: A [HUGO](http://www.genenames.org/) gene symbol.
 * ***Variant_Classification***: Translational effect of variant allele, e.g. Missense_Mutation, Silent, etc.
-* ***Amino_Acid_Change***:  Amino Acid Change, e.g. p.V600E
+* ***Amino_Acid_Change***:  Amino Acid Change, e.g. p.V600E.
 
 A more detailed example MAF can be found on our [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#maf-example) page.  It has 32 columns + 4 columns with information on reference and variant allele counts in tumor and normal samples.  Description of each column is provided below:
 
