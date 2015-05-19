@@ -388,20 +388,25 @@ profile_name: RPPA data
 
 ## [Clinical Data](clinical-data)
 
-The clinical data file contains an arbitrary number of clinical data attributes.
+A clinical data file is a two dimensional matrix with multiple clinical attributes which can be attached to either a patient or a sample.
 
-A clinical data file is a two dimensional matrix with a sample id per row and a clinical attribute per column.  For each sample-attribute, an atomic value represents the clinical attribute for that sample.  The first three rows of a clinical data file contains metadata about the clinical attributes and should start with a '#' symbol:
+The first five rows of a clinical data file contain tab-delimited metadata about the clinical attributes and should start with a '#' symbol:
 
 1. ***Display Name***: The display name for each clinical attribute.
-2. ***Description***: Text that describes the clinical attribute.
-3. ***Datatype***: The datatype of the clinical attribute (STRING, NUMBER, BOOLEAN).
-4. ***Attribute Type***: The type of clinical attribute (PATIENT or SAMPLE).
-5. ***Priority***: A number which indicates the importance of the attribute.  In the future, higher priority attributes will appear in more prominent places than lower priority ones on relevant pages.  A lower number indicates a higher priority.
+2. ***Description***: Long(er) description of each clinical attribute.
+3. ***Datatype***: The datatype of each clinical attribute (must be one of:  STRING, NUMBER, BOOLEAN).
+4. ***Attribute Type***: The type of each clinical attribute, e.g. should this attribute be attached to a PATIENT or SAMPLE.
+5. ***Priority***: A number which indicates the importance of each attribute.  In the future, higher priority attributes will appear in more prominent places than lower priority ones on relevant pages.  A lower number indicates a higher priority.
 
-Following the metadata rows comes a tab delimited list of clinical attributes (column headers), then for each sample (row) in the dataset, the following tab-delimited values are required in the order specified:
+Following the metadata rows comes a tab delimited list of clinical attributes (column headers).  
 
-1. ***Sample_Id***: A sample id from the dataset.
-2. A value for the clinical attribute
+The following tab-delimited values are required in the order specified:
+
+1. ***PATIENT_ID***: A patient ID.
+2. ***SAMPLE_ID***:  A sample ID
+3. [Clinical Attribute Headers]
+
+Note that each row must have a PATIENT_ID and a SAMPLE_ID, and this mapping is the only mechanism we have for associating a sample with a patient.  It also enables one to associate multiple samples to one patient -- for example, a single patient may have had multiple biopsies, each of which has been genomically profiled.
 
 An example data file would look like:
 ```
