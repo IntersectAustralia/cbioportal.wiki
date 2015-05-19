@@ -48,7 +48,6 @@ brca<TAB>Breast Invasive Carcinoma<TAB>breast,breast invasive<TAB>HotPink<TAB>Br
 
     An example meta_study.txt file would be:
 ```
-#!shell
 type_of_cancer: brca
 cancer_study_identifier: brca_joneslab_2013
 name: Breast Cancer (Jones Lab 2013)
@@ -67,7 +66,6 @@ For each gene-sample pair, a copy number level is specified. "-2" is a deep loss
 
 An example data file which includes the required column header would look like:
 ```
-#!shell
 Hugo_Symbol<TAB>Entrez_Gene_Id<TAB>SAMPLE_ID_1<TAB>SAMPLE_ID_2<TAB>...
 ACAP3<TAB>116983<TAB>0<TAB>-1<TAB>...
 AGRN<TAB>375790<TAB>2<TAB>0<TAB>...
@@ -87,7 +85,6 @@ The discrete copy number metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: COPY_NUMBER_ALTERATION
 datatype: DISCRETE
@@ -113,7 +110,6 @@ The log2 copy number metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: COPY_NUMBER_ALTERATION
 datatype: LOG-VALUE
@@ -129,7 +125,6 @@ A SEG file (segmented data; .seg or .cbs) is a tab-delimited text file that list
 
 An example data file which includes the required column header would look like:
 ```
-#!shell
 'ID<TAB>chrom<TAB>loc.start<TAB>loc.end<TAB>num.mark<TAB>seg.mean
 SAMPLE_ID_1<TAB>1<TAB>3208470<TAB>245880329<TAB>128923<TAB>0.0025
 SAMPLE_ID_2<TAB>2<TAB>474222<TAB>5505492<TAB>2639<TAB>-0.0112
@@ -151,7 +146,6 @@ The segmented metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: SEGMENT
 datatype: SEGMENT
@@ -173,7 +167,6 @@ For mRNA and microRNA expression data, we typically compute the relative express
 
 An example data file which includes the required column header would look like:
 ```
-#!shell
 Hugo_Symbol<TAB>Entrez_Gene_Id<TAB>SAMPLE_ID_1<TAB>SAMPLE_ID_2<TAB>...
 ACAP3<TAB>116983<TAB>-0.005<TAB>-0.550<TAB>...
 AGRN<TAB>375790<TAB>0.142<TAB>0.091<TAB>...
@@ -193,7 +186,6 @@ The expression metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: MRNA_EXPRESSION
 datatype: Z-SCORE
@@ -267,7 +259,6 @@ The mutation metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: MUTATION_EXTENDED
 datatype: MAF
@@ -293,7 +284,6 @@ A fusion data file is a two dimensional matrix with one gene per row.  For each 
 
 An example data file which includes the required column header would look like:
 ```
-#!shell
 Hugo_Symbol<TAB>Entrez_Gene_Id<TAB>Center<TAB>Tumor_Sample_Barcode<TAB>Fusion<TAB>DNA support<TAB>RNA support<TAB>Method<TAB>Frame>
 ALK<TAB>238<TAB>center.edu<TAB>SAMPLE_ID_1<TAB>Fusion<TAB>unknown<TAB>yes<TAB>unknown<TAB>in-frame
 ALK<TAB>238<TAB>center.edu<TAB>SAMPLE_ID_2<TAB>Fusion<TAB>unknown<TAB>yes<TAB>unknown<TAB>in-frame
@@ -314,7 +304,6 @@ The fusion metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: FUSION
 datatype: FUSION
@@ -340,7 +329,6 @@ The methylation metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: METHYLATION
 datatype: CONTINUOUS
@@ -357,7 +345,6 @@ An RPPA data file is a two dimensional matrix with an antibody per row and a sam
 An example data file which includes the required column header would look like:
 
 ```
-#!shell
 Composite.Element.REF<TAB>SAMPLE_ID_1<TAB>SAMPLE_ID_2<TAB>...
 BRAF|B-Raf-M-NA<TAB>1.09506676325<TAB>0.5843256495...
 EGFR|EGFR-R-C<TAB>1.70444582025<TAB>1.0982864685...
@@ -376,7 +363,6 @@ The RPPA metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: RPPA
 datatype: CONTINUOUS
@@ -410,7 +396,6 @@ Note that each row must have a PATIENT_ID and a SAMPLE_ID, and this mapping is t
 
 An example data file would look like:
 ```
-#!shell
 #Patient Identifier<TAB>Sample Identifier<TAB>Subtype<TAB>Overall Survival Status<TAB>Overall Survival (Months)<TAB>Disease Free Status<TAB>Disease Free (Months)<TAB>...
 #Patient identifier<TAB>Sample Identifier<TAB>Subtype description<TAB>Overall survival status<TAB>Overall survival in months since diagnosis<TAB>Disease free status<TAB>Disease free in months since treatment<TAB>...
 #STRING<TAB>STRING<TAB>STRING<TAB>STRING<TAB>NUMBER<TAB>STRING<TAB>NUMBER<TAB>...
@@ -435,7 +420,6 @@ The clinical metadata file should contain the following fields:
 
 An example metadata file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: CLINICAL
 datatype: FREE-FORM
@@ -459,7 +443,6 @@ The patient list file should contain the following fields (note for historic rea
 
 An example patient list file would be:
 ```
-#!shell
 cancer_study_identifier: brca_tcga_pub
 stable_id: brca_tcga_pub_all
 case_list_name: All Tumors
