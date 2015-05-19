@@ -207,24 +207,31 @@ profile_name: mRNA expression (microarray)
 
 The mutation data file follows the [Mutation Annotation Format](https://wiki.nci.nih.gov/display/TCGA/Mutation+Annotation+Format+%28MAF%29+Specification) (MAF) created as part of the [Cancer Genome Atlas](https://wiki.nci.nih.gov/display/TCGA/TCGA+Home) project.  If your mutation data is already in [VCF](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) format (which by default most variant callers produce) you can use this  [vcf2maf](https://github.com/ckandoth/vcf2maf) converter.
 
-An example MAF can be found on our [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#maf-example) page.  It has 32 columns + 4 columns with information on reference and variant allele counts in tumor and normal samples.  For each mutation (row) in the MAF file, the following columns (unless marked optional) are required:
+A minimal mutation file can contain just four columns:
 
-1. ***Hugo_Symbol***: A [HUGO](http://www.genenames.org/) gene symbol.
+*   ***Tumor_Sample_Barcode***: This is the sample ID. Either a TCGA barcode (patient identifier will be extracted), or for non-TCGA data, a literal SAMPLE_ID as listed in the clinical data file.
+* ***Hugo_Symbol***: A [HUGO](http://www.genenames.org/) gene symbol.
+* ***Variant_Classification***: Translational effect of variant allele, e.g. NONSENSE_MUTATION, MISSENSE_MUTATION, etc.
+* ***Amino_Acid_Change***:  Amino Acid Change, e.g. p.V600E
+
+A more detailed example MAF can be found on our [Downloads](https://github.com/cBioPortal/cbioportal/wiki/Downloads#maf-example) page.  It has 32 columns + 4 columns with information on reference and variant allele counts in tumor and normal samples.  Description of each column is provided below:
+
+1. ***Hugo_Symbol (Required)***: A [HUGO](http://www.genenames.org/) gene symbol.
 2. ***Entrez_Gene_Id (Optional, but desired)***: A [Entrez Gene](http://www.ncbi.nlm.nih.gov/gene) identifier.
-3. ***Center***: The sequencing center.
-4. ***NCBI_Build***: Must be "37".
-5. ***Chromosome***: A chromosome number, e.g., "7".
-6. ***Start_Position***: Start position of event.
-7. ***End_Position***: End position of event.
+3. ***Center  (Optional)***: The sequencing center.
+4. ***NCBI_Build (Optional)***: Must be "37".
+5. ***Chromosome (Optional)***: A chromosome number, e.g., "7".
+6. ***Start_Position (Optional)***: Start position of event.
+7. ***End_Position (Optional)***: End position of event.
 8. ***Strand (Optional)***: We assume that the mutation is reported for the + strand.
 9. ***Variant_Classification (Optional)***: Translational effect of variant allele.
-10. ***Variant_Type (Optional)***: Type of mutation.
-11. ***Reference_Allele***: The plus strand reference allele at this position.
-12. ***Tumor_Seq_Allele1***: Primary data genotype.
+10. ***Variant_Type (Optional)***: Translational effect of variant allele, e.g. NONSENSE_MUTATION, MISSENSE_MUTATION, etc.
+11. ***Reference_Allele  (Optional)***: The plus strand reference allele at this position.
+12. ***Tumor_Seq_Allele1 (Optional)***: Primary data genotype.
 13. ***Tumor_Seq_Allele2 (Optional)***: Primary data genotype.
 14. ***dbSNP_RS (Optional)***: Latest dbSNP rs ID.
 15. ***dbSNP_Val_Status (Optional)***: dbSNP validation status.
-16. ***Tumor_Sample_Barcode***: This is the sample ID. Either a TCGA barcode (patient identifier will be extracted), or for non-TCGA data, a literal CASE_ID as listed in the clinical data file.
+16. ***Tumor_Sample_Barcode (Required)***: This is the sample ID. Either a TCGA barcode (patient identifier will be extracted), or for non-TCGA data, a literal SAMPLE_ID as listed in the clinical data file.
 17. ***Matched_Norm_Sample_Barcode (Optional)***: The sample ID for the matched normal sample.
 18. ***Match_Norm_Seq_Allele1 (Optional)***: Primary data.
 19. ***Match_Norm_Seq_Allele2 (Optional)***: Primary data.
