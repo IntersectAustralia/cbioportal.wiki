@@ -87,6 +87,24 @@ When you are done, copy `samlKeystore.jsk` to the correct location:
 
 ## Modifying portal.properties
 
+Under the `authentication` section, modify portal.properties.  For example:
+
+    # authentication
+    authenticate=saml
+    authorization=true
+    googleplus.consumer.key=
+    googleplus.consumer.secret=
+    saml.sp.metadata.entityid=cbioportal
+    saml.idp.metadata.location=classpath:/onelogin_metadata_448340.xml
+    saml.idp.metadata.entityid=https://app.onelogin.com/saml/metadata/448340
+    saml.keystore.location=classpath:/samlKeystore.jks
+    saml.keystore.password=apollo1
+    saml.keystore.private-key.key=secure-key
+    saml.keystore.private-key.password=apollo2
+    saml.keystore.default-key=secure-key
+
+Please note that you will have to modify all the above to match your own settings.
+
 ## Authorizing Users
 
 ## Test Run
