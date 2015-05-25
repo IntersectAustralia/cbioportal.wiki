@@ -53,6 +53,14 @@ To get started:
 
 ## Downloading the SAML Test Connector Meta Data
 
+* Go to the SSO Tab within OneLogin SAML Test (IdP), find the field labeled:  Issuer URL.  Copy this URL and download it's contents.
+
+![](http://f.cl.ly/items/1R0v0L3P1U2E23202V1d/Image%202015-05-24%20at%2010.07.56%20PM.png)
+
+then, move this XML file to:
+
+    portal/src/main/resources/
+
 # Configuring SAML within cBioPortal
 
 ## Creating a KeyStore
