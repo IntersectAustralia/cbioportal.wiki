@@ -61,6 +61,8 @@ then, move this XML file to:
 
     portal/src/main/resources/
 
+You should now be all set with OneLogin.com.  Next, you need to configure your instance of cBioPortal.
+
 # Configuring SAML within cBioPortal
 
 ## Creating a KeyStore
