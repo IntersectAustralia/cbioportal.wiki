@@ -18,9 +18,10 @@ This boils down to just four terms:
 
 * **authentication**:  a means of verifying that a user is who they purport to be.  Authentication is performed by the identify provider, by extracting the user name and password provided in the login form, and matching this with information stored in their database.
 
-* **authorization**:  when authorization is turned on, users can only access cancer studies which they have been specifically authorized to view.  This enables you to store multiple cancer studies within your instance of cBioPortal, but only allow certain users access to any of these studies.  Authorization is therefore implemented within the core cBioPortal code.
+* **authorization**:  when authorization is turned on, users can only access cancer studies which they have been specifically authorized to view.  This enables you to store multiple cancer studies within your instance of cBioPortal, but only allow certain users access to any of these studies.  Authorization is therefore implemented within the core cBioPortal code, and not the identify provider.
 
 ## Why is SAML Relevant to cBioPortal?
+
 
 
 # Setting up an Identity Provider
