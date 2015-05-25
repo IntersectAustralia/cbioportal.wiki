@@ -1,4 +1,12 @@
-# Creating a KeyStore
+# Introduction
+
+The cBioPortal includes support for SAML (Security Assertion Markup Language).  This document explains why you might find SAML useful, and how to configure SAML.
+
+
+
+# Configuring SAML within cBioPortal
+
+## Creating a KeyStore
 
 In order to use SAML, you must create a [Java Keystore](http://docs.oracle.com/javase/7/docs/api/java/security/KeyStore.html).  
 
