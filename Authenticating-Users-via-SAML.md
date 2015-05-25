@@ -12,15 +12,16 @@ In the simplest terms, SAML is an open standard that enables one to more easily 
 
 This boils down to just four terms:
 
-* identity provider:  this is a web-based service that stores user names and passwords, and provides a login form for users to authenticate.  Ideally, it also provides easy methods to add / edit / delete users, and also provides easy methods for user to reset their password.  In the documentation below, OneLogin.com serves as the identity provider.
+* **identity provider**:  this is a web-based service that stores user names and passwords, and provides a login form for users to authenticate.  Ideally, it also provides easy methods to add / edit / delete users, and also provides easy methods for user to reset their password.  In the documentation below, OneLogin.com serves as the identity provider.
 
-* service provider:  any web site or web application that provides a service, but should only be available to authentication and authorized (see below) users.  In the documentation below, the cBioPortal is the service provider.
+* **service provider**:  any web site or web application that provides a service, but should only be available to authentication and authorized (see below) users.  In the documentation below, the cBioPortal is the service provider.
 
+* **authentication**:  a means of verifying that a user is who they purport to be.  Authentication is performed by the identify provider, by extracting the user name and password provided in the login form, and matching this with information stored in their database.
 
+* **authorization**:  when authorization is turned on, users can only access cancer studies which they have been specifically authorized to view.  This enables you to store multiple cancer studies within your instance of cBioPortal, but only allow certain users access to any of these studies.  Authorization is therefore implemented within the core cBioPortal code.
 
 ## Why is SAML Relevant to cBioPortal?
 
-## Basic Terminology
 
 # Setting up an Identity Provider
 
