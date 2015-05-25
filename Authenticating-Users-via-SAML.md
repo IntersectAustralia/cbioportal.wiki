@@ -107,4 +107,8 @@ Please note that you will have to modify all the above to match your own setting
 
 ## Authorizing Users
 
-## Test Run
+## Modifying MSKCCPortalUserDetailsService.java
+
+## Doing a Test Run
+
+## Debugging Tips
