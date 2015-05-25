@@ -8,6 +8,16 @@ In the documentation below, we also provide details on how to preform SAML authe
 
 ## What is SAML?
 
+In the simplest terms, SAML is an open standard that enables one to more easily add an authentication service on top of any existing web application.  For the full definition, see the [SAML Wikipedia entry](http://en.wikipedia.org/wiki/Security_Assertion_Markup_Language).
+
+This boils down to just four terms:
+
+* identity provider:  this is a web-based service that stores user names and passwords, and provides a login form for users to authenticate.  Ideally, it also provides easy methods to add / edit / delete users, and also provides easy methods for user to reset their password.  In the documentation below, OneLogin.com serves as the identity provider.
+
+* service provider:  any web site or web application that provides a service, but should only be available to authentication and authorized (see below) users.  In the documentation below, the cBioPortal is the service provider.
+
+
+
 ## Why is SAML Relevant to cBioPortal?
 
 ## Basic Terminology
