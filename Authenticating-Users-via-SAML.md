@@ -1,8 +1,14 @@
 # Introduction
 
-The cBioPortal includes support for SAML (Security Assertion Markup Language).  This document explains why you might find SAML useful, and how to configure SAML.
+The cBioPortal includes support for SAML (Security Assertion Markup Language).  This document explains why you might find SAML useful, and how to configure SAML within your own instance of cBioPortal.
 
+## What is SAML?
 
+## Why is SAML Relevant to cBioPortal?
+
+## Basic Terminology
+
+# Setting up an Identity Provider (Example:  OneLogin.com)
 
 # Configuring SAML within cBioPortal
 
