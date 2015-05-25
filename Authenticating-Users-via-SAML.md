@@ -89,7 +89,7 @@ When you are done, copy `samlKeystore.jsk` to the correct location:
 
 Within portal.properties, make sure that:
 
-  app.name=cbioportal
+    app.name=cbioportal
 
 Then, modify the section labeled `authentication`.  For example:
 
