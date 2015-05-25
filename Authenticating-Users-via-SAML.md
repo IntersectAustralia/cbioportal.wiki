@@ -26,6 +26,10 @@ The cBioPortal code has no means of storing user name and passwords and no means
 
 # Setting up an Identity Provider
 
+## Setting up a SAML Test Connector
+
+## Downloading the SAML Test Connector Meta Data
+
 # Configuring SAML within cBioPortal
 
 ## Creating a KeyStore
@@ -49,4 +53,9 @@ When you are done, copy `samlKeystore.jsk` to the correct location:
     mv samlKeystore.jks portal/src/main/resources/
 
 ## Modifying portal.properties
+
+## Authorizing Users
+
+## Test Run
+
 
