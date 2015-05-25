@@ -28,7 +28,28 @@ The cBioPortal code has no means of storing user name and passwords and no means
 
 # Setting up an Identity Provider
 
+As noted above, we provide details on how to preform SAML authentication via a commercial company:  https://www.onelogin.com/.  OneLogin provides a free tier for testing out SAML authentication, and is one of the easier options to get a complete SAML workflow set-up.  Once you have OneLogin working, you should then have enough information to transition to your final authentication service.
+
+To get started:
+
+* [Register a new OneLogin.com Account](https://www.onelogin.com/signup?ref=floating-sidebar)
+
 ## Setting up a SAML Test Connector
+
+* [Login to OneLogin.com](https://app.onelogin.com/login)
+* Under Apps, Select Add Apps
+* Search for SAML
+* Select the option labeled: OneLogin SAML Test (IdP)
+
+![](http://f.cl.ly/items/2u2I1D3J021U2u081K0X/Image%202015-05-24%20at%2010.00.11%20PM.png)
+
+* Under the Configuration Tab for OneLogin SAML Test (IdP), paste the following fields (this is assuming you are testing everything via localhost).
+
+    * SAML Consumer URL:  http://localhost:8080/cbioportal/
+    * SAML Audience:  cbioportal
+    * SAML Recipient:  http://localhost:8080/cbioportal/saml/SSO 
+
+![](http://f.cl.ly/items/1p2o3i361A0l1r433X09/Image%202015-05-24%20at%2010.04.40%20PM.png)
 
 ## Downloading the SAML Test Connector Meta Data
 
@@ -59,5 +80,3 @@ When you are done, copy `samlKeystore.jsk` to the correct location:
 ## Authorizing Users
 
 ## Test Run
-
-
