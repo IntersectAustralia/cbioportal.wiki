@@ -4,7 +4,7 @@ The cBioPortal includes support for SAML (Security Assertion Markup Language).  
 
 Please note that configuring your local instance to support SAML requires many steps.  This includes configuration changes, a small amount of debugging and modest code changes.  If you follow the steps below, you should be up and running relatively quickly, but be forewarned that you may have do a few trial runs to get everything working.
 
-In the documentation below, we also provide details on how to preform SAML authentication via a commercial company:  https://www.onelogin.com/.  OneLogin provides a free tier for testing out SAML authentication, and is one of the easier options to get a complete SAML workflow set-up.  Once you have OneLogin working, you should then have enough information to transition to your final authentication service.
+In the documentation below, we also provide details on how to preform SAML authentication via a commercial company:  [OneLogin](https://www.onelogin.com/).  OneLogin provides a free tier for testing out SAML authentication, and is one of the easier options to get a complete SAML workflow set-up.  Once you have OneLogin working, you should then have enough information to transition to your final authentication service.
 
 ## What is SAML?
 
@@ -12,13 +12,13 @@ SAML is an open standard that enables one to more easily add an authentication s
 
 In its simplest terms, SAML boils down to four terms:
 
-* **identity provider**:  this is a web-based service that stores user names and passwords, and provides a login form for users to authenticate.  Ideally, it also provides easy methods to add / edit / delete users, and also provides easy methods for user to reset their password.  In the documentation below, OneLogin.com serves as the identity provider.
+* **identity provider**:  this is a web-based service that stores user names and passwords, and provides a login form for users to authenticate.  Ideally, it also provides easy methods to add / edit / delete users, and also provides methods for users to reset their password.  In the documentation below, OneLogin.com serves as the identity provider.
 
-* **service provider**:  any web site or web application that provides a service, but should only be available to authentication and authorized (see below) users.  In the documentation below, the cBioPortal is the service provider.
+* **service provider**:  any web site or web application that provides a service, but should only be available to authenticated and authorized users.  In the documentation below, the cBioPortal is the service provider.
 
-* **authentication**:  a means of verifying that a user is who they purport to be.  Authentication is performed by the identify provider, by extracting the user name and password provided in the login form, and matching this with information stored in their database.
+* **authentication**:  a means of verifying that a user is who they purport to be.  Authentication is performed by the identify provider, by extracting the user name and password provided in a login form, and matching this with information stored in a database.
 
-* **authorization**:  when authorization is turned on, users can only access cancer studies which they have been specifically authorized to view.  This enables you to store multiple cancer studies within your instance of cBioPortal, but only allow certain users access to any of these studies.  Authorization is therefore implemented within the core cBioPortal code, and not the identify provider.
+* **authorization**:  defines resources a user can access.  When authorization is turned on with cBioPortal, users can only access cancer studies they are specifically authorized to view.  This enables one to store multiple cancer studies within a single instance of cBioPortal, but provide fine-grained control over which users can access which studies.  Authorization is implemented within the core cBioPortal code, and not the identify provider.
 
 ## Why is SAML Relevant to cBioPortal?
 
@@ -26,7 +26,7 @@ The cBioPortal code has no means of storing user name and passwords and no means
 
 # Setting up an Identity Provider
 
-As noted above, we provide details on how to preform SAML authentication via a commercial company:  https://www.onelogin.com/.  OneLogin provides a free tier for testing out SAML authentication, and is one of the easier options to get a complete SAML workflow set-up.  Once you have OneLogin working, you should then have enough information to transition to your final authentication service.
+As noted above, we provide details on how to preform SAML authentication via a commercial company:  [OneLogin](https://www.onelogin.com/).  OneLogin provides a free tier for testing out SAML authentication, and is one of the easier options to get a complete SAML workflow set-up.  Once you have OneLogin working, you should then have enough information to transition to your final authentication service.
 
 To get started:
 
@@ -34,10 +34,10 @@ To get started:
 
 ## Setting up a SAML Test Connector
 
-* [Login to OneLogin.com](https://app.onelogin.com/login)
-* Under Apps, Select Add Apps
-* Search for SAML
-* Select the option labeled: OneLogin SAML Test (IdP)
+* [Login to OneLogin.com](https://app.onelogin.com/login).
+* Under Apps, Select Add Apps.
+* Search for SAML.
+* Select the option labeled: OneLogin SAML Test (IdP).
 
 ![](http://f.cl.ly/items/2u2I1D3J021U2u081K0X/Image%202015-05-24%20at%2010.00.11%20PM.png)
 
@@ -51,7 +51,7 @@ To get started:
 
 ## Downloading the SAML Test Connector Meta Data
 
-* Go to the SSO Tab within OneLogin SAML Test (IdP), find the field labeled:  Issuer URL.  Copy this URL and download it's contents.  This is an XML file that describes the identity service provider.
+* Go to the SSO Tab within OneLogin SAML Test (IdP), find the field labeled:  Issuer URL.  Copy this URL and download it's contents.  This is an XML file that describes the identity provider.
 
 ![](http://f.cl.ly/items/1R0v0L3P1U2E23202V1d/Image%202015-05-24%20at%2010.07.56%20PM.png)
 
@@ -113,7 +113,7 @@ Next, please read the Wiki page on [User Authorization](User-Authorization), and
 
 ## Modifying MSKCCPortalUserDetailsService.java
 
-This step requires that you make a modest amount of code changes.  You can either chose to modify:  [MSKCCPortalUserDetailsService.java](https://github.com/cBioPortal/cbioportal/blob/948b6833ea0d34f03e0f20c57382d0d52c2b4934/core/src/main/java/org/mskcc/cbio/portal/authentication/saml/MSKCCPortalUserDetailsService.java), or copy it and use as a reference.
+This step requires that you make a modest amount of code changes.  You can either choose to modify:  [MSKCCPortalUserDetailsService.java](https://github.com/cBioPortal/cbioportal/blob/948b6833ea0d34f03e0f20c57382d0d52c2b4934/core/src/main/java/org/mskcc/cbio/portal/authentication/saml/MSKCCPortalUserDetailsService.java), or copy it and use as a reference.
 
 To get MSKCCPortalUserDetailsService.java working with OneLogin, you only need to make two changes:
 
@@ -140,7 +140,7 @@ The current [Login.jsp](https://github.com/cBioPortal/cbioportal/blob/fc22a1af3b
 
 ```
 -            If you think you have received this message in error, please contact us at <a style="color:#FF0000" href="mailto:cbioportal-access@cbio.mskcc.
-+           Please request access via the link below.
++           Please request access XXXXXXX.
 ```
 
 and
@@ -154,7 +154,7 @@ and
 
 You are now ready to go.
 
-Just rebuild the WAR file and re-deploy:
+Rebuild the WAR file and re-deploy:
 
 ```
 mvn -DskipTests clean install
