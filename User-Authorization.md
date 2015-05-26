@@ -37,7 +37,8 @@ Note, if the ENABLED value is set to 0, the user will not be able to login to th
 You need to add users via MySQL directly.  For example:
 
 ```
-INSERT INTO cbioportal.users (EMAIL, NAME, ENABLED) VALUES ('john_doe@gmail.com', 'John Doe', 1);
+INSERT INTO cbioportal.users (EMAIL, NAME, ENABLED) 
+    VALUES ('john_doe@gmail.com', 'John Doe', 1);
 ```
 
 ## Table:  authorities
