@@ -145,11 +145,11 @@ mvn -DskipTests clean install
 cp portal/target/cbioportal.war $CATALINA_HOME/webapps/
 ```
 
-Then, go to:  (http://localhost:8080/cbioportal/)[http://localhost:8080/cbioportal/].
+Then, go to:  [http://localhost:8080/cbioportal/](http://localhost:8080/cbioportal/).
 
 If all goes well, the following should happen:
 
-* You will be redirect to the OneLogin Login Page.
+* You will be redirected to the OneLogin Login Page.
 * After authenticating, you will be redirected back to your local instance of cBioPortal.
 
 If this does not happen, see the Debugging Tips below.
