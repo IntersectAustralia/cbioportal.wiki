@@ -1,12 +1,12 @@
-# User Authentication
+# User Authorization
 
-This step is only required if you intend on running an instance of the portal that supports password authentication.
+This step is only required if you intend on running an instance of the portal that supports user authorization.
 
-Two tables need to be populate in order to support password authentication.
+Two tables need to be populate in order to support user authorization.
 
 USERS:
 
-This table contains all the users that have access to the instance of the portal.  The table requires a user email address, name, and integer flag indicating if the account is enabled.
+This table contains all the users that have authorized access to the instance of the portal.  The table requires a user email address, name, and integer flag indicating if the account is enabled.
 
 ```
 mysql> describe users;
