@@ -4,7 +4,7 @@ This step is only required if you intend on running an instance of the portal th
 
 Two tables need to be populate in order to support user authorization.
 
-## USERS
+## Table:  users
 
 This table contains all the users that have authorized access to the instance of the portal.  The table requires a user email address, name, and integer flag indicating if the account is enabled.
 
@@ -34,7 +34,7 @@ mysql> select * from users where email = "john.smith@gmail.com";
 
 Note, if the ENABLED value is set to 0, the user will not be able to login to the portal.
 
-## AUTHORITIES:
+## Table:  Authorities
 
 This table contains the access rights that each user known to the portal owns.  The table requires a user email address and an authority granted to the user.
 
