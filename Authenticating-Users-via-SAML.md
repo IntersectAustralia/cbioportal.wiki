@@ -115,6 +115,57 @@ Next, please read the Wiki page on [User Authorization](User-Authorization), and
 
 ## Modifying MSKCCPortalUserDetailsService.java
 
+This step requires that you make a modest amount of code changes.  You can either chose to modify:  [MSKCCPortalUserDetailsService.java](https://github.com/cBioPortal/cbioportal/blob/948b6833ea0d34f03e0f20c57382d0d52c2b4934/core/src/main/java/org/mskcc/cbio/portal/authentication/saml/MSKCCPortalUserDetailsService.java), or copy it and use as a reference.
+
+To get MSKCCPortalUserDetailsService.java working with OneLogin, you only need to make two changes:
+
+1.  Within ```initializeDefaultEmailSuffixes()```, add your email suffixes.  For example:
+
+```
+toReturn.add("harvard.edu");
+```
+
+2.  Modify user id and name.
+
+For example:
+
+```
+-        String userid = credential.getAttributeAsString("/UserAttribute[@ldap:targetAttribute=\"mail\"]");
+-        String name = credential.getAttributeAsString("/UserAttribute[@ldap:targetAttribute=\"displayName\"]");
++        String userid = credential.getNameID().getValue();
++        String name = credential.getNameID().getValue();
+```
+
 ## Doing a Test Run
 
+You are now ready to go.
+
+Just rebuild the WAR file and re-deploy:
+
+```
+mvn -DskipTests clean install
+cp portal/target/cbioportal.war $CATALINA_HOME/webapps/
+```
+
+Then, go to:  (http://localhost:8080/cbioportal/)[http://localhost:8080/cbioportal/].
+
+If all goes well, the following should happen:
+
+* You will be redirect to the OneLogin Login Page.
+* After authenticating, you will be redirected back to your local instance of cBioPortal.
+
+If this does not happen, see the Debugging Tips below.
+
 ## Debugging Tips
+
+Getting this to work requires many steps, and can be a bit tricky.  If you get stuck or get an obscure error message, your best bet is to turn on all DEBUG logging.  This can be done via `src/main/resources/log4j.properties`.  For example:
+
+```
+# Change INFO to DEBUG, if you want to see debugging info on underlying libraries we use.
+log4j.rootLogger=DEBUG, a
+
+# Change INFO to DEBUG, if you want see debugging info on our packages only.
+log4j.category.org.mskcc=DEBUG
+```
+
+Then, rebuild the WAR, redeploy, and try to authenticate again.  Your log file will then include hundreds of SAML-specific messages, even the full XML of each SAML message, and this should help you debug the error.
