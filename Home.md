@@ -17,6 +17,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
 * [User Authorization](User-Authorization)
+* [Authenticating Users via SAML](Authenticating-Users-via-SAML)
 
 ## Downloads
 
