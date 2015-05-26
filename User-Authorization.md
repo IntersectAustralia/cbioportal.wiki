@@ -38,12 +38,12 @@ You need to add users via MySQL directly.  For example:
 
 ```
 INSERT INTO cbioportal.users (EMAIL, NAME, ENABLED) 
-    VALUES ('john_doe@gmail.com', 'John Doe', 1);
+    VALUES ('john.smith@gmail.com', 'John Smith', 1);
 ```
 
 ## Table:  authorities
 
-This table contains the access rights that each user known to the portal owns.  The table requires a user email address and an authority granted to the user.
+This table contains the list of cancer studies that each user is authorized to view.  The table requires a user email address and an authority (e.g. cancer study) granted to the user.
 
 ```
 mysql> describe authorities;
@@ -69,7 +69,13 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
 5 rows in set (0.00 sec)
 ```
-The value in the EMAIL column should be the same email address contained in the USER table.  The value in the AUTHORITY column is made of two parts.  The first part is the name of the portal instance that the right applies.  This name should also match the app.name property found in the [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration#markdown-header-portal-properties) file.  Following a colon delimiter, the second part is the [cancer_study_identifier](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-cancer-study) of the cancer study this user has rights to access.  **The cancer_study_identifier entered in this column should be entered in capital letters**.  If the user has rights to all available cancer studies, a single entry with the keyword "ALL" is sufficient:
+The value in the EMAIL column should be the same email address contained in the USER table.  
+
+The value in the AUTHORITY column is made of two parts:
+
+* The first part is the name of your portal instance.  This name should also match the app.name property found in the [portal.properties](https://github.com/cBioPortal/cbioportal/wiki/Software%20Configuration#markdown-header-portal-properties) file.  
+* Following a colon delimiter, the second part is the [cancer_study_identifier](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats#markdown-header-cancer-study) of the cancer study this user has rights to access.  If the user has rights to all available cancer studies, a single entry with the keyword "ALL" is sufficient:
+
 ```
 mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
@@ -79,3 +85,11 @@ mysql> select * from authorities where email = "john.smith@gmail.com";
 +--------------------------+---------------------------+
 1 rows in set (0.00 sec)
 ```
+
+You need to add users via MySQL directly.  For example:
+
+```
+INSERT INTO cbioportal.authorities (EMAIL, AUTHORITY) VALUES
+    ('john.smith@gmail.com', 'cbioportal:CANCER_STUDY_1');
+```
+
