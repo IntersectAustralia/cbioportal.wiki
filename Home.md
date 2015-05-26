@@ -16,7 +16,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 * [portal.properties Reference](portal.properties-Reference)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
-* [User Authentication](User-Authentication)
+* [User Authorization](User-Authorization)
 
 ## Downloads
 
