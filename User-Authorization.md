@@ -34,6 +34,12 @@ mysql> select * from users where email = "john.smith@gmail.com";
 
 Note, if the ENABLED value is set to 0, the user will not be able to login to the portal.
 
+You need to add users via MySQL directly.  For example:
+
+```
+INSERT INTO cbioportal.users (EMAIL, NAME, ENABLED) VALUES ('john_doe@gmail.com', 'John Doe', 1);
+```
+
 ## Table:  authorities
 
 This table contains the access rights that each user known to the portal owns.  The table requires a user email address and an authority granted to the user.
