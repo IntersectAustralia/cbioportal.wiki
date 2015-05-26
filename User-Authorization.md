@@ -2,7 +2,7 @@
 
 This step is only required if you intend on running an instance of the portal that supports user authorization.
 
-Two tables need to be populate in order to support user authorization.
+Two tables need to be populated in order to support user authorization.
 
 ## Table:  users
 
