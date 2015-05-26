@@ -34,7 +34,7 @@ mysql> select * from users where email = "john.smith@gmail.com";
 
 Note, if the ENABLED value is set to 0, the user will not be able to login to the portal.
 
-## Table:  Authorities
+## Table:  authorities
 
 This table contains the access rights that each user known to the portal owns.  The table requires a user email address and an authority granted to the user.
 
