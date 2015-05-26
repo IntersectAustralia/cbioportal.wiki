@@ -134,6 +134,22 @@ For example:
 +        String name = credential.getNameID().getValue();
 ```
 
+## Modify the Login.jsp Page
+
+The current [Login.jsp](https://github.com/cBioPortal/cbioportal/blob/fc22a1af3b72580d8fc6b4a2296ea55f760edbac/portal/src/main/webapp/login.jsp) page is hard-coded for Sloan Kettering Cancer Center (we hope to fix this).  You will therefore need to modify `Login.jsp` to match your specific set-up.  For example:
+
+```
+-            If you think you have received this message in error, please contact us at <a style="color:#FF0000" href="mailto:cbioportal-access@cbio.mskcc.
++           Please request access via the link below.
+```
+
+and
+
+```
+-                            Sign in with MSK</button>
++                            Sign in via XXXX</button>
+```
+
 ## Doing a Test Run
 
 You are now ready to go.
