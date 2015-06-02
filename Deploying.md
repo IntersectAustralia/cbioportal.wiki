@@ -57,3 +57,11 @@ Lastly, open a browser and go to:
 # Important
 
 Each time you add new data or modify any code, you must redeploy the WAR file.
+
+# Developer Tip
+
+If you are actively developing for cBioPortal, you may notice OutOfMemory issues after you re-deploy your WAR file a few times.  Best option for dealing with this is increase your PermGen space settings.
+
+To do so, create a file:  `$CATALINA_HOME/setenv.sh`, and add the following line:
+
+    export CATALINA_OPTS="$CATALINA_OPTS -XX:MaxPermSize=256m"
