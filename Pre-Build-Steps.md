@@ -79,7 +79,7 @@ More information on configuring Apache Tomcat connection pooling can be found [h
 
 ***We have reports that the Tomcat package that comes with (at least) Ubuntu 14.04 cannot handle the connection pool from resources.  If you are encountering this is, we suggest you download the Tomcat archive from Apache and install from there.***
 
-# Add the Database Connection Pool Resource to Apache Tomcat
+# Configure the Database Connection Pool Resource to Apache Tomcat
 
 Apache Tomcat provides the database database connection pool to the cBioPortal. To setup a database connection pool managed by Tomcat, add the following line to $CATALINA_HOME/conf/context.xml, where USER, PASSWORD, DRIVER_NAME, LOCALHOST, and DATABASE_NAME are properties local to your environment (note if using the MySQL Connector/J driver, the DRIVER_NAME would be com.mysql.jdbc.Driver):
 
