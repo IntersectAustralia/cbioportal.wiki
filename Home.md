@@ -18,6 +18,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 * [Importer Tool](Importer%20Tool)
 * [User Authorization](User-Authorization)
 * [Authenticating Users via SAML](Authenticating-Users-via-SAML)
+* [cBioPortal ER Diagram](cBioPortal ER Diagram)
 
 ## Downloads
 
