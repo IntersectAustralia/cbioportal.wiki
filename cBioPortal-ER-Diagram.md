@@ -1,1 +1,2 @@
+[cBioPortal ER Diagram - PDF Version](http://cbio.mskcc.org:/cancergenomics/public-portal/downloads/cbioportal-er-diagram.pdf)
 ![cBioPortal ER Diagram](https://github.com/cBioPortal/cbioportal/blob/master/core/src/main/resources/db/cbioportal-er-diagram.png)
