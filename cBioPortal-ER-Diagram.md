@@ -1,1 +1,1 @@
-![](http://cbio.mskcc.org/cancergenomics//public-portal/downloads/cbioportal-er-diagram.pdf)
+![](http://cbio.mskcc.org/cancergenomics/public-portal/downloads/cbioportal-er-diagram.pdf)
