@@ -101,3 +101,5 @@ Prior to building, you must specify an environment variable for `PORTAL_HOME`.  
 For example, add the following to your `.bash_profile`:
 
     export PORTAL_HOME=/Users/ecerami/dev/cbioportal
+
+This environment variable should also be set within Apache Tomcat.  Edit your Tomcat startup file (typically $CATALINA_HOME/bin/catalina.sh) and add the export statement anywhere within this file (we typically add it near the JAVA_OPTS statements).
