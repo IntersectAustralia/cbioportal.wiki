@@ -489,16 +489,12 @@ The timeline data is a representation of the various events that occur during th
  * SPECIMEN_REFERENCE_NUMBER: This corresponds to the SAMPLE_ID.
  * SPECIMEN_SITE: This is the site from where the specimen was collected.
  * SPECIMEN_TYPE: This can either be tissue or blood.
+ * SURGERY_DETAILS: Specified surgery procedure (e.g. Craniotomy)
 
  d) ***EVENT_TYPE: DIAGNOSTICS***
  * DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
  * DIAGNOSTIC_TARGET: Target site
  * RESULT: Results of the diagnostic tests
-
- e) ***EVENT_TYPE: SURGERY***
- * TYPE_OF_SURGERY: Define the different types of surgeries (Resection, Biopsy etc.)
- * SURGERY_DETAILS: Specified surgery procedure (e.g. Craniotomy)
- * SAMPLE_ID: The resulting sample from the surgery. This ID should be present in the dataset, if there is genomic profiling for it.
 
  v) ***NOTE***: Any additional information regarding the event
 
