@@ -83,6 +83,10 @@ When you are done, copy `samlKeystore.jsk` to the correct location:
     
     mv samlKeystore.jks portal/src/main/resources/
 
+If you need to export the public certificate associated with your keystore, run:
+
+    keytool -export -keystore samlKeystore.jks -alias secure-key -file cBioPortal.cer
+
 ## Modifying portal.properties
 
 Within portal.properties, make sure that:
