@@ -82,4 +82,4 @@ You need to add users via MySQL directly.  For example:
 INSERT INTO cbioportal.authorities (EMAIL, AUTHORITY) VALUES
     ('john.smith@gmail.com', 'cbioportal:CANCER_STUDY_1');
 ```
-
+**Important Note:**  The cancer study identifier must be specified in UPPER CASE, regardless of how it is stored in the cancer_study table.
