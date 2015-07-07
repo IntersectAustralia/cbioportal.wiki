@@ -174,7 +174,9 @@ If all goes well, the following should happen:
 
 If this does not happen, see the Debugging Tips below.
 
-## Debugging Tips
+## Tips
+
+### Logging
 
 Getting this to work requires many steps, and can be a bit tricky.  If you get stuck or get an obscure error message, your best bet is to turn on all DEBUG logging.  This can be done via `src/main/resources/log4j.properties`.  For example:
 
@@ -187,3 +189,12 @@ log4j.category.org.mskcc=DEBUG
 ```
 
 Then, rebuild the WAR, redeploy, and try to authenticate again.  Your log file will then include hundreds of SAML-specific messages, even the full XML of each SAML message, and this should help you debug the error.
+
+### Obtaining the Service Provider Meta Data File
+
+By default, the portal will automatically generate a Service Provider (SP) Meta Data File.  You may need to provide this file to your Identity Provider (IP).
+
+You can access the Service Provider Meta Data File via a URL such as:
+
+http://localhost:8080/cbioportal/saml/metadata
+
