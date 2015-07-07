@@ -196,5 +196,5 @@ By default, the portal will automatically generate a Service Provider (SP) Meta 
 
 You can access the Service Provider Meta Data File via a URL such as:
 
-http://localhost:8080/cbioportal/saml/metadata
+[http://localhost:8080/cbioportal/saml/metadata](http://localhost:8080/cbioportal/saml/metadata)
 
