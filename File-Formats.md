@@ -473,7 +473,7 @@ The timeline data is a representation of the various events that occur during th
    
  iii) ***STOP_DATE (optional)***: If the event has an end date then it is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
    
- iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTICS or SURGERY
+ iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTIC or SURGERY
 
    Based on the type of event, the following attributes can be used:
 
@@ -491,7 +491,7 @@ The timeline data is a representation of the various events that occur during th
  * SPECIMEN_TYPE: This can either be tissue or blood.
  * SURGERY_DETAILS: Specified surgery procedure (e.g. Craniotomy)
 
- d) ***EVENT_TYPE: DIAGNOSTICS***
+ d) ***EVENT_TYPE: DIAGNOSTIC***
  * DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
  * DIAGNOSTIC_TARGET: Target site
  * RESULT: Results of the diagnostic tests
