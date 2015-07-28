@@ -1,7 +1,10 @@
 
 ## Building with Maven
 
-You can compile the cBioPortal source code with the following maven command:
+First, set your $PORTAL_HOME environment variable to point at your cbioportal.org check-out.
+(so that $PORTAL_HOME/src/main/resources/portal.properties exists and is properly populated)
+
+You can then compile the cBioPortal source code with the following maven command:
 
 ```
 mvn -DskipTests clean install
