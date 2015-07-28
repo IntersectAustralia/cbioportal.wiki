@@ -501,7 +501,3 @@ The timeline data is a representation of the various events that occur during th
 2. **meta_timeline_<event_type>.txt**: This file contains metadata about the timeline data. The file contains the following fields:
 
  i) ***cancer_study_identifier***: A string used to uniquely identify this cancer study within the database, e.g., "brca_joneslab_2013". This identifier will be used throughout the remaining cancer study data files.
-
- ii) ***event_type***: Defining the timeline as either TREATMENT, SURGERY, STATUS, SPECIMEN or DIAGNOSTICS.
-	
- iii) ***data_source***: Defines the source of data (e.g, CAISIS, CRDB etc.)
