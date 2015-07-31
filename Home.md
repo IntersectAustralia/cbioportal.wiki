@@ -1,6 +1,6 @@
 ## Introduction
 
-These wiki pages describe all the steps necessary for configuring, building, and deploying a local instance of the cBioPortal. 
+These wiki pages describe all the steps necessary for configuring, building, and deploying a local instance of the cBioPortal.  For details on contributing code changes and pull-requests to cBioPortal, please see our [CONTRIBUTING Doc](https://github.com/cBioPortal/cbioportal/blob/master/CONTRIBUTING.md).
 
 ## Steps to Build cBioPortal from Source
 
