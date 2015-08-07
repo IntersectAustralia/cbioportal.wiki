@@ -30,6 +30,8 @@ Apache Tomcat provides the database database connection pool to the cBioPortal. 
             maxActive="100" maxIdle="30" maxWait="10000"
             username="cbio_user" password="somepassword" driverClassName="com.mysql.jdbc.Driver"
             connectionProperties="zeroDateTimeBehavior=convertToNull;"
+            testOnBorrow="true"
+            validationQuery="SELECT 1"
             url="jdbc:mysql://localhost:3306/cbioportal"/>
     ...
     </Context>
@@ -65,3 +67,18 @@ If you are actively developing for cBioPortal, you may notice OutOfMemory issues
 To do so, create a file:  `$CATALINA_HOME/setenv.sh`, and add the following line:
 
     export CATALINA_OPTS="$CATALINA_OPTS -XX:MaxPermSize=256m"
+
+# Gotcha:  Broken MySQL Pipe after long periods of inactivity
+
+By default, MySQL will automatically close database connections after 8 hours of inactivity.  If no one accesses your instance of cBioPortal for 8 hours, users may be unable to access your data, and your log files may show "Broken Pipe" errors.  As described [here](http://juststuffreally.blogspot.com/2007/10/broken-pipes-with-tomcat-and-dbcp.html), and [here](http://stackoverflow.com/questions/20848219/tomcat-mysql-java-servlet-application-getting-500-error-after-some-hours-of-inac), the recommended solution is to add:
+
+    testOnBorrow="true"
+    validationQuery="SELECT 1"
+
+to the JNDI configuration.
+
+According to the stack overflow answer:
+
+> The first, `testOnBorrow` tells the datasource to validate the connection before handing it back to the application. The second, validationQuery is the SQL which is used to validate the connection. Note the SQL of SELECT 1 is a valid value for MySQL databases.
+
+The default JNDI settings above therefore include `testOnBorrow` and `validationQuery`, and you should therefore not see any broken pipe errors.  Should you see these errors, despite the settings, best to consult [here](http://juststuffreally.blogspot.com/2007/10/broken-pipes-with-tomcat-and-dbcp.html), and [here](http://stackoverflow.com/questions/20848219/tomcat-mysql-java-servlet-application-getting-500-error-after-some-hours-of-inac).
