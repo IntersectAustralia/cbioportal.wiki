@@ -392,7 +392,9 @@ The following tab-delimited values are required in the order specified:
 2. ***SAMPLE_ID***:  A sample ID
 3. [Clinical Attribute Headers]
 
-Note that each row must have a PATIENT_ID and a SAMPLE_ID, and this mapping is the only mechanism we have for associating a sample with a patient.  It also enables one to associate multiple samples to one patient -- for example, a single patient may have had multiple biopsies, each of which has been genomically profiled.
+Note that each row must have a PATIENT_ID and a SAMPLE_ID, and this mapping is the only mechanism we have for associating a sample with a patient.  It also enables one to associate multiple samples to one patient -- for example, a single patient may have had multiple biopsies, each of which has been genomically profiled. Note that reusing the deprecated "CASE_ID" will lead to erroneous display after loading.
+
+[Clinical Attribute Headers] are freeform, you can add any parameter you have tracked, and cBio will interpret them (be sure to provide the correct 'Datatype' and 'attribute type' as described above, for optimal search results and filtering).
 
 An example data file would look like:
 ```
