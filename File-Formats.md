@@ -97,7 +97,7 @@ profile_name: Putative copy-number alterations from GISTIC
 
 ## [Log2 Copy Number Data](log2-copy-number-data)
 
-The log2 copy number data file follows the same format as expression data files.  See [Expression Data][6] for a description of the expression data file format.
+The log2 copy number data file follows the same format as expression data files.  See [Expression Data](#expression-data) for a description of the expression data file format.
 
 The log2 copy number metadata file should contain the following fields:
 
