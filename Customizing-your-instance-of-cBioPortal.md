@@ -1,5 +1,9 @@
 # Customizing your instance of cBioPortal
-<p>cBioPortal contains a number of properties that allow you to customize your cBioPortal instance. This section focuses on the skin properties, which allow you to customize the web page cosmetics, such as custom images, texts, which tabs are visible, etc. Nearly all the skins properties have defaults, which can be overwritten by changing the portal.properties file, located in {PORTAL_HOME}/src/main/resources/portal.properties. If your cBioPortal instance does not yet contain a portal.properties file, you can copy the portal.properties.EXAMPLE and edit it. </p>
+
+cBioPortal contains a number of properties that allow you to customize your cBioPortal instance. 
+
+This page focuses on the skin properties, which allow you to customize the web page cosmetics, such as custom images, texts, which tabs are visible, etc. Nearly all the skins properties have defaults, which can be overwritten by changing the `portal.properties` file, located in `{PORTAL_HOME}/src/main/resources/portal.properties`. If your cBioPortal instance does not yet contain a `portal.properties` file, you can copy the `portal.properties.EXAMPLE` and edit it. 
+
 Below you can find the complete list of all the available skin properties.
 
 # cBioSkins Properties
@@ -201,9 +205,10 @@ Below you can find the complete list of all the available skin properties.
 </table>
 
 # Creating your own news/about/FAQ/or Examples page
+
 Creating you own news/about/FAQ or Examples page involves three steps. For example, to create your own news page:
 
-1. Copy {PORTAL_HOME}/portal/src/main/webapp/content/news.html to news_XXXX.html
-2. Modify news_XXXX.html as needed.
-3. Edit the portal.properties file and change the skin.news property, giving it the name of your news HTML component.
+1. Copy `{PORTAL_HOME}/portal/src/main/webapp/content/news.html` to `news_XXXX.html`
+2. Modify `news_XXXX.html` as needed.
+3. Edit the `portal.properties` file and change the `skin.news` property, giving it the name of your news HTML component.
 
