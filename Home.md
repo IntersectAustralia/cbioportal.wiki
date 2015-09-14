@@ -13,6 +13,7 @@ These wiki pages describe all the steps necessary for configuring, building, and
 
 ## Reference Pages
 
+* [Customizing your instance of cBioPortal](Customizing-your-instance-of-cBioPortal)
 * [portal.properties Reference](portal.properties-Reference)
 * [File Formats](File%20Formats)
 * [Importer Tool](Importer%20Tool)
