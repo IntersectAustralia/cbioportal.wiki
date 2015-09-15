@@ -8,7 +8,7 @@ Below you can find the complete list of all the available skin properties.
 
 # cBioSkins Properties
 
-Please note: if you are reading this on the GitHub web site, you may need to scroll right to see all the columns.
+**Please note!**  If you are reading this on the GitHub web site, you may need to scroll right to see all the columns in the table below.
 
 <table>
    <tbody>
