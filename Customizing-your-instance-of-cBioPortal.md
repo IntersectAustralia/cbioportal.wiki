@@ -211,4 +211,3 @@ Creating you own news/about/FAQ or Examples page involves three steps. For examp
 1. Copy `{PORTAL_HOME}/portal/src/main/webapp/content/news.html` to `news_XXXX.html`
 2. Modify `news_XXXX.html` as needed.
 3. Edit the `portal.properties` file and change the `skin.news` property, giving it the name of your news HTML component.
-
