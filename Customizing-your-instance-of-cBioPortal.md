@@ -24,7 +24,7 @@ Below you can find the complete list of all the available skin properties.
 		<tr>
 			<td>skin.authorization_message</td>
 			<td>sets the authorization message that appears after an unsuccessful login</td>
-			<td>Access to this portal is only available to authorized users at Memorial Sloan Kettering Cancer Center.  [&lt;a href="http://bit.ly/ZevaHa"&gt;Request Access&lt;/a&gt;].</td>
+			<td>Access to this portal is only available to authorized users at Memorial Sloan Kettering Cancer Center...</td>
 			<td>Any HTML text</td>
 		</tr>
 		<tr>
@@ -72,13 +72,13 @@ Below you can find the complete list of all the available skin properties.
 		<tr>
 			<td>skin.footer</td>
 			<td>sets the footer text. The text will be appended to the already existing cBioPortal link</td>
-			<td>| &lt;a href="http://www.mskcc.org/mskcc/html/44.cfm"&gt;MSKCC&lt;/a&gt; | &lt;a href="http://cancergenome.nih.gov/"&gt;TCGA&lt;/a&gt;</td>
+			<td>cBioPortal public instance footer.</td>
 			<td>Any HTML text</td>
 		</tr>
 		<tr>
 			<td>skin.login.contact_html</td>
 			<td>sets the feedback message which appears after a failed login attempt</td>
-			<td>If you think you have received this message in error, please contact us at &lt;a style=\"color:#FF0000\" href=\"mailto:cbioportal-access@cbio.mskcc.org\"&gt;cbioportal-access@cbio.mskcc.org&lt;/a&gt;</td>
+			<td>If you think you have received this message in error, please contact us at...</td>
 			<td>Any HTML text</td>
 		</tr>
 		<tr>
@@ -108,7 +108,7 @@ Below you can find the complete list of all the available skin properties.
 		<tr>
 			<td>skin.right_logo</td>
 			<td>sets the right logo in the header. Logo should be placed in the images directory or in a subdirectory of the images directory. If placed in a subfolder, the skin.right_logo value has to contain the folder, e.g. skin.right_logo = myFolder/myImage.jpg</td>
-			<td>mskcc_logo_3d_grey.jpg</td>
+			<td>MSKCC Logo</td>
 			<td>text</td>
 		</tr>
 		<tr>
