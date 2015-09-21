@@ -472,11 +472,11 @@ The timeline data is a representation of the various events that occur during th
 
  i) ***PATIENT_ID***: The patient ID from the dataset.
    
- ii) ***START_DATE***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
+ ii) ***START_DATE(required)***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
    
- iii) ***STOP_DATE (optional)***: Required if the EVENT_TYPE is TREATMENT. The end date is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+ iii) ***STOP_DATE (depending upon event type)***: Only required if the EVENT_TYPE is TREATMENT. The end date is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
    
- iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTIC or SURGERY
+ iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, IMAGING or SURGERY
 
    Based on the type of event, the following attributes can be used:
 
@@ -484,22 +484,26 @@ The timeline data is a representation of the various events that occur during th
  * TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
  * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy  etc. (for Medical Therapies) or WPRT, IVRT etc. (for Radiation Therapies).
  * AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
+ * Based on different cancer types you can add additional data here.
 
  b) ***EVENT_TYPE: STATUS***
  * STATUS: If the EVENT_TYPE is status, data is entered under STATUS to define either the best response from the treatment or if there is a diagnosis of any stage progression etc.
+ * SOURCE: Where the status was monitored.
+ * Based on different cancer types you can add additional data here.
 
  c) ***EVENT_TYPE: SPECIMEN***
  * SPECIMEN_REFERENCE_NUMBER: This corresponds to the SAMPLE_ID.
  * SPECIMEN_SITE: This is the site from where the specimen was collected.
  * SPECIMEN_TYPE: This can either be tissue or blood.
  * SOURCE: Where was the specimen collection done.
-
- d) ***EVENT_TYPE: IMAGING***
+ * Based on different cancer types you can add additional data here.
+ 
+d) ***EVENT_TYPE: IMAGING***
  * DIAGNOSTIC_TYPE: This attribute will cover the different diagnostics tools used (for example: MRI, CT scan etc.)
  * DIAGNOSTIC_TYPE_DETAILED: Detailed description of the event type.
  * RESULT: Results of the diagnostic tests
  * SOURCE: Where was the Imaging done.
-
+ * Based on different cancer types you can add additional data here.
 
  v) ***NOTE***: Any additional information regarding the event
 
