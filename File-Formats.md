@@ -474,7 +474,7 @@ The timeline data is a representation of the various events that occur during th
    
  ii) ***START_DATE***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
    
- iii) ***STOP_DATE (optional)***: If the event has an end date then it is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+ iii) ***STOP_DATE (optional)***: Required if the EVENT_TYPE is TREATMENT. The end date is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
    
  iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, DIAGNOSTIC or SURGERY
 
@@ -482,7 +482,7 @@ The timeline data is a representation of the various events that occur during th
 
  a) ***EVENT_TYPE: TREATMENT***
  * TREATMENT_TYPE: This can be either Medical Therapy or Radiation Therapy.
- * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy  etc. (for medical therapies) or WPRT, IVRT etc. (for Radiation therapies).
+ * SUBTYPE: Depending upon the TREATMENT_TYPE, this can either be Chemotherapy, Hormone Therapy, Targeted Therapy  etc. (for Medical Therapies) or WPRT, IVRT etc. (for Radiation Therapies).
  * AGENT: for medical therapies, the agent is defined with number of cycles if applicable and for radiation therapy, the agent is defined as standard dose given to the patient during the course.
 
  b) ***EVENT_TYPE: STATUS***
