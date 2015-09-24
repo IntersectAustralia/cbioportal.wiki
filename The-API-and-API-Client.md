@@ -53,8 +53,9 @@ getPatientClinicalData
 	"study_id":"brca_tcga_pub",
 	"patient_id":"TCGA-A2-A0T2"
 }
-Required: "study_id": Cancer study id
-          "attribute_ids": List of attribute ids
+Required:  
+-"study_id": Cancer study id
+-"attribute_ids": List of attribute ids
 Optional: "patient_ids":  List of patient ids
           
 ## Sample Clinical Attributes ##
