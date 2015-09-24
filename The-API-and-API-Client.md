@@ -32,14 +32,16 @@ Optional: "cancer_type_ids": List of cancer type ids
 
 getSampleClinicalData
 
-{
+```{
 	"attr_id":"TUMOR",
 	"attr_val":"T3",
 	"study_id":"brca_tcga_pub",
 	"sample_id":"TCGA-A2-A0T2-01"
-}
-Required: "study_id": Cancer study id
-          "attribute_ids": List of attribute ids
+}```
+
+Required: "study_id": Cancer study id  
+          "attribute_ids": List of attribute ids  
+
 Optional: "sample_ids":  List of sample ids
 
 ## Patient Clinical Data ##
