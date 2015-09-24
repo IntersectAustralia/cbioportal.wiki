@@ -16,16 +16,20 @@ Arguments (which can be passed in the argument string when using the API directl
 
 ## Cancer Types ##
 /api/cancertypes
+
 getCancerTypes
-{
+
+```{
 	"id": "brca",
 	"name":"Invasive Breast Carcinoma",
 	"color":"HotPink"
-}
+}```
+
 Optional: "cancer_type_ids": List of cancer type ids
 
 ## Sample Clinical Data ##
 /api/clinicaldata/samples
+
 getSampleClinicalData
 {
 	"attr_id":"TUMOR",
