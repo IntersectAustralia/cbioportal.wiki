@@ -5,7 +5,7 @@ You can use our REST-ful API to access data using either GET or POST requests, o
    });``` 
 
 The available calls follow.
-## Format for this page ##
+### Format of this page ###
 Endpoint
 
 Corresponding client method name
