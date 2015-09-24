@@ -7,8 +7,11 @@ You can use our REST-ful API to access data using either GET or POST requests, o
 The available calls follow. The format for this page is
 ## Type of data ##
 Endpoint
+
 Corresponding client method name
+
 JSON return format
+
 Arguments (which can be passed in the argument string when using the API directly, or put as members of an object passed in as the argument to a client method)
 
 ## Cancer Types ##
