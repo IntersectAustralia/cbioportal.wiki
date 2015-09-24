@@ -80,15 +80,18 @@ Optional:
 
 ## Patient Clinical Attributes ##
 /api/clinicalattributes/patients
+
 getPatientClinicalAttributes
-{
+
+```{
 	"attr_id":"GENDER",
 	"display_name":"Person Gender",
 	"description":"Patient gender.",
 	"datatype":"STRING",
 	"is_patient_attribute":"1",
 	"priority":"1"
-}
+}```
+
 Optional:  
 -"study_id": Cancer study id  
 -"patient_ids":  List of patient ids (you must also pass in "study_id")
