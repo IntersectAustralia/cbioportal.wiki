@@ -19,10 +19,10 @@ Arguments (which can be passed in the argument string when using the API directl
 
 getCancerTypes
 
-```{
-	"id": "brca",
-	"name":"Invasive Breast Carcinoma",
-	"color":"HotPink"
+```{  
+	"id": "brca",  
+	"name":"Invasive Breast Carcinoma",  
+	"color":"HotPink"  
 }```
 
 Optional: "cancer_type_ids": List of cancer type ids
@@ -31,6 +31,7 @@ Optional: "cancer_type_ids": List of cancer type ids
 /api/clinicaldata/samples
 
 getSampleClinicalData
+
 {
 	"attr_id":"TUMOR",
 	"attr_val":"T3",
