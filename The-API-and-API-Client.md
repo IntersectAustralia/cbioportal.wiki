@@ -4,8 +4,8 @@ You can use our REST-ful API to access data using either GET or POST requests, o
       // Do something with 'data'
    });``` 
 
-The available calls follow. The format for this page is
-## Type of data ##
+The available calls follow.
+## Format for this page ##
 Endpoint
 
 Corresponding client method name
