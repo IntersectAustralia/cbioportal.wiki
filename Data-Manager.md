@@ -4,29 +4,29 @@ The Data Manager is designed to handle all the data needs of a query session, as
 ### getOQLQuery():String ###
 Returns the active OQL query.
 
-### getQueryGenes():Array<String> ###
+### getQueryGenes():Array[String] ###
 Returns the genes in the active OQL query.
 
-### getGeneticProfileIds():Array<String>###
+### getGeneticProfileIds():Array[String]###
 Returns the genetic profile ids currently queried.
 
-### getSampleIds():Array<String> ###
+### getSampleIds():Array[String] ###
 Returns the sample ids currently queried.
 
 ### getCancerStudyIds():Array<String> ###
 Returns the cancer studies currently queried.
 
-### getGenomicEventData():Array<Object> ###
+### getGenomicEventData():Array[Object] ###
 Returns oncoprint-formatted data (always having the properties 'sample' and 'gene', sometimes having the properties 'mutation', 'mut_type', 'cna', 'prot', and 'na', among potentially others (this list may not be up to date)).
 
-### getAlteredSamples():Array<String> ###
+### getAlteredSamples():Array[String] ###
 Returns the ids of altered samples among those currently queried.
 
-### getUnalteredSamples():Array<String> ###
+### getUnalteredSamples():Array[String] ###
 Returns the ids of unaltered samples among those currently queried.
 
-### getSampleClinicalAttributes():Array<Object> ###
+### getSampleClinicalAttributes():Array[Object] ###
 Returns a list of the clinical attributes for which there is data for the queried samples (see https://github.com/cBioPortal/cbioportal/wiki/The-API-and-API-Client#sample-clinical-attributes for the form of the returned objects).
 
-### getSampleClinicalData(Array<String> attribute_ids):Array<Object> ###
+### getSampleClinicalData(Array[String] attribute_ids):Array[Object] ###
 Returns sample clinical data for the given attribute ids for the currently queried samples (see https://github.com/cBioPortal/cbioportal/wiki/The-API-and-API-Client#sample-clinical-data for the form of the returned objects).
