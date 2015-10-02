@@ -10,7 +10,7 @@
     * [Methylation Data](#methylation-data)
     * [RPPA Data](#rppa-data)
     * [Clinical Data](#clinical-data)
-    * [Patient Lists](#patient-lists)
+    * [Case Lists](#case-lists)
     * [Timeline Data](#timeline-data)
 
 # [Introduction](introduction)
@@ -432,31 +432,31 @@ show_profile_in_analysis_tab: false
 profile_name: Clinical
 ```
 
-## [Patient Lists](patient-lists)
+## [Case Lists](case-lists)
 
-There can be zero or more patient lists associated with each cancer study, although **it is recommended you have at least one patient list which contains all patient ids**.  Each patient list file should be placed in a sub-directory called "patient_lists" which exists along side all the other cancer study data.  The patient list filename must end with a ".txt" extension.
+There can be zero or more case lists associated with each cancer study, although **it is recommended you have at least one case list which contains all sample ids**.  Each case list file should be placed in a sub-directory called "case_lists" which exists along side all the other cancer study data.  The case list filename must end with a ".txt" extension.
 
-The patient list file should contain the following fields (note for historic reasons, the term 'case' is used instead of 'patient'):
+The case list file should contain the following fields:
 
 1. ***cancer_study_identifier***: same value specified in meta_study.txt.
 2. ***stable_id***: typically the cancer_study_identifier with an relevant suffix, e.g., "_all".
 3. ***case_list_name***: A name for the patient list, e.g., "All Tumors".
 4. ***case_list_description***: A description of the patient list, e.g., "All tumor samples (825 samples).".
-5. ***case_list_ids***: A tab-delimited list of patient ids from the dataset. 
+5. ***case_list_ids***: A tab-delimited list of sample ids from the dataset. 
 
-An example patient list file would be:
+An example case list file would be:
 ```
 cancer_study_identifier: brca_tcga_pub
 stable_id: brca_tcga_pub_all
 case_list_name: All Tumors
 case_list_description: All tumor samples (825 samples)
-case_list_ids: PATIENT_ID_1<TAB>PATIENT_ID_2<TAB>PATIENT_ID_3<TAB>...
+case_list_ids: SAMPLE_ID_1<TAB>SAMPLE_ID_2<TAB>SAMPLE_ID_3<TAB>...
 ```
 
 In order for sample counts to propagate to the data sets widget on the home page and the table on the [Data Sets](http://www.cbioportal.org/public-portal/data_sets.jsp) page, the following case list suffixes need to be used in the stable_id property:
 
-* ***All Patients***: "_all" e.g. "brca_tcga_pub_all".
-* ***Sequenced Patients***: "_sequenced" e.g. "brca_tcga_pub_sequenced".
+* ***All Samples***: "_all" e.g. "brca_tcga_pub_all".
+* ***Sequenced Samples***: "_sequenced" e.g. "brca_tcga_pub_sequenced".
 * ***CNA Patients***: "_cna" e.g. "brca_tcga_pub_cna".
 * ***mRNA (RNA-SeqV2)***: "_rna_seq_v2_mrna" e.g. "brca_tcga_pub_rna_seq_v2_mrna".
 * ***mRNA (microarray)***: "_mrna" e.g. "brca_tcga_pub_mrna".
