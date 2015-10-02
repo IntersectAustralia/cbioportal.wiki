@@ -3,7 +3,7 @@
 * [Import Cancer Study](#import-cancer-study)
 * [Remove Cancer Study](#remove-cancer-study)
 * [Import Study Data](#import-study-data)
-* [Import Patient Lists](#import-patient-lists)
+* [Import Case Lists](#import-case-lists)
 
 # [Introduction](introduction)
 
@@ -52,14 +52,14 @@ $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.pr
 $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename /path-to-meta_mutations_extended.txt/meta_mutations_extended.txt --data-filename /path-to-data_mutations_extended.txt/data_mutations_extended.txt
 ```
 
-# [Import Patient Lists](import-patient-lists)
+# [Import Case Lists](import-case-lists)
 
-The following command is used to import patient lists into the cBioPortal database:
+The following command is used to import case lists into the cBioPortal database:
 
 ```
-$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-patient-list --meta-filename /path-to-patient-list/patient-list.txt
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-patient-list --meta-filename /path-to-case-list/case-list.txt
 ```
 
-The [patient-list.txt](https://github.com/cBioPortal/cbioportal/wiki/File-Formats#patient-lists) file should conform to the file format describe on the File Formats wiki page.
+The [case-list.txt](https://github.com/cBioPortal/cbioportal/wiki/File-Formats#case-lists) file should conform to the file format describe on the File Formats wiki page.
 
-Note - the import-patient-list command can take a path to a folder that contains a set of patient-list files in addition to a single patient-list file.
+Note - the import-case-list command can take a path to a folder that contains a set of case-list files in addition to a single case-list file.
