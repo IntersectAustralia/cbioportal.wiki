@@ -45,7 +45,7 @@ The [meta_study.txt](https://github.com/cBioPortal/cbioportal/wiki/File%20Format
 
 # [Import Study Data](import-study-data)
 
-The following command is used to import all types of genomic data described on our [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  Below are examples of import copy number and mutation data:
+The following command is used to import all types of genomic and clinicla data described on our [File Formats](https://github.com/cBioPortal/cbioportal/wiki/File%20Formats) wiki page.  Below are examples of import copy number and mutation data:
 
 ```
 $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-study-data --meta-filename /path-to-meta_CNA.txt/meta_CNA.txt --data-filename /path-to-data_CNA.txt/data_CNA.txt
