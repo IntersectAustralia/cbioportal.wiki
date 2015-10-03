@@ -1,3 +1,5 @@
+_**Note: this API is still under development and subject to change.**_
+
 You can use our REST-ful API to access data using either GET or POST requests, or by using the API client, which is exposed as the global variable ```window.cbioportal_client```. The client wraps API requests (POST'ed) and automatically caches results. Client method calls return a jQuery promise which resolves with the requested data. So, for example, you may write the following code when requesting cancer types:
 
 ```window.cbioportal_client.getCancerTypes().then(function(data) {
