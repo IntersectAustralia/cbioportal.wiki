@@ -1,5 +1,7 @@
 # List of Active RFCs (Request for Comments)
 
+We maintain an active set of RFCs (Requests for Comments) where we spec out new features and solicit community feedback.
+
 * [RFC1:  Multiple Transcripts in cBioPortal](https://docs.google.com/document/d/1OwfSNAHHvB7hO2rn5GlYlX-YUQIe0GE7baACstfpoZA/edit) [Active]
 * [RFC2:   Landscape View](https://docs.google.com/document/d/1uJ-dgbTW2JzJyzgO885xxdGNgl1nJWTB01ku2kWb7is/edit) [Active]
 * [RFC3:  Genome Nexus](https://docs.google.com/document/d/19O7qJIhISA_YPZ3EMx9Vpfo8Pc4C1Q8t8KzbSqW7jic/edit) [Active]
