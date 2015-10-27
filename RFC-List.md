@@ -1,4 +1,4 @@
-# List of Active RFCs (Request for Comments)
+# List of Active RFCs
 
 We maintain an active set of RFCs (Requests for Comments) where we spec out new features and solicit community feedback.
 
