@@ -36,5 +36,5 @@ We also maintain an active [list of RFCs (Requests for Comments)](RFC-List) wher
 * [RFC2: Landscape View](https://drive.google.com/open?id=1uJ-dgbTW2JzJyzgO885xxdGNgl1nJWTB01ku2kWb7is)
 * [RFC3: Genome Nexus](https://drive.google.com/open?id=19O7qJIhISA_YPZ3EMx9Vpfo8Pc4C1Q8t8KzbSqW7jic)
 * [RFC4: cBioPortal Sessions](https://drive.google.com/open?id=19Mdwxyrcn30JGgb2JM5vowCoK8oc4qeIp6_LhtyBfw8)
-* [RFC5: Dynamic Z-Score Calculation & Normal Data Support](https://drive.google.com/open?id=1wIUpo0lRpGurb6SG6h1k10HP4MIsvqlEj1d58U3MugQ)
+* [RFC5: Dynamic Z-Score Calculation & Normal Data Support](https://drive.google.com/open?id=1yNYDZhrC1qLrjogoS5M6BOW4A313D5u_Or6jhe5pNtc)
 * [RFC6: Architecture Refactoring](https://drive.google.com/open?id=1wIUpo0lRpGurb6SG6h1k10HP4MIsvqlEj1d58U3MugQ)
