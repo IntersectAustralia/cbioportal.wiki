@@ -17,7 +17,7 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   Chris Sander
 *   Nikolaus Schultz
 
-## Team Members (DFCI)
+## Team Members (Dana-Farber Cancer Institute)
 *   Ethan Cerami
 *   James Lindsay
 *   Priti Kumari
