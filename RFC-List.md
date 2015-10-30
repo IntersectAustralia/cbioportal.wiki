@@ -6,7 +6,7 @@ We maintain an active set of RFCs (Requests for Comments) where we spec out new 
 * [RFC2:   Landscape View](https://docs.google.com/document/d/1uJ-dgbTW2JzJyzgO885xxdGNgl1nJWTB01ku2kWb7is/edit) [Active]
 * [RFC3:  Genome Nexus](https://docs.google.com/document/d/19O7qJIhISA_YPZ3EMx9Vpfo8Pc4C1Q8t8KzbSqW7jic/edit) [Active]
 * [RFC4:  Support sessions in cBioPortal](https://docs.google.com/document/d/19Mdwxyrcn30JGgb2JM5vowCoK8oc4qeIp6_LhtyBfw8/edit) [Active]
-
+* [RFC5: ETL framework + reference implementation for TCGA](https://docs.google.com/document/d/1kxkXG-lRDX429eWmtUi5_b76XDxMuv14lNFAfR2vO4g/edit) [Active]
 # RFC Template
 
 * [RFC Template](https://docs.google.com/document/d/1nXi_to7U7qDR41hmrVtIPZBrRS1z4WI4OiT79s6Pc4I/edit)
