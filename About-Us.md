@@ -17,6 +17,11 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   Chris Sander
 *   Nikolaus Schultz
 
+## Team Members (DFCI)
+*   Ethan Cerami
+*   James Lindsay
+*   Priti Kumari
+
 ## Collaborators ([i-Vis Research Group](http://www.cs.bilkent.edu.tr/~ivis/) at [Bilkent University](http://www.bilkent.edu.tr/index.html))
 
 *   Ugur Dogrusoz
@@ -25,7 +30,6 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 
 ## Alumni
 
-*   Ethan Cerami
 *   Arthur Goldberg
 *   Michael Heuer
 *   Anders Jacobsen
