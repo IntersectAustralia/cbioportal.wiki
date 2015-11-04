@@ -1,5 +1,16 @@
 This page is a test for cbioportal's url based content retrieval functionality
 
+[A relative link to within the page](#Header 1)
+
+[A relative link to another page on this wiki](News)
+
+[A relative link to another page on this wiki](News#user-content-august-21-2015)
+
+[An absolute link to another page](http://mskcc.org)
+
+[An absolute link to another page](http://mskcc.org)
+
+
 Relative image path on page
 
 ![Example OncoPrint](images/previews/gbm_oncoprint.png)
@@ -8,10 +19,6 @@ Absolute image path on page
 
 ![Example OncoPrint](https://github.com/thehyve/cbioportal/wiki/images/previews/gbm_oncoprint.png)
 
-
-[A relative link to another page on this wiki](News)
-
-[An absolute link to another page](http://mskcc.org)
 
 # Header 1
 ## Header 2
