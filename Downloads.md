@@ -1,7 +1,6 @@
 * [Introduction](#introduction)
 * [Seed Database](#seed-database)
 * [MAF Example](#maf-example)
-* [Annotated MAF Example](#annotated-maf-example)
 * [Cancer Study Example](#cancer-study-example)
 
 # [Introduction](introduction)
