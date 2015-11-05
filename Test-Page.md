@@ -4,8 +4,6 @@ This page is a test for cbioportal's url based content retrieval functionality
 
 [A relative link to another page on this wiki](FAQ)
 
-[A relative link to another page on this wiki](News)
-
 [A relative link to another page on this wiki](News#october-15-2015)
 
 [An absolute link to another page](https://github.com/cBioPortal/cbioportal/wiki/FAQ#which-methylation-probe-is-used-for-genes-with-multiple-probes)
