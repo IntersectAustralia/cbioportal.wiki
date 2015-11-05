@@ -389,9 +389,15 @@ Following the metadata rows comes a tab delimited list of clinical attributes (c
 
 The following tab-delimited values are required in the order specified:
 
-1. ***PATIENT_ID***: A patient ID.
-2. ***SAMPLE_ID***:  A sample ID
-3. [Clinical Attribute Headers]
+1. ***PATIENT_ID (required)***: A patient ID.
+2. ***SAMPLE_ID (required)***:  A sample ID.
+3. ***OS_MONTHS (required)***:  Overall survival in months since initial diagnosis.
+4. ***OS_STATUS (required)***:  Overall patient survival status.
+5. ***DFS_MONTHS (required)***: Disease free (months) since initial treatment.
+6. ***DFS_STATUS (required)***: Disease free status since initial treatment.
+7. ***CANCER_TYPE (optional)***: Disease type.
+8. ***CANCER_TYPE_DETAILED (optional)***: Cancer Type Detailed.
+3. [ Other Clinical Attribute Headers]
 
 Note that each row must have a PATIENT_ID and a SAMPLE_ID, and this mapping is the only mechanism we have for associating a sample with a patient.  It also enables one to associate multiple samples to one patient -- for example, a single patient may have had multiple biopsies, each of which has been genomically profiled. Note that reusing the deprecated "CASE_ID" will lead to erroneous display after loading.
 
