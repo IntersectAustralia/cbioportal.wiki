@@ -4,7 +4,7 @@ Welcome to the wiki pages for the cBioPortal project.
 
 These wiki pages include all the steps necessary for configuring, building, and deploying a local instance of the cBioPortal.  For details on contributing code changes and pull-requests to cBioPortal, please see our [CONTRIBUTING Doc](https://github.com/cBioPortal/cbioportal/blob/master/CONTRIBUTING.md).
 
-We also maintain an active [list of RFCs (Requests for Comments)](RFC-List) where we describe new features and solicit community feedback.
+We also maintain an active [list of RFCs (Requests for Comments)](#RFCs) where we describe new features and solicit community feedback.
 
 ## Steps to Build cBioPortal from Source
 
