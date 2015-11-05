@@ -1,6 +1,6 @@
 This page is a test for cbioportal's url based content retrieval functionality
 
-[A relative link to within the page](#header 1)
+[A relative link to within the page](#header-1)
 
 [A relative link to another page on this wiki](FAQ)
 
