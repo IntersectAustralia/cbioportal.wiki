@@ -6,7 +6,15 @@ We maintain an active set of RFCs (Requests for Comments) where we spec out new 
 * [RFC2:   Landscape View](https://docs.google.com/document/d/1uJ-dgbTW2JzJyzgO885xxdGNgl1nJWTB01ku2kWb7is/edit) [Active]
 * [RFC3:  Genome Nexus](https://docs.google.com/document/d/19O7qJIhISA_YPZ3EMx9Vpfo8Pc4C1Q8t8KzbSqW7jic/edit) [Active]
 * [RFC4:  Support sessions in cBioPortal](https://docs.google.com/document/d/19Mdwxyrcn30JGgb2JM5vowCoK8oc4qeIp6_LhtyBfw8/edit) [Active]
-* [RFC5: ETL framework + reference implementation for TCGA](https://docs.google.com/document/d/1kxkXG-lRDX429eWmtUi5_b76XDxMuv14lNFAfR2vO4g/edit) [Active]
+* [RFC5:  Dynamic Z-Score Calculation](https://docs.google.com/document/d/1yNYDZhrC1qLrjogoS5M6BOW4A313D5u_Or6jhe5pNtc/edit) [Active]
+* [RFC6: cBioPortal Architecture Evolution](https://docs.google.com/document/d/1wIUpo0lRpGurb6SG6h1k10HP4MIsvqlEj1d58U3MugQ/edit) [Active]
+* [RFC7: Layout](https://docs.google.com/document/d/1D2WDjiEhIS_kMYxuno0MJNvr_m7b1wKKYqe7sB3IIvA/edit) [Active]
+* [RFC8: Genome Nexus VEP Proxy](https://docs.google.com/document/d/1yRnN0P52oUknbVcENi6UNLi6-vx5-x8IS9YzgUdwLgM/edit) [Active]
+* [RFC9: Staging Repository](https://docs.google.com/document/d/11HSZn2nKO-1V2RgRLZznDFdStE9Qusf-ttoTti9Np5w/edit) [Active]
+* [RFC10: ETL framework + reference implementation for TCGA](https://docs.google.com/document/d/1kxkXG-lRDX429eWmtUi5_b76XDxMuv14lNFAfR2vO4g/edit) [Active]
+* [RFC11: Release Procedure](https://docs.google.com/document/d/179Slo8_Q2UMjLEvppi5KOQAxBbmJjpDDmHKXi31dIjo/edit) [Active]
+* [RFC12: Cross Study Query](https://docs.google.com/document/d/1kHDC7kImduWJzhKz7THO7QKo83e8k0QD4NeYBj8SI0Q/edit) [Active]
+* [RFC13: Clinical Attributes Ontology](https://docs.google.com/document/d/17FkD03vxEM39pdDTo8ZN1nehu5yr4cMt-M8v9LMQLyE/edit) [Active]
 
 # For Developers Creating new RFCs
 
