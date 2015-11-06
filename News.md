@@ -339,7 +339,7 @@ Several new features, including:
 *   Redesigned and streamlined user interface, based on user feedback and usability testing.
 *   Advanced support for gene-specific alterations. For example, users can now view mutations within TP53, and ignore copy number alterations, or only view amplifications of EGFR, and ignore deletions.
 *   Improved performance.
-*   [Frequently Asked Questions](faq) document released.
+*   [Frequently Asked Questions](FAQ) document released.
 *   Updated [Video Tutorial](http://www.cbioportal.org/video.jsp).  
 
 # November 4, 2010
