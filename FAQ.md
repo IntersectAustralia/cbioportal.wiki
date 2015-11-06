@@ -30,11 +30,11 @@ The portal stores genomic data from large scale, integrated cancer genomic data 
 
 # How do I get started?
 
-We have recently posted [two mini-tutorials](tutorial.jsp) to get you up and running.
+We have recently posted [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to get you up and running.
 
 # What data types are in the portal?
 
-The portal currently stores DNA copy-number data (putative, discrete values per gene, e.g. "deeply deleted" or "amplified", as well as log2 levels), mRNA and microRNA expression data, non-synonymous mutations, protein-level and phosphoprotein level (RPPA) data, DNA methylation data, and limited clinical data related to survival. For a complete breakdown of available data types per cancer study go to the [Data Sets Page](data_sets.jsp).
+The portal currently stores DNA copy-number data (putative, discrete values per gene, e.g. "deeply deleted" or "amplified", as well as log2 levels), mRNA and microRNA expression data, non-synonymous mutations, protein-level and phosphoprotein level (RPPA) data, DNA methylation data, and limited clinical data related to survival. For a complete breakdown of available data types per cancer study go to the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp).
 
 # Can I use figures from the Portal in my publications or presentations?
 
@@ -59,7 +59,7 @@ We store mutation data for published cancer studies. We do not, however store mu
 
 # Does the portal contain cancer study X?
 
-Check out the [Data Sets Page](data_sets.jsp) for the complete set of cancer studies currently stored in the portal. If you do not see your specific cancer study of interest, please contact us directly, and we will let you know if it's in the queue.
+Check out the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp) for the complete set of cancer studies currently stored in the portal. If you do not see your specific cancer study of interest, please contact us directly, and we will let you know if it's in the queue.
 
 # What kind of clinical data is stored in the portal?
 
@@ -117,7 +117,7 @@ These levels are derived from the copy-number analysis algorithms GISTIC or RAE,
 
 # What are the sources of biological network data?
 
-The sources of biological network data are listed [here](networks.jsp).
+The sources of biological network data are listed [here](http://www.cbioportal.org/networks.jsp).
 
 # How do I get updates on new portal developments and new data sets?
 

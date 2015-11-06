@@ -10,22 +10,22 @@
 # October 6, 2015
 
 *   **New TCGA data**:
-    *   [Breast Invasive Carcinoma (TCGA, Cell 2015)](study.do?cancer_study_id=brca_tcga_pub2015)
-    *   [Prostate Adenocarcinoma (TCGA, in press)](study.do?cancer_study_id=prad_tcga_pub)
-    *   [Uveal Melanoma (TCGA, Provisional)](study.do?cancer_study_id=uvm_tcga)
+    *   [Breast Invasive Carcinoma (TCGA, Cell 2015)](http://www.cbioportal.org/study.do?cancer_study_id=brca_tcga_pub2015)
+    *   [Prostate Adenocarcinoma (TCGA, in press)](http://www.cbioportal.org/study.do?cancer_study_id=prad_tcga_pub)
+    *   [Uveal Melanoma (TCGA, Provisional)](http://www.cbioportal.org/study.do?cancer_study_id=uvm_tcga)
 *   **Added data** of 763 samples from 12 published studies:
-    *   [Small Cell Lung Cancer (U Cologne, Nature 2015)](study.do?cancer_study_id=sclc_ucologne_2015)
-    *   [Uterine Carcinosarcoma (JHU, Nat Commun 2014)](study.do?cancer_study_id=ucs_jhu_2014)
-    *   [Microdissected Pancreatic Cancer Whole Exome Sequencing (UTSW, Nat Commun 2015)](study.do?cancer_study_id=paad_utsw_2015)
-    *   [Pancreatic Neuroendocrine Tumors (JHU, Science 2011)](study.do?cancer_study_id=panet_jhu_2011)
-    *   [Renal Non-Clear Cell Carcinoma (Genentech, Nat Genet 2014)](study.do?cancer_study_id=nccrcc_genentech_2014)
-    *   [Infant MLL-Rearranged Acute Lymphoblastic Leukemia (St Jude, Nat Genet 2015)](study.do?cancer_study_id=all_stjude_2015)
-    *   [Rhabdomyosarcoma (NIH, Cancer Discov 2014)](study.do?cancer_study_id=rms_nih_2014)
-    *   [Thymic epithelial tumors (NCI, Nat Genet 2014)](study.do?cancer_study_id=tet_nci_2014)
-    *   [Pediatric Ewing Sarcoma (DFCI, Cancer Discov 2014)](study.do?cancer_study_id=es_dfarber_broad_2014)
-    *   [Ewing Sarcoma (Institut Cuire, Cancer Discov 2014)](study.do?cancer_study_id=es_iocurie_2014)
-    *   [Cutaneous squamous cell carcinoma (DFCI, Clin Cancer Res 2015)](study.do?cancer_study_id=cscc_dfarber_2015)
-    *   [Gallbladder Carcinoma (Shanghai, Nat Genet 2014)](study.do?cancer_study_id=gbc_shanghai_2014)
+    *   [Small Cell Lung Cancer (U Cologne, Nature 2015)](http://www.cbioportal.org/study.do?cancer_study_id=sclc_ucologne_2015)
+    *   [Uterine Carcinosarcoma (JHU, Nat Commun 2014)](http://www.cbioportal.org/study.do?cancer_study_id=ucs_jhu_2014)
+    *   [Microdissected Pancreatic Cancer Whole Exome Sequencing (UTSW, Nat Commun 2015)](http://www.cbioportal.org/study.do?cancer_study_id=paad_utsw_2015)
+    *   [Pancreatic Neuroendocrine Tumors (JHU, Science 2011)](http://www.cbioportal.org/http://www.cbioportal.org/study.do?cancer_study_id=panet_jhu_2011)
+    *   [Renal Non-Clear Cell Carcinoma (Genentech, Nat Genet 2014)](http://www.cbioportal.org/study.do?cancer_study_id=nccrcc_genentech_2014)
+    *   [Infant MLL-Rearranged Acute Lymphoblastic Leukemia (St Jude, Nat Genet 2015)](http://www.cbioportal.org/study.do?cancer_study_id=all_stjude_2015)
+    *   [Rhabdomyosarcoma (NIH, Cancer Discov 2014)](http://www.cbioportal.org/study.do?cancer_study_id=rms_nih_2014)
+    *   [Thymic epithelial tumors (NCI, Nat Genet 2014)](http://www.cbioportal.org/study.do?cancer_study_id=tet_nci_2014)
+    *   [Pediatric Ewing Sarcoma (DFCI, Cancer Discov 2014)](http://www.cbioportal.org/study.do?cancer_study_id=es_dfarber_broad_2014)
+    *   [Ewing Sarcoma (Institut Cuire, Cancer Discov 2014)](http://www.cbioportal.org/study.do?cancer_study_id=es_iocurie_2014)
+    *   [Cutaneous squamous cell carcinoma (DFCI, Clin Cancer Res 2015)](http://www.cbioportal.org/study.do?cancer_study_id=cscc_dfarber_2015)
+    *   [Gallbladder Carcinoma (Shanghai, Nat Genet 2014)](http://www.cbioportal.org/study.do?cancer_study_id=gbc_shanghai_2014)
 
 # August 21, 2015
 
@@ -55,7 +55,7 @@
     *   Query page: better search functions to find cancer studies
     *   OncoPrints now support color coding of different mutation types
     *   OncoPrints now support multiple clinical annotation tracks
-    *   [**OncoPrinter tool**](oncoprinter.jsp) now supports mRNA expression changes  
+    *   [**OncoPrinter tool**](http://www.cbioportal.org/oncoprinter.jsp) now supports mRNA expression changes  
         ![Oncoprint with multiple clinical tracks](images/previews/multi-clinical-track-oncoprint.png)
 
 # January 6, 2015
@@ -70,12 +70,12 @@
     *   Added complete and up-to-date **clinical data** for all **TCGA** provisional studies
     *   All TCGA data updated to the Firehose run of July 15, 2014
     *   New TCGA provisional studies: Esophageal cancer, Pheochromocytoma and Paraganglioma (PCPG)
-    *   New published TCGA studies: [Thyroid Cancer](study.do?cancer_study_id=thca_tcga_pub) and [Kidney Chromophobe](study.do?cancer_study_id=kich_tcga_pub)
+    *   New published TCGA studies: [Thyroid Cancer](http://www.cbioportal.org/study.do?cancer_study_id=thca_tcga_pub) and [Kidney Chromophobe](http://www.cbioportal.org/study.do?cancer_study_id=kich_tcga_pub)
 *   **Added data** of 172 samples from 4 published studies:
-    *   [Cholangiocarcinoma (National University of Singapore, Nature Genetics 2012)](study.do?cancer_study_id=chol_nus_2012)
-    *   [Cholangiocarcinoma (National Cancer Centre of Singapore, Nature Genetics 2013)](study.do?cancer_study_id=chol_nccs_2013)
-    *   [Intrahepatic Cholangiocarcinoma (Johns Hopkins University, Nature Genetics 2013)](study.do?cancer_study_id=chol_jhu_2013)
-    *   [Bladder Cancer (MSKCC, Eur Urol 2014)](study.do?cancer_study_id=blca_mskcc_solit_2014)
+    *   [Cholangiocarcinoma (National University of Singapore, Nature Genetics 2012)](http://www.cbioportal.org/study.do?cancer_study_id=chol_nus_2012)
+    *   [Cholangiocarcinoma (National Cancer Centre of Singapore, Nature Genetics 2013)](http://www.cbioportal.org/study.do?cancer_study_id=chol_nccs_2013)
+    *   [Intrahepatic Cholangiocarcinoma (Johns Hopkins University, Nature Genetics 2013)](http://www.cbioportal.org/study.do?cancer_study_id=chol_jhu_2013)
+    *   [Bladder Cancer (MSKCC, Eur Urol 2014)](http://www.cbioportal.org/study.do?cancer_study_id=blca_mskcc_solit_2014)
 *   **New features**:
     *   Redesigned **Mutual Exclusivity** tab
     *   Added **correlation scores** for scatter plots on the Plots tab
@@ -84,23 +84,23 @@
 # October 24, 2014
 
 *   Added data of 885 samples from 11 published studies:
-    *   [Colorectal Adenocarcinoma Triplets (MSKCC, Genome Biology 2014)](study.do?cancer_study_id=coadread_mskcc)
-    *   [Esophageal Squamous Cell Carcinoma (ICGC, Nature 2014)](study.do?cancer_study_id=escc_icgc)
-    *   [Malignant Peripheral Nerve Sheath Tumor (MSKCC, Nature Genetics 2014)](study.do?cancer_study_id=mpnst_mskcc)
-    *   [Melanoma (Broad/Dana Farber, Nature 2012)](study.do?cancer_study_id=skcm_broad_dfarber)
-    *   [Nasopharyngeal Carcinoma (National University Singapore, Nature Genetics 2014)](study.do?cancer_study_id=npc_nusingapore)
-    *   [Prostate Adenocarcinoma CNA study (MSKCC, PNAS 2014)](index.do?cancer_study_id=prad_mskcc_2014)
-    *   [Prostate Adenocarcinoma Organoids (MSKCC, Cell 2014)](study.do?cancer_study_id=prad_mskcc_cheny1_organoids_2014)
-    *   [Stomach Adenocarcinoma (TCGA, Nature 2014)](study.do?cancer_study_id=stad_tcga_pub)
-    *   [Stomach Adenocarcinoma (Pfizer and University of Hong Kong, Nature Genetics 2014)](study.do?cancer_study_id=stad_pfizer_uhongkong)
-    *   [Stomach Adenocarcinoma (University of Hong Kong, Nature Genetics 2011)](study.do?cancer_study_id=stad_uhongkong)
-    *   [Stomach Adenocarcinoma (University of Tokyo, Nature Genetics 2014)](study.do?cancer_study_id=stad_utokyo)
+    *   [Colorectal Adenocarcinoma Triplets (MSKCC, Genome Biology 2014)](http://www.cbioportal.org/study.do?cancer_study_id=coadread_mskcc)
+    *   [Esophageal Squamous Cell Carcinoma (ICGC, Nature 2014)](http://www.cbioportal.org/study.do?cancer_study_id=escc_icgc)
+    *   [Malignant Peripheral Nerve Sheath Tumor (MSKCC, Nature Genetics 2014)](http://www.cbioportal.org/study.do?cancer_study_id=mpnst_mskcc)
+    *   [Melanoma (Broad/Dana Farber, Nature 2012)](http://www.cbioportal.org/study.do?cancer_study_id=skcm_broad_dfarber)
+    *   [Nasopharyngeal Carcinoma (National University Singapore, Nature Genetics 2014)](http://www.cbioportal.org/study.do?cancer_study_id=npc_nusingapore)
+    *   [Prostate Adenocarcinoma CNA study (MSKCC, PNAS 2014)](http://www.cbioportal.org/study.do?cancer_study_id=prad_mskcc_2014)
+    *   [Prostate Adenocarcinoma Organoids (MSKCC, Cell 2014)](http://www.cbioportal.org/study.do?cancer_study_id=prad_mskcc_cheny1_organoids_2014)
+    *   [Stomach Adenocarcinoma (TCGA, Nature 2014)](http://www.cbioportal.org/study.do?cancer_study_id=stad_tcga_pub)
+    *   [Stomach Adenocarcinoma (Pfizer and University of Hong Kong, Nature Genetics 2014)](http://www.cbioportal.org/study.do?cancer_study_id=stad_pfizer_uhongkong)
+    *   [Stomach Adenocarcinoma (University of Hong Kong, Nature Genetics 2011)](http://www.cbioportal.org/study.do?cancer_study_id=stad_uhongkong)
+    *   [Stomach Adenocarcinoma (University of Tokyo, Nature Genetics 2014)](http://www.cbioportal.org/study.do?cancer_study_id=stad_utokyo)
 
 # August 8, 2014
 
 *   Released two new tools
-    *   [Oncoprinter](oncoprinter.jsp) lets you create Oncoprints from your own, custom data
-    *   [MutationMapper](mutation_mapper.jsp) draws mutation diagrams (lollipop plots) from your custom data
+    *   [Oncoprinter](http://www.cbioportal.org/oncoprinter.jsp) lets you create Oncoprints from your own, custom data
+    *   [MutationMapper](http://www.cbioportal.org/mutation_mapper.jsp) draws mutation diagrams (lollipop plots) from your custom data
 
 # May 21, 2014
 
@@ -109,7 +109,7 @@
 # May 12, 2014
 
 *   Improved study summary page including survival analysis based on clinical attributes  
-    e.g. [TCGA Endometrial Cancer cohort](study.do?cancer_study_id=ucec_tcga_pub)  
+    e.g. [TCGA Endometrial Cancer cohort](http://www.cbioportal.org/study.do?cancer_study_id=ucec_tcga_pub)  
     ![Study view](images/previews/study_view.png)
 
 # March 27, 2014
@@ -171,7 +171,7 @@
 # October 21, 2013
 
 *   Improved interface for survival plots, including information on individual samples via mouse-over
-*   New fusion glyph in OncoPrints    [![FGFR3 fusions in head and neck carcinoma](images/previews/fusion-in-oncoprint.png)](index.do?cancer_study_id=hnsc_tcga_pub&genetic_profile_ids_PROFILE_MUTATION_EXTENDED=hnsc_tcga_pub_mutations&genetic_profile_ids_PROFILE_COPY_NUMBER_ALTERATION=hnsc_tcga_pub_gistic&Z_SCORE_THRESHOLD=2.0&RPPA_SCORE_THRESHOLD=2.0&data_priority=0&case_set_id=hnsc_tcga_pub_sequenced&case_ids=&gene_set_choice=user-defined-list&gene_list=FGFR3%3A+AMP+MUT%3B%0D%0A%0D%0A%0D%0A%0D%0A%0D%0A%0D%0A&clinical_param_selection=null&tab_index=tab_visualize&Action=Submit)
+*   New fusion glyph in OncoPrints    [![FGFR3 fusions in head and neck carcinoma](images/previews/fusion-in-oncoprint.png)](http://www.cbioportal.org/index.do?cancer_study_id=hnsc_tcga_pub&genetic_profile_ids_PROFILE_MUTATION_EXTENDED=hnsc_tcga_pub_mutations&genetic_profile_ids_PROFILE_COPY_NUMBER_ALTERATION=hnsc_tcga_pub_gistic&Z_SCORE_THRESHOLD=2.0&RPPA_SCORE_THRESHOLD=2.0&data_priority=0&case_set_id=hnsc_tcga_pub_sequenced&case_ids=&gene_set_choice=user-defined-list&gene_list=FGFR3%3A+AMP+MUT%3B%0D%0A%0D%0A%0D%0A%0D%0A%0D%0A%0D%0A&clinical_param_selection=null&tab_index=tab_visualize&Action=Submit)
 *   Improved cross-cancer query: new alteration frequency histogram (example below - query gene: CDKN2A) and mutation diagram
 
     <center>![Cross Cancer Query](images/previews/cross_cancer.png)</center>
@@ -190,7 +190,7 @@
 
 *   Multi-gene correlation plots.
 *   Variant allele frequency distribution plots for individual tumor samples.
-*   Tissue images for TCGA samples in the patient view, via [Digital Slide Archive](http://cancer.digitalslidearchive.net/). [Example](case.do?cancer_study_id=ucec_tcga&case_id=TCGA-BK-A0CC#images).
+*   Tissue images for TCGA samples in the patient view, via [Digital Slide Archive](http://cancer.digitalslidearchive.net/). [Example](http://www.cbioportal.org/case.do?cancer_study_id=ucec_tcga&case_id=TCGA-BK-A0CC#images).
 
 # July 16, 2013
 
@@ -250,7 +250,7 @@
     *   Summary of **mutations** and **copy-number alterations** of interest
     *   **Clinical trial** information
     *   TCGA **Pathology Reports**
-*   New **cancer summary view** (Example [Endometrial Cancer](study.do?cancer_study_id=ucec_tcga))
+*   New **cancer summary view** (Example [Endometrial Cancer](http://www.cbioportal.org/study.do?cancer_study_id=ucec_tcga))
 *   **Updated drug data** from KEGG DRUG and NCI Cancer Drugs (aggregated by [PiHelper](https://bitbucket.org/armish/pihelper))
 
 # October 22, 2012
@@ -259,7 +259,7 @@
 *   **COSMIC data** added to Mutation Details (via Oncotator).
 *   All predicted functional impact scores are updated to **Mutation Assessor 2.0**.
 *   Users can now base queries on genes in recurrent regions of copy-number alteration (from **GISTIC** via Firehose).
-*   The [Onco Query Language (OQL)](onco_query_lang_desc.jsp) now supports queries for specific mutations or mutation types.
+*   The [Onco Query Language (OQL)](http://www.cbioportal.org/onco_query_lang_desc.jsp) now supports queries for specific mutations or mutation types.
 *   Data sets added that match the data of all TCGA publications (GBM, ovarian, colorectal, and lung squamous).
 
 # July 18, 2012
@@ -305,7 +305,7 @@
 *   New **gene symbol validation** service. You can now use gene aliases and/or Entrez Gene IDs within your gene sets.
 *   **Links to IGV** for visualization of DNA copy-number changes.
 *   Background information from the [Sanger Cancer Gene Census](http://www.sanger.ac.uk/genetics/CGP/Census/).
-*   Two **new [Tutorials](tutorial.jsp)** to get you quickly started in using the portal.  
+*   Two **new [Tutorials](http://www.cbioportal.org/tutorial.jsp)** to get you quickly started in using the portal.  
 
 # November 14, 2011
 
@@ -317,7 +317,7 @@
 # September 3, 2011
 
 *   You can now query across different cancer studies (feature available directly from the home page).
-*   Our [MATLAB CGDS Cancer Genomics Toolbox](cgds_r.jsp) is now available. The toolbox enables you to download data from the cBio Portal, and import it directly into MATLAB.
+*   Our [MATLAB CGDS Cancer Genomics Toolbox](http://www.cbioportal.org/cgds_r.jsp) is now available. The toolbox enables you to download data from the cBio Portal, and import it directly into MATLAB.
 *   The code for the cBio Portal has now been fully open sourced, and made available at [Google Code](http://code.google.com/p/cbio-cancer-genomics-portal/). If you would like to join our open source efforts and make the portal even better, drop us an email.  
 
 # March 2, 2011
@@ -326,9 +326,9 @@ New plotting features and other improvements:
 
 *   Correlation plots that show the relationship between different data types for individual genes.
 *   Survival analysis - assess survival differences between altered and non-altered patient sets.
-*   Updated [R Package](cgds_r.jsp) with support for correlation plots and general improvements for retrieving and accessing data in R data frames.
-*   The [Web Interface](web_api.jsp) now supports basic clinical data, e.g. survival data.
-*   [Networks](networks.jsp) for pathway analysis are now available for download.
+*   Updated [R Package](http://www.cbioportal.org/cgds_r.jsp) with support for correlation plots and general improvements for retrieving and accessing data in R data frames.
+*   The [Web Interface](http://www.cbioportal.org/web_api.jsp) now supports basic clinical data, e.g. survival data.
+*   [Networks](http://www.cbioportal.org/networks.jsp) for pathway analysis are now available for download.
 
 <center>![Survival Analysis](images/previews/ova_survival_60_percent.png)</center>
 
@@ -339,13 +339,13 @@ Several new features, including:
 *   Redesigned and streamlined user interface, based on user feedback and usability testing.
 *   Advanced support for gene-specific alterations. For example, users can now view mutations within TP53, and ignore copy number alterations, or only view amplifications of EGFR, and ignore deletions.
 *   Improved performance.
-*   [Frequently Asked Questions](faq.jsp) document released.
-*   Updated [Video Tutorial](video.jsp).  
+*   [Frequently Asked Questions](http://www.cbioportal.org/faq.jsp) document released.
+*   Updated [Video Tutorial](http://www.cbioportal.org/video.jsp).  
 
 # November 4, 2010
 
-*   Enhanced [Oncoprints](faq.jsp#what-are-oncoprints), enabling users to quickly visualize genomic alterations across many cases. Oncoprints now also work in all major browsers, including Firefox, Chrome, Safari, and Internet Explorer.
-*   Official release of our [Web Interface](web_api.jsp), enabling programmatic access to all data.
-*   Official release of our [R Package](cgds_r.jsp), enabling programmatic access to all data from the R platform for statistical computing.
+*   Enhanced [Oncoprints](http://www.cbioportal.org/faq.jsp#what-are-oncoprints), enabling users to quickly visualize genomic alterations across many cases. Oncoprints now also work in all major browsers, including Firefox, Chrome, Safari, and Internet Explorer.
+*   Official release of our [Web Interface](http://www.cbioportal.org/web_api.jsp), enabling programmatic access to all data.
+*   Official release of our [R Package](http://www.cbioportal.org/cgds_r.jsp), enabling programmatic access to all data from the R platform for statistical computing.
 
 <center>![OncoPrints](images/previews/gbm_oncoprint.png)</center>
