@@ -117,7 +117,7 @@ Next, please read the Wiki page on [User Authorization](User-Authorization), and
 
 ## Modifying MSKCCPortalUserDetailsService.java
 
-This step requires that you make a modest amount of code changes.  You can either choose to modify:  [MSKCCPortalUserDetailsService.java](https://github.com/cBioPortal/cbioportal/blob/948b6833ea0d34f03e0f20c57382d0d52c2b4934/core/src/main/java/org/mskcc/cbio/portal/authentication/saml/MSKCCPortalUserDetailsService.java), or copy it and use as a reference.
+This step requires that you make a modest amount of code changes.  You can either choose to modify:  [MSKCCPortalUserDetailsService.java](https://github.com/cBioPortal/cbioportal/blob/master/core/src/main/java/org/mskcc/cbio/portal/authentication/saml/MSKCCPortalUserDetailsService.java), or copy it and use as a reference.
 
 To get MSKCCPortalUserDetailsService.java working with OneLogin, you only need to make two changes:
 
