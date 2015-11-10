@@ -19,6 +19,7 @@
 *   [What is GISTIC? What is RAE?](#what-is-gistic-what-is-rae)
 *   [What do "-2", "-1", "0", "1", and "2" mean in the copy-number data?](#what-do-2-1-0-1-and-2-mean-in-the-copy-number-data)
 *   [What are the sources of biological network data?](#what-are-the-sources-of-biological-network-data)
+*   [How does cBioPortal handle duplicate samples / sample IDs across different studies?](#how-does-cbioportal-handle-duplicate-samples-sample-ids-across-different-studies) 
 *   [How do I get updates on new portal developments and new data sets?](#how-do-i-get-updates-on-new-portal-developments-and-new-data-sets)
 *   [What if I have other questions / comments?](#what-if-i-have-other-questions-comments)
 
@@ -118,6 +119,10 @@ These levels are derived from the copy-number analysis algorithms GISTIC or RAE,
 # What are the sources of biological network data?
 
 The sources of biological network data are listed [here](http://www.cbioportal.org/networks.jsp).
+
+# How does cBioPortal handle duplicate samples / sample IDs across different studies?
+
+...
 
 # How do I get updates on new portal developments and new data sets?
 
