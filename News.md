@@ -1,11 +1,12 @@
-# October 15, 2015
-
+# November 9, 2015
 *   **New features**:
-    *   Link out to MyCancerGenome.org for mutations
-    *   Summary of selection criteria in the study page
+    *   Links to MyCancerGenome.org for mutations
+<img width="657" alt="screen shot 2015-11-09 at 6 47 19 pm" src="https://cloud.githubusercontent.com/assets/11892704/11050295/9745f78c-8712-11e5-8690-a9a04c4455fb.png">
+    *   Improved display of selection samples on the study view page
 *   **Improvements**:
-    *   Extended the enrichment analysis to all genes
-    *   Reimplemented Network tab based on Cytoscape.js (Adobe Flash is no longer required)
+    *   "Enrichments" analysis is now run across all genes
+    *   The "Network" tab is now using Cytoscape.js (Adobe Flash is no longer required)
+
 
 # October 6, 2015
 
