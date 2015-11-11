@@ -19,9 +19,9 @@
 *   [What is GISTIC? What is RAE?](#what-is-gistic-what-is-rae)
 *   [What do "-2", "-1", "0", "1", and "2" mean in the copy-number data?](#what-do-2-1-0-1-and-2-mean-in-the-copy-number-data)
 *   [What are the sources of biological network data?](#what-are-the-sources-of-biological-network-data)
-*   [How does cBioPortal handle duplicate samples / sample IDs across different studies?](#how-does-cbioportal-handle-duplicate-samples-sample-ids-across-different-studies) 
+*   [How does cBioPortal handle duplicate samples or sample IDs across different studies?](#how-does-cbioportal-handle-duplicate-samples-or-sample-ids-across-different-studies) 
 *   [How do I get updates on new portal developments and new data sets?](#how-do-i-get-updates-on-new-portal-developments-and-new-data-sets)
-*   [What if I have other questions / comments?](#what-if-i-have-other-questions-comments)
+*   [What if I have other questions or comments?](#what-if-i-have-other-questions-or-comments)
 
 </div>
 
