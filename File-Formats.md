@@ -1,5 +1,3 @@
-title: File Formats 
-
 * [Introduction](#introduction)
 * [Formats](#formats)
     * [Cancer Study](#cancer-study)
