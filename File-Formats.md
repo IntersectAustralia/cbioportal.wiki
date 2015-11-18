@@ -1,4 +1,4 @@
-# File Formats 
+title: File Formats 
 
 * [Introduction](#introduction)
 * [Formats](#formats)
