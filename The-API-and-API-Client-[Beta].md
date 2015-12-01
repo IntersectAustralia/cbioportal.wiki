@@ -29,11 +29,13 @@ Arguments (which can be passed in the argument string when using the API directl
 
 getCancerTypes
 
-```{  
+```
+{  
 	"id": "brca",  
 	"name":"Invasive Breast Carcinoma",  
 	"color":"HotPink"  
-}```
+}
+```
 
 Optional: "cancer_type_ids": List of cancer type ids
 
@@ -42,12 +44,14 @@ Optional: "cancer_type_ids": List of cancer type ids
 
 getSampleClinicalData
 
-```{
+```
+{
 	"attr_id":"TUMOR",
 	"attr_val":"T3",
 	"study_id":"brca_tcga_pub",
 	"sample_id":"TCGA-A2-A0T2-01"
-}```
+}
+```
 
 Required:  
 -"study_id": Cancer study id  
@@ -58,12 +62,14 @@ Optional: "sample_ids":  List of sample ids
 ## Patient Clinical Data ##
 /api/clinicaldata/patients
 getPatientClinicalData
+```
 {
 	"attr_id":"GENDER",
 	"attr_val":"FEMALE",
 	"study_id":"brca_tcga_pub",
 	"patient_id":"TCGA-A2-A0T2"
 }
+```
 Required:  
 -"study_id": Cancer study id  
 -"attribute_ids": List of attribute ids
@@ -75,14 +81,16 @@ Optional: "patient_ids":  List of patient ids
 
 getSampleClinicalAttributes
 
-```{
+```
+{
 	"attr_id":"TUMOR",
 	"display_name":"Tumor",
 	"description":"Tumor",
 	"datatype":"STRING",
 	"is_patient_attribute":"0",
 	"priority":"1"
-}```
+}
+```
 
 Optional:  
 -"study_id": Cancer study id  
@@ -93,14 +101,16 @@ Optional:
 
 getPatientClinicalAttributes
 
-```{
+```
+{
 	"attr_id":"GENDER",
 	"display_name":"Person Gender",
 	"description":"Patient gender.",
 	"datatype":"STRING",
 	"is_patient_attribute":"1",
 	"priority":"1"
-}```
+}
+```
 
 Optional:  
 -"study_id": Cancer study id  
@@ -111,10 +121,12 @@ Optional:
 
 getGenes
 
-```{
+```
+{
 	"hugo_gene_symbol":"BRCA1",
 	"entrez_gene_id":672
-}```
+}
+```
 Optional: "hugo_gene_symbols": List of genes
 
 ## Genetic Profiles ##
@@ -122,7 +134,8 @@ Optional: "hugo_gene_symbols": List of genes
 
 getGeneticProfiles
 
-```{
+```
+{
 	"id":"brca_tcga_pub_gistic",
 	"name":"Putative copy-number alterations from GISTIC",
 	"description":"Putative copy-number from GISTIC 2.0. Values: -2 = homozygous deletion; -1 = hemizygous deletion; 0 = neutral / no change; 1 = gain; 2 = high level amplification.",
@@ -130,7 +143,8 @@ getGeneticProfiles
 	"study_id":"brca_tcga_pub",
 	"genetic_alteration_type":"COPY_NUMBER_ALTERATION",
 	"show_profile_in_analysis_tab":false
-}```
+}
+```
 
 Optional:  
 -"study_id": Cancer study id  
@@ -141,13 +155,15 @@ Optional:
 
 getPatientLists
 
-```{
+```
+{
 	"id":"brca_tcga_pub_log2CNA",
 	"name":"Tumors log2 copy-number",
 	"description":"All tumors with log2 copy-number data (778 samples)",
 	"study_id":"brca_tcga_pub",
 	"patient_ids":["TCGA-A8-A06N","TCGA-A8-A06O","TCGA-A8-A06Q",...]
-}```
+}
+```
 
 Optional:  
 -"study_id": Cancer study id  
@@ -158,10 +174,12 @@ Optional:
 
 getPatients
 
-```{
+```
+{
 	"id":"TCGA-A2-A0T2",
 	"study_id":"brca_tcga_pub"
-}```
+}
+```
 
 Required: "study_id": Cancer study id
 
@@ -173,17 +191,20 @@ Optional: "patient_ids": List of patient ids
 getGeneticProfileData
 
 ###Non-mutation profiles:###
-```{
+```
+{
 	"genetic_profile_id":"brca_tcga_pub_log2CNA",
 	"entrez_gene_id":672,
 	"hugo_gene_symbol":"BRCA1",
 	"sample_id":"TCGA-A1-A0SB-01",
 	"study_id":"brca_tcga_pub",
 	"profile_data":"0.044"
-}```
+}
+```
 
 ###Mutation profiles:###
-```{
+```
+{
 	"genetic_profile_id":"brca_tcga_pub_mutations",
 	"entrez_gene_id":672,
 	"hugo_gene_symbol":"BRCA1",
@@ -207,7 +228,8 @@ getGeneticProfileData
 	"variant_read_count_tumor":"-1",
 	"reference_read_count_normal":"-1",
 	"variant_read_count_normal":"-1"
-}```
+}
+```
 
 Required:  
 -"genetic_profile_ids": List of genetic profile ids  
@@ -220,12 +242,14 @@ Optional: "sample_ids": List of sample ids
 
 getSamples
 
-```{
+```
+{
 	"id":"TCGA-A2-A0T2-01",
 	"sample_type":"Primary Solid Tumor",
 	"patient_id":"TCGA-A2-A0T2",
 	"study_id":"brca_tcga_pub"
-}```
+}
+```
 
 Required: "study_id": Cancer study id
 
@@ -236,7 +260,8 @@ Optional: "sample_ids": List of sample ids
 
 getStudies
 
-```{
+```
+{
 	"id":"brca_tcga_pub",
 	"type_of_cancer":"brca",
 	"name":"Breast Invasive Carcinoma (TCGA, Nature 2012)",
@@ -245,6 +270,7 @@ getStudies
 	"pmid":23000897,
 	"citation":"TCGA, Nature 2012",
 	"groups":"PUBLIC"
-}```
+}
+```
 
 Optional: "study_ids": List of study ids
