@@ -4,7 +4,8 @@ You can use our REST-ful API to access data using either GET or POST requests, o
 
 ```window.cbioportal_client.getCancerTypes().then(function(data) {
       // Do something with 'data'
-   });``` 
+   });
+``` 
 
 The available calls follow.
 ### Format of this page ###
