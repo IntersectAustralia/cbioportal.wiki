@@ -518,3 +518,13 @@ d) ***EVENT_TYPE: IMAGING***
  i) ***cancer_study_identifier***: A string used to uniquely identify this cancer study within the database, e.g., "brca_joneslab_2013". This identifier will be used throughout the remaining cancer study data files.
 
  ii) ***genetic_alteration_type***: TIMELINE.
+
+ iii) ***datatype***: TIMELINE
+
+ iv) ***stable_id***: typically the cancer_study_identifier with an "_timeline".
+
+ v) ***show_profile_in_analysis_tab***: false.
+
+ vi) ***profile_name***: A name for the timeline data, e.g., "Timeline".
+
+ vii) ***profile_description***: A description of the timeline data, e.g., "Treatment data" 
