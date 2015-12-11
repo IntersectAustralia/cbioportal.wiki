@@ -480,7 +480,7 @@ The timeline data is a representation of the various events that occur during th
    
  ii) ***START_DATE(required)***: This is start point of any event, calculated in days from the date of diagnosis (which will act   as point zero on the timeline scale).
    
- iii) ***STOP_DATE (depending upon event type)***: Only required if the EVENT_TYPE is TREATMENT. The end date is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale).
+ iii) ***STOP_DATE (depending upon event type)***: Only required if the EVENT_TYPE is TREATMENT. The end date is calculated in days from the date of diagnosis (which will act as point zero on the timeline scale). It must not be set for event type SPECIMEN.
    
  iv) ***EVENT_TYPE***: In this category, the event type is defined. This can be TREATMENT, STATUS, SPECIMEN, IMAGING or SURGERY
 
