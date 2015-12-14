@@ -1,13 +1,13 @@
 
 # December 1, 2015
-*   **New feature**: Annotated statistically recurrent hotspots, via new algorithm by [Chang et al. 2015](http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.3391.html)
+*   **New feature**: Annotated statistically recurrent hotspots, via new algorithm by [Chang et al. 2015](http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.3391.html)</br>
         ![Annotate recurrent hotspots](https://cloud.githubusercontent.com/assets/840895/11794851/7729839e-a281-11e5-9413-12dc885b947d.png)
 
 
 # November 9, 2015
 *   **New features**:
-    *   Links to MyCancerGenome.org for mutations
-        <img width="657" alt="screen shot 2015-11-09 at 6 47 19 pm" src="https://cloud.githubusercontent.com/assets/11892704/11050295/9745f78c-8712-11e5-8690-a9a04c4455fb.png">
+    *   Links to MyCancerGenome.org for mutations<br/>
+        ![Link to MyCancerGenome.org](https://cloud.githubusercontent.com/assets/11892704/11050295/9745f78c-8712-11e5-8690-a9a04c4455fb.png)
     *   Improved display of selection samples on the study view page
 *   **Improvements**:
     *   "Enrichments" analysis is now run across all genes
