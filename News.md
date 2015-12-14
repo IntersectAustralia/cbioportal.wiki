@@ -1,7 +1,7 @@
 # November 9, 2015
 *   **New features**:
     *   Links to MyCancerGenome.org for mutations
-<img width="657" alt="screen shot 2015-11-09 at 6 47 19 pm" src="https://cloud.githubusercontent.com/assets/11892704/11050295/9745f78c-8712-11e5-8690-a9a04c4455fb.png">
+        <img width="657" alt="screen shot 2015-11-09 at 6 47 19 pm" src="https://cloud.githubusercontent.com/assets/11892704/11050295/9745f78c-8712-11e5-8690-a9a04c4455fb.png">
     *   Improved display of selection samples on the study view page
 *   **Improvements**:
     *   "Enrichments" analysis is now run across all genes
