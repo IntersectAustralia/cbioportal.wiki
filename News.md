@@ -2,7 +2,7 @@
 *   **New features**:
     *   Genes can be queried directly in the study view page
     *   RNA-seq expression analysis across TCGA studies<br/>
-        ![cross cancer expression](https://cloud.githubusercontent.com/assets/840895/11813484/baa449ae-a30f-11e5-8656-9de6b630ac3c.png)
+        ![cross cancer expression](https://cloud.githubusercontent.com/assets/840895/11821643/8c9a6de4-a338-11e5-83d1-a9e92cb6dfb6.png)
 *   **Improvement**:
     *   The 3D structures in "Mutations" tab are now rendered by 3Dmol.js (previously JSmol)
 
