@@ -1,3 +1,10 @@
+# Next release
+*   **New features**:
+    *   Genes can be queried directly in the study view page
+    *   RNA-seq expression analysis across TCGA studies<br/>
+        ![cross cancer expression](https://cloud.githubusercontent.com/assets/840895/11813484/baa449ae-a30f-11e5-8656-9de6b630ac3c.png)
+*   **Improvement**:
+    *   The 3D structures in "Mutations" tab are now rendered by 3Dmol.js (previously JSmol)
 
 # December 1, 2015
 *   **New feature**: Annotated statistically recurrent hotspots, via new algorithm by [Chang et al. 2015](http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.3391.html)</br>
