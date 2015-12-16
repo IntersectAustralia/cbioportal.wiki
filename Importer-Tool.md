@@ -57,7 +57,7 @@ $PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.pr
 The following command is used to import case lists into the cBioPortal database:
 
 ```
-$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-patient-list --meta-filename /path-to-case-list/case-list.txt
+$PORTAL_HOME/core/src/main/scripts/cbioportalImporter.py --jvm-args "-Dspring.profiles.active=dbcp -cp $PORTAL_HOME/core/target/core-1.0-SNAPSHOT.jar" --command import-case-list --meta-filename /path-to-case-list/case-list.txt
 ```
 
 The [case-list.txt](File-Formats#case-lists) file should conform to the file format describe on the File Formats wiki page.
