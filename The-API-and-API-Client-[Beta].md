@@ -167,7 +167,7 @@ getSampleLists
 
 Optional:  
 -"study_id": Cancer study id  
--"patient_list_ids": List of patient list ids
+-"sample_list_ids": List of patient list ids
 
 ## Patients ##
 /api/patients
