@@ -151,9 +151,9 @@ Optional:
 -"genetic_profile_ids": List of genetic profile ids
 
 ## Patient Lists ##
-/api/patientlists
+/api/samplelists
 
-getPatientLists
+getSampleLists
 
 ```
 {
@@ -161,7 +161,7 @@ getPatientLists
 	"name":"Tumors log2 copy-number",
 	"description":"All tumors with log2 copy-number data (778 samples)",
 	"study_id":"brca_tcga_pub",
-	"patient_ids":["TCGA-A8-A06N","TCGA-A8-A06O","TCGA-A8-A06Q",...]
+	"patient_ids":["TCGA-A8-A06N-01","TCGA-A8-A06O-01","TCGA-A8-A06Q-01",...]
 }
 ```
 
