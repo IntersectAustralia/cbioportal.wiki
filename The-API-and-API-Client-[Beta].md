@@ -150,7 +150,7 @@ Optional:
 -"study_id": Cancer study id  
 -"genetic_profile_ids": List of genetic profile ids
 
-## Patient Lists ##
+## Sample Lists ##
 /api/samplelists
 
 getSampleLists
