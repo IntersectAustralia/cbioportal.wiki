@@ -1,4 +1,4 @@
-# Next release
+# Dec 23, 2015
 *   **New features**:
     *   Selection of genes in the study view to initiate queries
     *   Visualization of RNA-seq expression levels across TCGA studies (cross-cancer queries)<br/>
