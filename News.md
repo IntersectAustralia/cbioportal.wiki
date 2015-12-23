@@ -1,8 +1,9 @@
 # Dec 23, 2015
 *   **New features**:
-    *   Selection of genes in the study view to initiate queries
     *   Visualization of RNA-seq expression levels across TCGA studies (cross-cancer queries)<br/>
         ![cross cancer expression](https://cloud.githubusercontent.com/assets/840895/11821643/8c9a6de4-a338-11e5-83d1-a9e92cb6dfb6.png)
+    *   Selection of genes in the study view to initiate queries<br/>
+        ![query gene in study view](https://cloud.githubusercontent.com/assets/840895/11977489/5af87ca8-a951-11e5-87ad-5c31b0451cc1.png)
 *   **Improvement**:
     *   3-D structures in the "Mutations" tab are now rendered by 3Dmol.js (previously JSmol)
 
