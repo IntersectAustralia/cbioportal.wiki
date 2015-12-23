@@ -6,6 +6,8 @@
         ![query gene in study view](https://cloud.githubusercontent.com/assets/840895/11977489/5af87ca8-a951-11e5-87ad-5c31b0451cc1.png)
 *   **Improvement**:
     *   3-D structures in the "Mutations" tab are now rendered by 3Dmol.js (previously JSmol)
+    *   Improvement performance by code optimization and compressing large data by gzip
+
 
 # December 1, 2015
 *   **New feature**: Annotated statistically recurrent hotspots, via new algorithm by [Chang et al. 2015](http://www.nature.com/nbt/journal/vaop/ncurrent/full/nbt.3391.html)</br>
