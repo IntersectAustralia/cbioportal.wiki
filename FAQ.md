@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 *   [What is the cBioPortal for Cancer Genomics?](#what-is-the-cbioportal-for-cancer-genomics)
 *   [How do I get started?](#how-do-i-get-started)
 *   [What data types are in the portal?](#what-data-types-are-in-the-portal)
