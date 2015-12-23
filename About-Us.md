@@ -7,10 +7,8 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   S. Onur Sumer
 *   Yichao Sun
 *   Hongxin Zhang
-*   Fred Criscuolo
 *   Dong Li
 *   Adam Abeshouse
-*   Gideon Dresdner
 *   Ritika Kundra
 *   Hsiao-Wei Chen
 *   Zachary Heins
@@ -35,7 +33,9 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   Anders Jacobsen
 *   Erik Larsson
 *   Caitlin Byrne
+*   Gideon Dresdner
 *   B. Arman Aksoy
+*   Fred Criscuolo
 
 ## Funding for the cBioPortal for Cancer Genomics is provided in part from:
 
