@@ -1,8 +1,8 @@
 # Frequently Asked Questions
 
-# General Questions
+## General Questions
 
-## What is the cBioPortal for Cancer Genomics?
+### What is the cBioPortal for Cancer Genomics?
 
 The cBioPortal for Cancer Genomics is an open-access, open-source resource for interactive exploration of multidimensional cancer genomics data sets. The cBioPortal significantly lowers the barriers between complex genomic data and cancer researchers who want rapid, intuitive, and high-quality access to molecular profiles and clinical attributes from large-scale cancer genomics projects and empowers researchers to translate these rich data sets into biologic insights and clinical applications.
 
