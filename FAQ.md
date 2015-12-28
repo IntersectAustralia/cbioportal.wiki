@@ -47,7 +47,7 @@ Yes, the cBioPortal provides a [Web API](http://www.cbioportal.org/web_api.jsp),
 
 Yes, the cBioPortal is open-source, and available on [GitHub](https://github.com/cBioPortal/cbioportal).  Our [Wiki pages](https://github.com/cBioPortal/cbioportal/wiki) provide complete download and installation instructions.
 
-### I'd like to contribute code to the cBioPortal.  How do I get started.
+### I'd like to contribute code to the cBioPortal.  How do I get started?
 
 Great!  We would love to have your contributions.  To get started, head over to our GitHub repository and check out our page on [how to contribute](https://github.com/cBioPortal/cbioportal/blob/master/CONTRIBUTING.md).
 
