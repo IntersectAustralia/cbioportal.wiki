@@ -29,11 +29,11 @@
 
 # What is the cBioPortal for Cancer Genomics?
 
-The portal stores genomic data from large scale, integrated cancer genomic data sets. It allows explorative data analysis (e.g.: Is my gene of interest altered in a specific cancer type? How frequently is EGFR amplified in glioblastoma? Do mutations of BRCA1 and BRCA2 in ovarian cancer co-occur?) and provides simple download of small data slices (user-defined gene and sample sets, no need to download entire data sets).
+The cBioPortal for Cancer Genomics is a web-based platform for interactively exploring and mining large-scale cancer genomic data sets.  It allows explorative data analysis (e.g.: is my gene of interest altered in a specific cancer type? how frequently is EGFR amplified in glioblastoma? Do mutations of BRCA1 and BRCA2 in ovarian cancer co-occur?) and provides simple download of small data slices (user-defined gene and sample sets, no need to download entire data sets).
 
 # How do I get started?
 
-We have recently posted [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to get you up and running.
+Check out our [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to get you up and running.
 
 # What data types are in the portal?
 
