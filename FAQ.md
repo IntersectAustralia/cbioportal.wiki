@@ -55,7 +55,7 @@ Check out the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp) for the 
 
 ### What kind of clinical data is stored in the portal?
 
-The portal currently stores overall and disease-free survival data, when available.
+The portal currently stores overall and disease-free survival data, plus limited de-identified clinical data, such as gender, age, stage and tumor grade, when available.
 
 ### Does the portal store raw or probe-level data?
 
