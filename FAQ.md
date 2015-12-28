@@ -113,6 +113,10 @@ OncoPrints are compact means of visualizing distinct genomic alterations, includ
 
 The order of genes in the OncoPrint is determined by the order entered into the initial query field. Simply change the initial gene order, resubmit your query, and the change will be reflected in the OncoPrint.
 
+### Can I visualize my own data within an OncoPrint?
+
+Yes, check out the OncoPrinter tool on our [tools page](http://www.cbioportal.org/tools.jsp).
+
 ## What if I have other questions or comments?
 
 Please contact us at [cbioportal@googlegroups.com](mailto:cbioportal@googlegroups.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](http://groups.google.com/group/cbioportal).
