@@ -41,7 +41,7 @@ The cBio portal is an exploratory analysis tool for exploring large-scale cancer
 
 ### Can I create a local instance of cBioPortal to host my own data?
 
-Yes, the cBioPortal is open-source, and available on [GitHub](https://github.com/cBioPortal/cbioportal).  Our [Wiki pages](https://github.com/cBioPortal/cbioportal/wiki) have complete download and installation instructions.
+Yes, the cBioPortal is open-source, and available on [GitHub](https://github.com/cBioPortal/cbioportal).  Our [Wiki pages](https://github.com/cBioPortal/cbioportal/wiki) provide complete download and installation instructions.
 ## Data-Specific Questions
 
 ### Does the cBioPortal contain synonymous mutation data?
