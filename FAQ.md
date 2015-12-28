@@ -1,32 +1,5 @@
 # Frequently Asked Questions
 
-*   [What is the cBioPortal for Cancer Genomics?](#what-is-the-cbioportal-for-cancer-genomics)
-*   [How do I get started?](#how-do-i-get-started)
-*   [What data types are in the portal?](#what-data-types-are-in-the-portal)
-*   [Can I use figures from the Portal in my publications or presentations?](#can-i-use-figures-from-the-portal-in-my-publications-or-presentations)
-*   [How do I cite the portal?](#how-do-i-cite-the-portal)
-*   [How is the cBioPortal for Cancer Genomics different from the TCGA Data Portal?](#how-is-the-cbioportal-for-cancer-genomics-different-from-the-tcga-data-portal)
-*   [Why do some cancer studies have mutation data and others do not?](#why-do-some-cancer-studies-have-mutation-data-and-others-do-not)
-*   [Does the portal contain cancer study X?](#does-the-portal-contain-cancer-study-x)
-*   [What kind of clinical data is stored in the portal?](#what-kind-of-clinical-data-is-stored-in-the-portal)
-*   [Does the portal store raw or probe-level data?](#does-the-portal-store-raw-or-probe-level-data)
-*   [Which methylation probe is used for genes with multiple probes?](#which-methylation-probe-is-used-for-genes-with-multiple-probes)
-*   [What are OncoPrints?](#what-are-oncoprints)
-*   [Can I change the order of genes in the OncoPrint?](#can-i-change-the-order-of-genes-in-the-oncoprint)
-*   [Does the portal work on all browsers and operating systems?](#does-the-portal-work-on-all-browsers-and-operating-systems)
-*   [How can I query phosphoprotein levels in the portal?](#how-can-i-query-phosphoprotein-levels-in-the-portal)
-*   [How can I query microRNAs in the portal?](#how-can-i-query-micrornas-in-the-portal)
-*   [What are mRNA and microRNA Z-Scores?](#what-are-mrna-and-microrna-z-scores)
-*   [Are there any normal samples available through cBioPortal?](#are-there-any-normal-samples-available-through-cbioportal)
-*   [What is GISTIC? What is RAE?](#what-is-gistic-what-is-rae)
-*   [What do "-2", "-1", "0", "1", and "2" mean in the copy-number data?](#what-do-2-1-0-1-and-2-mean-in-the-copy-number-data)
-*   [What are the sources of biological network data?](#what-are-the-sources-of-biological-network-data)
-*   [How does cBioPortal handle duplicate samples or sample IDs across different studies?](#how-does-cbioportal-handle-duplicate-samples-or-sample-ids-across-different-studies) 
-*   [How do I get updates on new portal developments and new data sets?](#how-do-i-get-updates-on-new-portal-developments-and-new-data-sets)
-*   [What if I have other questions or comments?](#what-if-i-have-other-questions-or-comments)
-
-</div>
-
 # General Questions
 
 ## What is the cBioPortal for Cancer Genomics?
@@ -41,11 +14,11 @@ Check out our [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to ge
 
 The portal currently stores DNA copy-number data (putative, discrete values per gene, e.g. "deeply deleted" or "amplified", as well as log2 levels), mRNA and microRNA expression data, non-synonymous mutations, protein-level and phosphoprotein level (RPPA) data, DNA methylation data, and limited de-identified clinical data. For a complete breakdown of available data types per cancer study go to the [Data Sets Page](http://www.cbioportal.org/data_sets.jsp).
 
-# How do I get updates on new portal developments and new data sets?
+## How do I get updates on new portal developments and new data sets?
 
 Please subscribe to our low-traffic [news mailing list](http://groups.google.com/group/cbioportal-news) or follow us on [Twitter](https://twitter.com/cbioportal).
 
-# What if I have other questions or comments?
+## What if I have other questions or comments?
 
 Please contact us at [cbioportal@googlegroups.com](mailto:cbioportal@googlegroups.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](http://groups.google.com/group/cbioportal).
 
