@@ -46,6 +46,11 @@ Yes, the cBioPortal provides a [Web API](http://www.cbioportal.org/web_api.jsp),
 ### Can I create a local instance of cBioPortal to host my own data?
 
 Yes, the cBioPortal is open-source, and available on [GitHub](https://github.com/cBioPortal/cbioportal).  Our [Wiki pages](https://github.com/cBioPortal/cbioportal/wiki) provide complete download and installation instructions.
+
+### I'd like to contribute code to the cBioPortal.  How do I get started.
+
+Great!  We would love to have your contributions.  To get started, head over to our GitHub repository and check out our page on [how to contribute](https://github.com/cBioPortal/cbioportal/blob/master/CONTRIBUTING.md).
+
 ## Data-Specific Questions
 
 ### Does the cBioPortal contain synonymous mutation data?
@@ -127,5 +132,4 @@ Yes, check out the OncoPrinter tool on our [tools page](http://www.cbioportal.or
 ## What if I have other questions or comments?
 
 Please contact us at [cbioportal@googlegroups.com](mailto:cbioportal@googlegroups.com). Previous discussions about cBioPortal are available on the [user discussion mailing list](http://groups.google.com/group/cbioportal).
-
 
