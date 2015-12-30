@@ -20,6 +20,7 @@
     *   [Gastric Adenocarcinoma (TMUCIH, PNAS 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=egc_tmucih_2015)
     *   [Primary Central Nervous System Lymphoma (Mayo, Clin Cancer Res 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=pcnsl_mayo_2015)
     *   [Desmoplastic Melanoma (Broad Institute, Nat Genetics 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=desm_broad_2015)
+*   All mutation data mapped to [UniProt canonical isoforms](http://www.uniprot.org/help/canonical_and_isoforms)
 
 
 # Dec 23, 2015
