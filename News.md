@@ -1,3 +1,27 @@
+# Next release
+*   **New features**:
+    *   Visualization of multiple samples in a patient
+    *   Visualization of timeline data of a patient ([example](http://www.cbioportal.org/beta/case.do?cancer_study_id=lgg_ucsf_2014&case_id=P04))
+        ![timeline-example](https://cloud.githubusercontent.com/assets/840895/12055606/cca26160-aefc-11e5-93f9-2ecfe7e95caf.png)
+*   All **TCGA data** updated to the Firehose run of August 21, 2015
+*   **New TCGA studies**:
+    *   [Cholangiocarcinoma (TCGA, Provisional)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=chol_tcga)
+    *   [Mesothelioma (TCGA, Provisional)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=meso_tcga)
+    *   [Testicular Germ Cell Cancer (TCGA, Provisional)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=tgct_tcga)
+    *   [Thymoma (TCGA, Provisional)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=thym_tcga)
+*   **Added data** of xxx samples from 10 published studies:
+    *   [Neuroblastoma (Amsterdam, Nature 2012)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=nbl_amc_2012)
+    *   [Clear-Cell Renal Cell Carcinoma (U Tokyo, Nat Genet 2013)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_utokyo_2013)
+    *   [Multiregion Sequencing of Clear-Cell Renal Cell Carcinoma (IRC, Nat Genet 2014).	](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_irc_2014)
+    *   [Bladder Urothelial Carcinoma (Dana Farber & MSKCC,Cancer Discovery 2014)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=blca_dfarber_mskcc_2014)
+    *   [Low-Grade Gliomas (UCSF, Science 2014)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=lgg_ucsf_2014)
+    *   [Esophageal Squamous Cell Carcinoma (UCLA, Nat Genet 2014)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=escc_ucla_2014)
+    *   [Acinar Cell Carcinoma of the Pancreas (Johns Hopkins, J Pathol 2014)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=paac_jhu_2014)
+    *   [Gastric Adenocarcinoma (TMUCIH, PNAS 2015)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=egc_tmucih_2015)
+    *   [Primary Central Nervous System Lymphoma (Mayo, Clin Cancer Res 2015)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=pcnsl_mayo_2015)
+    *   [Desmoplastic Melanoma (Broad Institute, Nat Genetics 2015)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=desm_broad_2015)
+
+
 # Dec 23, 2015
 *   **New features**:
     *   Visualization of RNA-seq expression levels across TCGA studies (cross-cancer queries)<br/>
