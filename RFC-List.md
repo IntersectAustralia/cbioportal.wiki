@@ -16,7 +16,7 @@ We maintain an active set of RFCs (Requests for Comments) where we spec out new 
 * [RFC12: Cross Study Query](https://docs.google.com/document/d/1kHDC7kImduWJzhKz7THO7QKo83e8k0QD4NeYBj8SI0Q/edit) [Active]
 * [RFC13: Clinical Attributes Ontology](https://docs.google.com/document/d/17FkD03vxEM39pdDTo8ZN1nehu5yr4cMt-M8v9LMQLyE/edit) [Active]
 * [RFC14: Improve Study View Performance](https://docs.google.com/document/d/19xaYBvciCCYjY1j244Dl1wCpiQn6f0r4DzmKajdWE04/edit) [Active]
-* [RFC17: Alteration Frequency Service](https://docs.google.com/document/d/1V--MU2-vQMhWhTF1oy-FAOE0hFoT7WXf1ft4mR443U0/edit)[Active]
+* [RFC17: Alteration Frequency Service](https://docs.google.com/document/d/1V--MU2-vQMhWhTF1oy-FAOE0hFoT7WXf1ft4mR443U0/edit) [Active]
 
 # For Developers Creating new RFCs
 
