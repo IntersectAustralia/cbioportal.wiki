@@ -12,6 +12,7 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   Ritika Kundra
 *   Hsiao-Wei Chen
 *   Zachary Heins
+*   Robert Sheridan
 *   Chris Sander
 *   Nikolaus Schultz
 
