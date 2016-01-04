@@ -3,7 +3,7 @@
     *   Visualization of multiple samples in a patient
     *   Visualization of timeline data of a patient ([example](http://www.cbioportal.org/beta/case.do?cancer_study_id=lgg_ucsf_2014&case_id=P04))<br/>
         ![timeline-example](https://cloud.githubusercontent.com/assets/840895/12055606/cca26160-aefc-11e5-93f9-2ecfe7e95caf.png)
-*   All **TCGA data** updated to the Firehose run of August 21, 2015
+*   All **TCGA data** updated to the latest Firehose run of August 21, 2015
 *   **New TCGA studies**:
     *   [Cholangiocarcinoma (TCGA, Provisional)](http://www.cbioportal.org/beta/study.do?cancer_study_id=chol_tcga)
     *   [Mesothelioma (TCGA, Provisional)](http://www.cbioportal.org/beta/study.do?cancer_study_id=meso_tcga)
