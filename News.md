@@ -9,17 +9,17 @@
     *   [Mesothelioma (TCGA, Provisional)](http://www.cbioportal.org/beta/study.do?cancer_study_id=meso_tcga)
     *   [Testicular Germ Cell Cancer (TCGA, Provisional)](http://www.cbioportal.org/beta/study.do?cancer_study_id=tgct_tcga)
     *   [Thymoma (TCGA, Provisional)](http://www.cbioportal.org/beta/study.do?cancer_study_id=thym_tcga)
-*   **Added data** of xxx samples from 10 published studies:
-    *   [Neuroblastoma (Amsterdam, Nature 2012)](http://www.cbioportal.org/beta/study.do?cancer_study_id=nbl_amc_2012)
-    *   [Clear-Cell Renal Cell Carcinoma (U Tokyo, Nat Genet 2013)](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_utokyo_2013)
-    *   [Multiregion Sequencing of Clear-Cell Renal Cell Carcinoma (IRC, Nat Genet 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_irc_2014)
-    *   [Bladder Urothelial Carcinoma (Dana Farber & MSKCC,Cancer Discovery 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=blca_dfarber_mskcc_2014)
+*   **Added data** of 650 samples from 10 published studies:
+    *   [Neuroblastoma (AMC Amsterdam, Nature 2012)](http://www.cbioportal.org/beta/study.do?cancer_study_id=nbl_amc_2012)
+    *   [Clear Cell Renal Cell Carcinoma (U Tokyo, Nat Genet 2013)](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_utokyo_2013)
+    *   [Multiregion Sequencing of Clear Cell Renal Cell Carcinoma (IRC, Nat Genet 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=ccrcc_irc_2014)
+    *   [Bladder Urothelial Carcinoma (Dana Farber & MSKCC, Cancer Discovery 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=blca_dfarber_mskcc_2014)
     *   [Low-Grade Gliomas (UCSF, Science 2014)	](http://www.cbioportal.org/beta/study.do?cancer_study_id=lgg_ucsf_2014)
     *   [Esophageal Squamous Cell Carcinoma (UCLA, Nat Genet 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=escc_ucla_2014)
     *   [Acinar Cell Carcinoma of the Pancreas (Johns Hopkins, J Pathol 2014)](http://www.cbioportal.org/beta/study.do?cancer_study_id=paac_jhu_2014)
     *   [Gastric Adenocarcinoma (TMUCIH, PNAS 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=egc_tmucih_2015)
-    *   [Primary Central Nervous System Lymphoma (Mayo, Clin Cancer Res 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=pcnsl_mayo_2015)
-    *   [Desmoplastic Melanoma (Broad Institute, Nat Genetics 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=desm_broad_2015)
+    *   [Primary Central Nervous System Lymphoma (Mayo Clinic, Clin Cancer Res 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=pcnsl_mayo_2015)
+    *   [Desmoplastic Melanoma (Broad Institute, Nat Genet 2015)](http://www.cbioportal.org/beta/study.do?cancer_study_id=desm_broad_2015)
 *   All mutation data mapped to [UniProt canonical isoforms](http://www.uniprot.org/help/canonical_and_isoforms)
 
 
