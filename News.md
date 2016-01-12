@@ -1,4 +1,4 @@
-# Next release
+# January 12, 2016
 *   **New features**:
     *   Visualization of multiple samples in a patient
     *   Visualization of timeline data of a patient ([example](http://www.cbioportal.org/case.do?cancer_study_id=lgg_ucsf_2014&case_id=P04))<br/>
@@ -22,7 +22,7 @@
     *   [Desmoplastic Melanoma (Broad Institute, Nat Genet 2015)](http://www.cbioportal.org/study.do?cancer_study_id=desm_broad_2015)
 *   All mutation data mapped to [UniProt canonical isoforms](http://www.uniprot.org/help/canonical_and_isoforms)
 
-# Dec 23, 2015
+# December 23, 2015
 *   **New features**:
     *   Visualization of RNA-seq expression levels across TCGA studies (cross-cancer queries)<br/>
         ![cross cancer expression](https://cloud.githubusercontent.com/assets/840895/11821643/8c9a6de4-a338-11e5-83d1-a9e92cb6dfb6.png)
