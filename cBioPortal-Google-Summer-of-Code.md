@@ -1,3 +1,4 @@
+"Google Summer of Code is a program that offers student developers stipends to write code for various open source projects."
 
 # Project Ideas
 
