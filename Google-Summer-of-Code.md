@@ -9,3 +9,14 @@
 # Improved survival analysis
 
 # Onco Query Language (OQL) editor
+
+# Integration and visualization of mass-spec proteomics data
+
+# Support of heat map in OncoPrint
+
+# Visualization of protein annotations in MutationMapper
+
+# Improved copy number view in patient view
+
+# Tumor heterogeneity / evolution view in patient view
+
