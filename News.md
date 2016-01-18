@@ -1,7 +1,3 @@
-# Next release
-*   **Added data** of xxx samples from xx published studies:
-    *   Merged Cohort of LGG and GBM (TCGA, 2016)
-    *   Lung Adenocarcinoma (MSKCC, 2015)
 
 # January 12, 2016
 *   **New features**:
