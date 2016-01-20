@@ -47,4 +47,4 @@ Lastly, load the case sets and clinical attributes:
 
 Please note that these data files are intentionally small, and do not contain all genes or all samples.  Therefore, when you deploy in the next step, and search for, e.g. BRCA1, you may not see any mutations.  If you want to see mutations, try searching for:  ACVR1B.
 
-[[next step: Deploying the Web Application|Deploying]]
+[[Next Step: Deploying the Web Application|Deploying]]
