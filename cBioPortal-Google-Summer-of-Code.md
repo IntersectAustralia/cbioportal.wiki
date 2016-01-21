@@ -23,3 +23,7 @@
 ## Improved copy number view in patient view
 
 ## Tumor heterogeneity / evolution view in patient view
+
+## ETL pipeline for ICGC
+
+## Rebuild OncoKb
