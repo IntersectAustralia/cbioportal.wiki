@@ -166,7 +166,7 @@ An expression data file is a two dimensional matrix with a gene per row and a sa
 2. ***Entrez_Gene_Id***: A [Entrez Gene](http://www.ncbi.nlm.nih.gov/gene) identifier.
 3. A real number for each sample id (column) in the dataset.
 
-For mRNA and microRNA expression data, we typically compute the relative expression of an individual gene and tumor to the gene's expression distribution in a reference population. That reference population is either all tumors that are diploid for the gene in question, or, when available, normal adjacent tissue. The returned value indicates the number of standard deviations away from the mean of expression in the reference population (Z-score). This measure is useful to determine whether a gene is up- or down-regulated relative to the normal samples or all other tumor samples.  **Note, the importer tool can create normalized (z-score) expression data on your behalf.  Please visit the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page for more information.**
+For mRNA expression data, we typically compute the relative expression of an individual gene and tumor to the gene's expression distribution in a reference population. That reference population is either all tumors that are diploid for the gene in question, or, when available, normal adjacent tissue. The returned value indicates the number of standard deviations away from the mean of expression in the reference population (Z-score). This measure is useful to determine whether a gene is up- or down-regulated relative to the normal samples or all other tumor samples.  **Note, the importer tool can create normalized (z-score) expression data on your behalf.  Please visit the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool) wiki page for more information.**
 
 An example data file which includes the required column header would look like:
 ```
@@ -468,7 +468,6 @@ In order for sample counts to propagate to the data sets widget on the home page
 * ***CNA Patients***: "_cna" e.g. "brca_tcga_pub_cna".
 * ***mRNA (RNA-SeqV2)***: "_rna_seq_v2_mrna" e.g. "brca_tcga_pub_rna_seq_v2_mrna".
 * ***mRNA (microarray)***: "_mrna" e.g. "brca_tcga_pub_mrna".
-* ***miRNA***: _microrna" e.g. "brca_tcga_pub_microrna".
 * ***Methylation (HM27)***: "_methylation_hm27" e.g. "brca_tcga_pub_methylation_hm27".
 * ***RPPA***: "_rppa" e.g. "brca_tcga_pub_rppa".
 * ***Complete***: "_3way_complete" e.g. "brca_tcga_pub_3way_complete", (mRNA, CNA, & sequencing). 
