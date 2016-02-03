@@ -30,7 +30,7 @@ For each cancer study to be importer by the [Importer Tool](https://github.com/c
     2. ***name***: The name of the cancer type, e.g., "Breast Invasive Carcinoma".
     3. ***clinical_trial_keywords***: A comma separated list of keywords used to help associated clinical trial data with this cancer study, e.g., "breast,breast invasive".
     4. ***dedicated_color***: The color associated with this cancer study, e.g., "HotPink". We follow the [awareness ribbons](http://en.wikipedia.org/wiki/List_of_awareness_ribbons) color schema.  This color is associated with the cancer study on various web pages within the cBioPortal.
-    5. ***short_name***:  A short name used for display used on various web pages within the cBioPortal, e.g., "Breast".
+    5. ***parent_type_of_cancer***:  The `type_of_cancer` field of the cancer type of which this is a subtype, e.g., "Breast".
 
     An example record would be:
 ```
