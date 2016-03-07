@@ -107,7 +107,7 @@ These levels are derived from the copy-number analysis algorithms GISTIC or RAE,
 
 ### What are the sources of biological network data?
 
-The sources of biological network data are listed [here](http://www.cbioportal.org/networks.jsp).
+The biological network data were retrieved from [Pathway Commons](http://www.pathwaycommons.org/).
 
 ### How does cBioPortal handle duplicate samples or sample IDs across different studies?
 
