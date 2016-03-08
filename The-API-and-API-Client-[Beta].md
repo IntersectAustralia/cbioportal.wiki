@@ -157,9 +157,9 @@ getSampleLists
 
 ```
 {
-	"id":"brca_tcga_pub_log2CNA",
-	"name":"Tumors log2 copy-number",
-	"description":"All tumors with log2 copy-number data (778 samples)",
+	"id":"brca_tcga_pub_sequenced",
+	"name":"Sequenced Tumors",
+	"description":"All sequenced samples (507 samples)",
 	"study_id":"brca_tcga_pub",
 	"patient_ids":["TCGA-A8-A06N-01","TCGA-A8-A06O-01","TCGA-A8-A06Q-01",...]
 }
@@ -193,12 +193,12 @@ getGeneticProfileData
 ###Non-mutation profiles:###
 ```
 {
-	"genetic_profile_id":"brca_tcga_pub_log2CNA",
+	"genetic_profile_id":"brca_tcga_pub_gistic",
 	"entrez_gene_id":672,
 	"hugo_gene_symbol":"BRCA1",
 	"sample_id":"TCGA-A1-A0SB-01",
 	"study_id":"brca_tcga_pub",
-	"profile_data":"0.044"
+	"profile_data":"0"
 }
 ```
 
