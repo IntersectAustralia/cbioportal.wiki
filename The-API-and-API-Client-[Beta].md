@@ -161,7 +161,7 @@ getSampleLists
 	"name":"Sequenced Tumors",
 	"description":"All sequenced samples (507 samples)",
 	"study_id":"brca_tcga_pub",
-	"patient_ids":["TCGA-A8-A06N-01","TCGA-A8-A06O-01","TCGA-A8-A06Q-01",...]
+	"sample_ids":["TCGA-A8-A06N-01","TCGA-A8-A06O-01","TCGA-A8-A06Q-01",...]
 }
 ```
 
