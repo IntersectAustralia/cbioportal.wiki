@@ -24,6 +24,7 @@ We also maintain an active [list of RFCs (Requests for Comments)](RFC-List) wher
 * [User Authorization](User-Authorization)
 * [Authenticating Users via SAML](Authenticating-Users-via-SAML)
 * [cBioPortal ER Diagram](cBioPortal ER Diagram)
+* [cBioPortal Web API](cBioPortal Web API)
 
 ## Downloads
 
