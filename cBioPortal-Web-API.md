@@ -10,7 +10,7 @@ There is a new Web API in development. A few of these functions are currently in
 * [Paths](#Paths)
 * [Definitions](#Definitions)
 
-## Overview
+## <a name="Overview>Overview</a>
 A web service for supplying JSON formatted data to cBioPortal clients.
 
 ### Version information
@@ -34,7 +34,7 @@ BasePath: /
 * api-controller: Api Controller
 
 
-## Paths
+## <a name="Paths">Paths</a>
 ### Get cancer types with meta data
 ```
 GET /api/cancertypes
@@ -845,8 +845,8 @@ POST /api/studies
 
 * api-controller
 
-## Definitions
-### DBCancerType
+## <a name="Definitions">Definitions</a>
+### <a name="DBCancerType">DBCancerType</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |color||false|string||
@@ -854,7 +854,7 @@ POST /api/studies
 |name||false|string||
 
 
-### DBClinicalField
+### <a name="DBClinicalField">DBClinicalField</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |attr_id||false|string||
@@ -865,7 +865,7 @@ POST /api/studies
 |priority||false|string||
 
 
-### DBClinicalPatientData
+### <a name="DBClinicalPatientData">DBClinicalPatientData</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |attr_id||false|string||
@@ -874,7 +874,7 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBClinicalSampleData
+### <a name="DBClinicalSampleData">DBClinicalSampleData</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |attr_id||false|string||
@@ -883,14 +883,14 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBGene
+### <a name="DBGene">DBGene</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |entrez_gene_id||false|string||
 |hugo_gene_symbol||false|string||
 
 
-### DBGeneticProfile
+### <a name="DBGeneticProfile">DBGeneticProfile</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |datatype||false|string||
@@ -902,14 +902,14 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBPatient
+### <a name="DBPatient">DBPatient</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |id||false|string||
 |study_id||false|string||
 
 
-### DBProfileData
+### <a name="DBProfileData">DBProfileData</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |entrez_gene_id||false|string||
@@ -920,7 +920,7 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBSample
+### <a name="DBSample">DBSample</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |id||false|string||
@@ -930,7 +930,7 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBSampleList
+### <a name="DBSampleList">DBSampleList</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |description||false|string||
@@ -940,7 +940,7 @@ POST /api/studies
 |study_id||false|string||
 
 
-### DBStudy
+### <a name="DBStudy">DBStudy</a>
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |citation||false|string||
