@@ -8,7 +8,7 @@ The cBioPortal for Cancer Genomics is an open-access, open-source resource for i
 
 ### How do I get started?
 
-Check out our [two mini-tutorials](http://www.cbioportal.org/tutorial.jsp) to get started.
+Check out our [tutorial paper](http://www.ncbi.nlm.nih.gov/pubmed/23550210) to get started.
 
 ### What data types are in the portal?
 
