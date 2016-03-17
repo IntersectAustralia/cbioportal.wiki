@@ -32,7 +32,7 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Sander de Ridder
 * Kees van Bochove
 
-## [Bilkent University](http://www.bilkent.edu.tr/index.html))
+## [Bilkent University](http://www.bilkent.edu.tr/index.html)
 
 *   Ugur Dogrusoz
 *   Istemi Bahceci
