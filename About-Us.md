@@ -1,7 +1,6 @@
-The cBioPortal for Cancer Genomics is developed and maintained by the [Center for Molecular Oncology](http://www.mskcc.org/research/molecular-oncology) and the [Computational Biology Center](http://cbio.mskcc.org/) at [Memorial Sloan-Kettering Cancer Center](http://www.mskcc.org/).
+The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-Kettering Cancer Center](http://www.mskcc.org/). The [public cBioPortal site](http://cbioportal.org) is hosted by the [Center for Molecular Oncology](http://www.mskcc.org/research/molecular-oncology) at MSKCC. The cBioPortal software is now available under an open source license via [GitHub](https://github.com/cBioPortal/cbioportal/). The software is now developed and maintained by a multi-institutional team, consisting of MSKCC, the Dana Farber Cancer Institute, Princess Margaret Cancer Centre in Toronto, Children's Hospital of Philadelphia, The Hyve in the Netherlands, and Bilkent University in Ankara, Turkey.
 
-## Team members (MSKCC)
-
+## MSKCC
 *   Jianjiong Gao
 *   Benjamin Gross
 *   S. Onur Sumer
@@ -13,15 +12,27 @@ The cBioPortal for Cancer Genomics is developed and maintained by the [Center fo
 *   Hsiao-Wei Chen
 *   Zachary Heins
 *   Robert Sheridan
-*   Chris Sander
+*   Angelica Ochoa
 *   Nikolaus Schultz
 
-## Team Members (Dana-Farber Cancer Institute)
+## Dana-Farber Cancer Institute
 *   Ethan Cerami
 *   James Lindsay
 *   Priti Kumari
+*   Chris Sander
 
-## Collaborators ([i-Vis Research Group](http://www.cs.bilkent.edu.tr/~ivis/) at [Bilkent University](http://www.bilkent.edu.tr/index.html))
+## Children's Hospital of Philadelphia
+* Pichai Raman
+* John Maris
+
+## The Hyve
+* Pieter Lukasse
+* Fedde Schaeffer
+* Sjoerd van Hagen
+* Sander de Ridder
+* Kees van Bochove
+
+## [Bilkent University](http://www.bilkent.edu.tr/index.html))
 
 *   Ugur Dogrusoz
 *   Istemi Bahceci
