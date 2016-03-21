@@ -954,7 +954,7 @@ POST /api/studies
 |type_of_cancer||false|string||
 
 ## <a name="Upcoming">Upcoming</a>
-####Services to be rewritten to use existing Web API
+####Services to be rewritten to use the new Web API
 * **getProfileData.json** : get genetic alterations for profile, genes
 * **getGeneticProfile.json** : get genetic alterations for study, genes
 * **GeneData.json** : get data from genetic profiles
