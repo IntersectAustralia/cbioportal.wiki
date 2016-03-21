@@ -9,8 +9,9 @@ There is a new Web API in development. A few of these functions are currently in
 * [Overview](#Overview)
 * [Paths](#Paths)
 * [Definitions](#Definitions)
+* [Upcoming](#Upcoming)
 
-## <a name="Overview>Overview</a>
+## <a name="Overview">Overview</a>
 A web service for supplying JSON formatted data to cBioPortal clients.
 
 ### Version information
@@ -952,3 +953,40 @@ POST /api/studies
 |short_name||false|string||
 |type_of_cancer||false|string||
 
+## <a name="Upcoming">Upcoming</a>
+####Services to be rewritten to use existing Web API
+* **getProfileData.json** : get genetic alterations for profile, genes
+* **getGeneticProfile.json** : get genetic alterations for study, genes
+* **GeneData.json** : get data from genetic profiles
+* **CheckGeneSymbol.json** : simple gene lookup
+* **clinicalAttributes.jso**n : fetch clinical attibute list
+* **getAlterationData.json** : lookup set of alterations by study, profile, genes
+* **portal_meta_data.json** : Fetch meta data for study
+* **clinical_timeline_data.json** : Fetch clinical data for a patient ID
+* **ClinicalFreeForm.json** : fetch clinical data based on availability
+* **getMutationData.json** : Get mutations across genetic profile (with gene filter)
+* **portalMetadata.json** : Get sample profile metadata
+
+####Services to be migrated into new Web API functionality
+* **mutations.json** : Bundle of functions providing study/gene/annotation merges for mutation tab
+* **Gistic.json** : lookup gistic entries for a study
+* **cna.json** : Bundle of functions providing copy number changes and segment metadata
+* **MutSig.json** : Fetch mutsig data for a study
+* **getPfamSequence.json** : Fetch pfam alignment strings
+* **drugs.json** : Fetch drug info and interactions
+* **clinicaltrials.json** : Search for matching clinical trials
+* **getSurvivalData.json** : Select survival data for sample set of a study
+* **similar_patients.json** : Find.Merge 2 sample sets: similar by mutation, similar by cna
+* **pancancerMutations.json** : Bundle of functions to find mutations in several ways
+* **get3dPdb.json** : Bundle of functions to get pdb data and related sequence data
+* **crosscancerquery.json** : Query by Studies and Genes, return profiles and patients
+* **crosscancermutation.json** : Query by Studies and Genes, return patients and mutations
+* **igvlinking.json** : Make igv links for study/case/locus
+* **getMutationAligner.json** : Create URL links to mutation aligner
+* **bioGeneQuery.do** : Create URL links to bioGene
+* **oranalysis.do** : Compute p-value for alteration subset in profile, gene
+* **getCoExp.do** : Compute co-expression for genes across profiles
+* **network.do** : Bundle of functions to return genes and interactions in a study,profile with meta data
+
+####Services to be Deprecated and Dropped eventually
+* **webservice.do** : old WEB API requests
