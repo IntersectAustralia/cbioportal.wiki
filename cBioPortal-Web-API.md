@@ -967,7 +967,7 @@ POST /api/studies
 * **getMutationData.json** : Get mutations across genetic profile (with gene filter)
 * **portalMetadata.json** : Get sample profile metadata
 
-####Services to be migrated into new Web API functionality
+####Services to be migrated into additional Web API functionality
 * **mutations.json** : Bundle of functions providing study/gene/annotation merges for mutation tab
 * **Gistic.json** : lookup gistic entries for a study
 * **cna.json** : Bundle of functions providing copy number changes and segment metadata
