@@ -1,6 +1,4 @@
-
-
-# Build from Docker Instructions
+To learn more on Docker, kindly refer to the [Docker Introduction] (https://github.com/cBioPortal/cbioportal/wiki/Docker-Introduction) wiki page.
 
 ## Step 1 | Install Docker
 
