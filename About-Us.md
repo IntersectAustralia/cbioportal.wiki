@@ -9,6 +9,7 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Dong Li
 * Adam Abeshouse
 * Ritika Kundra
+* Ino de Bruijn
 * Hsiao-Wei Chen
 * Zachary Heins
 * Robert Sheridan
