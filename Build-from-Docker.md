@@ -16,7 +16,7 @@ Docker is an open-source project that automates the deployment of applications i
 - The Dockerfile is available to anyone with access to the Docker Hub repository.
 - The repository is kept up-to-date with code changes automatically.
 
-# Build Instructions
+# Build from Docker Instructions
 
 ## Step 1 | Install Docker
 
