@@ -22,6 +22,10 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Priti Kumari
 * Chris Sander
 
+## Princess Margaret Cancer Centre, Toronto
+* Stuart Watt
+* Trevor Pugh
+
 ## Children's Hospital of Philadelphia
 * Pichai Raman
 * John Maris
@@ -33,8 +37,7 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Sander de Ridder
 * Kees van Bochove
 
-## [Bilkent University](http://www.bilkent.edu.tr/index.html)
-
+## Bilkent University
 * Ugur Dogrusoz
 * Istemi Bahceci
 * M. Furkan Sahin
