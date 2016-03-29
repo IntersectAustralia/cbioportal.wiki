@@ -11,7 +11,7 @@ First, make sure that you have the latest version of Docker installed on your ma
 
 #### A. Setup a Docker Network
 
-Because MySQL and cBioPortal are running on separate containers, there needs to be a method for linking them. Using Docker's --link flag tends to be fragile since it will break if the MySQL container is restarted. We can get around this by using Docker's network options.
+Because MySQL and cBioPortal are running on separate containers, Docker needs to know how to link them. Using Docker's --link flag tends to be fragile since it will break if the MySQL container is restarted. We can get around this by using Docker's network options.
 
 ```bash
 docker network create cbio-net
@@ -34,20 +34,23 @@ docker run -d --name "cbioDB" \
 
 #### C. Import Seed DB
 
+Connect to the running docker container
+
 ```bash
 docker exec -it cbioDB /bin/bash
 ```
 
-gunzip cbioportal-seed.sql.gz
+Once inside the docker container run
 
 ```bash
+gunzip cbioportal-seed.sql.gz
 mysql --user=cbio --password=P@ssword1 cbioportal  < /cbioDB/cbioportal-seed.sql
 ```
 
 [MySQL Docker Hub] (https://hub.docker.com/_/mysql/)    
 [MySQL Docker Github] (https://github.com/docker-library/docs/tree/master/mysql)
 
-#### Option 2 | Setup your own MySQL instance
+#### Option 2 | Setup a MySQL instance running on a host
 
 Coming soon...
 
