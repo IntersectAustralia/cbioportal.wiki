@@ -20,7 +20,7 @@ Docker is an open-source project that automates the deployment of applications i
 
 ## Step 1 | Install Docker
 
-First, make sure that you have the latest version of Docker installed on your machine.
+First, make sure that you have the latest version of Docker installed on your machine.    
 [Install Docker](https://www.docker.com)
 
 ## Step 2 | Database Setup
