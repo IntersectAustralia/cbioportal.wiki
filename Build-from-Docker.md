@@ -25,6 +25,12 @@ First, make sure that you have the latest version of Docker installed on your ma
 
 ## Step 2 | Database Setup
 
+### Option 1 | Setup a Docker MySQL instance
+
+Coming soon...
+
+### Option 2 | Setup your own MySQL instance
+
 Coming soon...
 
 ## Step 3 | Prepare Configuration files
