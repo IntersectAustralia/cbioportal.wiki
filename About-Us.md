@@ -6,7 +6,6 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * S. Onur Sumer
 * Yichao Sun
 * Hongxin Zhang
-* Dong Li
 * Adam Abeshouse
 * Ritika Kundra
 * Ino de Bruijn
@@ -14,6 +13,7 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Zachary Heins
 * Robert Sheridan
 * Angelica Ochoa
+* Manda Wilson
 * Nikolaus Schultz
 
 ## Dana-Farber Cancer Institute
@@ -44,14 +44,15 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 
 ## Alumni
 
+* B. Arman Aksoy
+* Caitlin Byrne
+* Fred Criscuolo
+* Gideon Dresdner
 * Arthur Goldberg
 * Michael Heuer
 * Anders Jacobsen
 * Erik Larsson
-* Caitlin Byrne
-* Gideon Dresdner
-* B. Arman Aksoy
-* Fred Criscuolo
+* Dong Li
 
 ## Funding for the cBioPortal for Cancer Genomics is provided in part from:
 
