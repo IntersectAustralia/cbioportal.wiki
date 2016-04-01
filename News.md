@@ -1,7 +1,7 @@
 # March 31, 2016
 *   **New features**:
-    *   Volcano plot in enrichment analysis
-    *   Plot.ly version of cross cancer expression
+    *   Volcano plot in Enrichments analysis
+    *   Plot.ly version of cross cancer expression analysis
     *   Study view "Clinical Data" tab improvement
     *   Cross cancer histogram customization improvement
     *   Performance improvement in study view and query result tabs
