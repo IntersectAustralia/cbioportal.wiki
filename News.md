@@ -1,3 +1,14 @@
+# March 31, 2016
+*   **New features**:
+    *   Volcano plot in enrichment analysis
+    *   Plot.ly version of cross cancer expression
+    *   Study view "Clinical Data" tab improvement
+    *   Cross cancer histogram customization improvement
+    *   Performance improvement in study view and query result tabs
+*   **Added data** of 1235 samples from 3 published studies:
+    *   [Merged Cohort of LGG and GBM (TCGA, 2016)](http://www.cbioportal.org/study.do?cancer_study_id=lgggbm_tcga_pub)
+    *   [Lung Adenocarcinoma (MSKCC, 2015)](http://www.cbioportal.org/study.do?cancer_study_id=luad_mskcc_2015)
+    *   [Poorly-Differentiated and Anaplastic Thyroid Cancers (MSKCC, JCI 2016)](http://www.cbioportal.org/study.do?cancer_study_id=thyroid_mskcc_2016)
 
 # January 12, 2016
 *   **New features**:
