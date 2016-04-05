@@ -36,6 +36,12 @@ brew install mysql-connector-c
 sudo pip2 install MySQL-python
 ```
 
+For Mac OS X, you must also add the following to your .bash_profile:
+
+```
+export DYLD_LIBRARY_PATH=/usr/local/mysql/lib:$DYLD_LIBRARY_PATH
+```
+
 To run the migration script first go to the scripts folder
 `<your_cbioportal_dir>/core/src/main/scripts` 
 and then run the following command:
