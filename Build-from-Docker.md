@@ -5,6 +5,12 @@ To learn more on Docker, kindly refer to the [Docker Introduction] (https://gith
 First, make sure that you have the latest version of Docker installed on your machine.    
 [Get latest Docker version](https://www.docker.com)
 
+#### Notes for non-Linux systems ####
+
+Because the Docker Engine daemon currently uses Linux-specific kernel features, you can’t run Docker Engine natively in Windows or OS X. Instead, you must use the Docker Machine command, `docker-machine`, to create and attach to a small Linux VM on your machine. This VM hosts Docker Engine for you on your system.
+
+The Docker Quickstart Terminal in the Docker Toolbox will automatically create a default VM for you (`docker-machine create`), boot it up (`docker-machine start`) and set environment variables in the running shell to transparently forward the docker commands to the VM (`eval $(docker-machine env)`). Do note however, that forwarded ports in the docker commands will pertain to the VM and not your Windows/OS X system. The local cBioPortal and MySQL servers will not be available on `localhost` or `127.0.0.1`, but on the address printed by the command `docker-machine ip`, unless you configure VirtualBox to further forward the port to the host system.
+
 ### Step 2 | Database Setup
 
 #### Option 1 | Setup a Docker MySQL instance
