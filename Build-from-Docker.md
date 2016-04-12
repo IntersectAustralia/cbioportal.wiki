@@ -11,7 +11,7 @@ First, make sure that you have the latest version of Docker installed on your ma
 
 ##### A. Setup a Docker Network
 
-Because MySQL and cBioPortal are running on separate containers, Docker needs to know how to link them. Using Docker's --link flag tends to be fragile since it will break if the MySQL container is restarted. We can get around this by using Docker's network options.
+Because MySQL and cBioPortal are running on separate containers, Docker needs to know how to link them. Using Docker's legacy --link flag tends to be fragile since it will break if the MySQL container is restarted. We can get around this by using the newer ‘Docker networks’ feature.
 
 ```bash
 docker network create cbio-net
