@@ -143,7 +143,7 @@ The segmented metadata file should contain the following fields:
 4. ***stable_id***: typically the cancer_study_identifier with an "_segment" suffix.
 5. ***show_profile_in_analysis_tab***: false.
 6. ***profile_name***: A name for the segmented data, e.g., "Segmented data values".
-7. ***profile_description***: A description of the segmented data, e.g., "Segment data for the XYZ cancer study.".
+7. ***description***: A description of the segmented data, e.g., "Segment data for the XYZ cancer study.".
 8. ***reference_genome_id***: Reference genome version, e.g."hg19" or "hg18"
 
 An example metadata file would be:
