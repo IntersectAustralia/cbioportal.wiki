@@ -153,7 +153,7 @@ genetic_alteration_type: SEGMENT
 datatype: SEGMENT
 stable_id: brca_tcga_pub_segment
 show_profile_in_analysis_tab: false
-profile_description: Segment data for the BRCA study.
+description: Segment data for the BRCA study.
 profile_name: Segment data values
 reference_genome_id: hg19
 ```
