@@ -59,7 +59,7 @@ docker exec -it cbioDB /bin/bash
 Once inside the docker container run
 
 ```bash
-gunzip cbioportal-seed.sql.gz
+gunzip /cbioDB/cbioportal-seed.sql.gz
 mysql --user=cbio --password=P@ssword1 cbioportal  < /cbioDB/cbioportal-seed.sql
 ```
 
