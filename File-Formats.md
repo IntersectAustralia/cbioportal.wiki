@@ -1,3 +1,5 @@
+:warning: if you are using the current `rc` branch, please refer to [this page](https://github.com/thehyve/cbioportal/wiki/File-Formats) for the correct version. 
+
 * [Introduction](#introduction)
 * [Formats](#formats)
     * [Cancer Study](#cancer-study)
