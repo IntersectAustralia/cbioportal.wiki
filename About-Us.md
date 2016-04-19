@@ -61,4 +61,6 @@ The cBioPortal for Cancer Genomics was originally developed at [Memorial Sloan-K
 * Starr Cancer Consortium
 * Prostate Cancer Foundation
 * Stand Up 2 Cancer
+* American Association for Cancer Research (AACR) through Project GENIE
+* Adenoid Cystic Carcinoma Research Foundation
 * Marie-Jos&eacute;e and Henry R. Kravis Center for Molecular Oncology at MSKCC
