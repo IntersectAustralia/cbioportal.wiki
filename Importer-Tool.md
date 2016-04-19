@@ -1,3 +1,5 @@
+:warning: This way of importing data will be replaced in the next release by a new script. If you are using the current `rc` branch, please refer to [this page](https://github.com/thehyve/cbioportal/wiki/Data-Loading) for the correct documentation. 
+
 * [Introduction](#introduction)
 * [Import Cancer Type](#import-cancer-type)
 * [Import Cancer Study](#import-cancer-study)
