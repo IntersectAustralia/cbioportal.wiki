@@ -11,7 +11,7 @@ If you get `DB version expected by Portal: 0` (i.e. you are building the new rel
 
 #### Step1
 
-In your `/cbioportal/src/main/resources/portal.properties` file add the following property:
+In your `portal.properties` file (e.g. `<your_cbioportal_dir>/src/main/resources/portal.properties`) add the following property:
 ```
 # this is the *expected* DB version (expected by the code). Don't set it manually, it is filled by maven:
 db.version=${db.version}
