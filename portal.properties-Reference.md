@@ -5,7 +5,7 @@ This page describes the main properties within portal.properties.
 ```
 db.user=
 db.password=
-db.host=localhost
+db.host=[e.g. localhost to connect via socket, or e.g. 127.0.0.1:3307 to connect to specific port 3307]
 db.portal_db_name=
 db.driver=[this is the name of your JDBC driver, e.g., com.mysql.jdbc.Driver]
 db.connection_string=jdbc:mysql://localhost/
