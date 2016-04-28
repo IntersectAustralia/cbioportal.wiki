@@ -41,8 +41,13 @@ docker run -d --name "cbioDB" \
 
 :information_source: you can check the status of mysql using *Kitematic* tool that comes with Docker. Or run
 ```bash
-docker exec cbioDB service mysql status
-``` 
+docker ps
+```
+to see if the container is running and
+```bash
+docker logs cbioDB
+```
+to see the MySQL server logs.
 
 ##### C. Import Seed DB
 
