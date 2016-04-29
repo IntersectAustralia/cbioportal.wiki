@@ -40,7 +40,7 @@ docker run -d --name "cbioDB" \
 	mysql
 ```
 
-You can check the status of mysql using _Kitematic_ tool that comes with the Docker Toolkit. Or run
+You can check the status of MySQL using _Kitematic_ tool that comes with the Docker Toolbox. Or run
 ```bash
 docker ps
 ```
@@ -48,7 +48,7 @@ to see if the container is running and
 ```bash
 docker logs cbioDB
 ```
-to see the MySQL logs.
+to see the MySQL status logs.
 
 [MySQL Docker Hub] (https://hub.docker.com/_/mysql/)    
 [MySQL Docker Github] (https://github.com/docker-library/docs/tree/master/mysql)
