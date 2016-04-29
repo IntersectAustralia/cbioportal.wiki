@@ -64,6 +64,17 @@ gunzip /cbioDB/cbioportal-seed.sql.gz
 mysql --user=cbio --password=P@ssword1 cbioportal  < /cbioDB/cbioportal-seed.sql
 ```
 
+Alternatively, run the MySQL client in a second docker container connected to the previous one, and give it the seed database file as its input stream:
+```bash
+docker run -i --rm \      
+        --net=cbio-net \
+        -e MYSQL_USER=cbio \
+        -e MYSQL_PASSWORD=P@ssword1 \
+        mysql \
+        sh -c 'exec mysql -h"cbioDB" -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" cbioportal' \
+    < /path/to/cbioportal-seed.sql
+```
+
 [MySQL Docker Hub] (https://hub.docker.com/_/mysql/)    
 [MySQL Docker Github] (https://github.com/docker-library/docs/tree/master/mysql)
 
