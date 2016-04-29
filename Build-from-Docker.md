@@ -25,6 +25,8 @@ docker network create cbio-net
 
 ##### B. Start a MySQL docker container:
 
+In the following command, replace `/PATH/TO/cbioportal-seed.sql.gz` by the local filename of the seed database file `cbioportal-seed.sql.gz` on the host machine (you can [download the seed DB here](Downloads#seed-database)). This will automatically import it before starting the MySQL server if the database does not yet exist, which may take a while.
+
 ```bash
 docker run -d --name "cbioDB" \
 	--restart=always \
@@ -34,12 +36,11 @@ docker run -d --name "cbioDB" \
 	-e MYSQL_USER=cbio \
 	-e MYSQL_PASSWORD=P@ssword1 \
 	-e MYSQL_DATABASE=cbioportal \
-	-v /seed/DB/path:/cbioDB \
+	-v /PATH/TO/cbioportal-seed.sql.gz:/docker-entrypoint-initdb.d/cbioportal-seed.sql.gz:ro \
 	mysql
 ```
-:warning: change the /seed/DB/path to a local folder on the host machine which contains the seed database `cbioportal-seed.sql.gz` (you can [download the seed DB here](Downloads#seed-database)). 
 
-:information_source: you can check the status of mysql using *Kitematic* tool that comes with Docker. Or run
+You can check the status of mysql using _Kitematic_ tool that comes with the Docker Toolkit. Or run
 ```bash
 docker ps
 ```
@@ -47,33 +48,7 @@ to see if the container is running and
 ```bash
 docker logs cbioDB
 ```
-to see the MySQL server logs.
-
-##### C. Import Seed DB
-
-Connect to the running docker container
-
-```bash
-docker exec -it cbioDB /bin/bash
-```
-
-Once inside the docker container run
-
-```bash
-gunzip /cbioDB/cbioportal-seed.sql.gz
-mysql --user=cbio --password=P@ssword1 cbioportal  < /cbioDB/cbioportal-seed.sql
-```
-
-Alternatively, run the MySQL client in a second docker container connected to the previous one, and give it the seed database file as its input stream:
-```bash
-docker run -i --rm \      
-        --net=cbio-net \
-        -e MYSQL_USER=cbio \
-        -e MYSQL_PASSWORD=P@ssword1 \
-        mysql \
-        sh -c 'exec mysql -h"cbioDB" -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" cbioportal' \
-    < /path/to/cbioportal-seed.sql
-```
+to see the MySQL logs.
 
 [MySQL Docker Hub] (https://hub.docker.com/_/mysql/)    
 [MySQL Docker Github] (https://github.com/docker-library/docs/tree/master/mysql)
