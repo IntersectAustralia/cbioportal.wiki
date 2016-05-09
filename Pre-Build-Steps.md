@@ -87,6 +87,8 @@ Apache Tomcat provides the database database connection pool to the cBioPortal. 
 
      <Resource name="jdbc/cbioportal" auth="Container" type="javax.sql.DataSource"
       maxActive="100" maxIdle="30" maxWait="10000"
+      timeBetweenEvictionRunsMillis="30000" minEvictableIdleTimeMillis="30000"
+      testOnBorrow="true" validationInterval="30000" validationQuery="SELECT 1"
       username="USER" password="PASSWORD" driverClassName="DRIVER_NAME"
       connectionProperties="zeroDateTimeBehavior=convertToNull;"
       url="jdbc:mysql://LOCALHOST:3306/DATABASE_NAME"/>
