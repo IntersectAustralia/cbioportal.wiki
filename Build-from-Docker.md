@@ -64,7 +64,7 @@ Coming soon...
 ### Step 4 | Run docker container
 
 ```bash
-docker run -d --name "cbio" \
+docker run -d --name "cbioportal" \
     --restart=always \
     --net=cbio-net \
     -p 8080:8080 \
@@ -77,4 +77,19 @@ docker run -d --name "cbio" \
 
 ## Docker Container Maintenance
 
-Coming soon...
+### Restart Docker Container
+
+```bash
+docker restart cbioportal
+```
+### Stop Docker Container
+
+```bash
+docker stop cbioportal
+```
+
+### Remove Docker Container (Make sure container is stopped first)
+
+```bash
+docker rm cbioportal
+```
