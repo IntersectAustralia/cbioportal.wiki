@@ -63,7 +63,17 @@ Coming soon...
 
 ### Step 4 | Run docker container
 
-Coming soon...
+```bash
+docker run -d --name "cbio" \
+    --restart=always \
+    --net=cbio-net \
+    -p 8080:8080 \
+    -v /custom_config/folder_path/:/custom_config/ \
+    -v /customization/folder_path/:/custom_files/ \
+    -v /logs/folder_path/:/cbio_logs/ \
+    -v /studies/path:/cbio_studies/ \
+    cbioportal/cbioportal
+```
 
 ## Docker Container Maintenance
 
