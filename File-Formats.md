@@ -154,6 +154,7 @@ cancer_study_identifier: brca_tcga_pub
 genetic_alteration_type: SEGMENT
 datatype: SEGMENT
 stable_id: brca_tcga_pub_segment
+data_filename: brca_tcga_pub_data_cna_hg19.seg
 show_profile_in_analysis_tab: false
 description: Segment data for the BRCA study.
 profile_name: Segment data values
