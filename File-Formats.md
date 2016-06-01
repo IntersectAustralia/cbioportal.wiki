@@ -25,7 +25,7 @@
 
 ## Cancer Study
 
-For each cancer study to be importer by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
+For each cancer study to be imported by the [Importer Tool](https://github.com/cBioPortal/cbioportal/wiki/Importer%20Tool), the following two files need to exist in the cancer study directory:
 
 * ***cancer_type.txt***: This file contains a single record describing the cancer study's cancer type.  This file is necessary if the cancer type does not already exist in the type_of_cancer database table.  The file is comprised of the following columns in the order specified:
     1. ***type_of_cancer***: The cancer type abbreviation, e.g., "brca".
