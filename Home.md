@@ -1,1 +1,1 @@
-### We have moved our documentation to [here](https://github.com/cBioPortal/cbioportal/tree/master/docs).
+### We have [moved all our wiki pages and documentation](https://github.com/cBioPortal/cbioportal/tree/master/docs).
