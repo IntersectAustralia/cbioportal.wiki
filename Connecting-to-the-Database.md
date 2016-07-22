@@ -1,5 +1,3 @@
-# Summary
-
 To connect to the cBioPortal database you will need to access the server that is hosting the application and then connect to MySQL as the cbioportal database user. Upon connecting to the database you will be able to execute SQL statements.
 
 # Accessing the sever
