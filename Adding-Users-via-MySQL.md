@@ -1,6 +1,4 @@
-# Adding Users via MySQL
-
-## Users Table
+# Users Table
 
 The users table contains all the users that have authorized access to the instance of the portal. The table requires a user email address, name, and integer flag indicating if the account is enabled. The following snippet shows how the users table has been defined.
 
@@ -29,7 +27,7 @@ mysql> select * from users where email = "john.smith@gmail.com";
 
 Note, if the ENABLED value is set to 0, the user will not be able to login to the portal.
 
-## Viewing existing users
+## View existing users
 
 To view all the existing users in the database you can execute:
 ```
@@ -64,7 +62,7 @@ mysql> SELECT * FROM cbioportal.users WHERE email = "john.smith@gmail.com";
 1 row in set (0.00 sec)
 ```
 
-## Inserting a new user
+## Insert a new user
 
 To insert a new user into the cbioportal database you will need to provide the unique email address of that user, their name and flag whether or not their account is enabled. This can be done with the following statement:  
 ```
@@ -89,7 +87,7 @@ mysql>  INSERT INTO cbioportal.users (EMAIL, NAME, ENABLED)
                 ('jane.smith@gmail.com', 'Jane Smith', 0);
 ```
 
-## Updating a user
+## Update a user
 
 To update the details of an existing user you will need to specify the attributes to update for users that match a certain condition. Since each user in the database must have a unique email address it is recommended to use the email attribute to select the users to update.
 
@@ -108,18 +106,18 @@ mysql>  UPDATE cbioportal.users
 
 Note, if the email address of a user is updated within the user table, the email address of that user will not be automatically updated within the authorities table. As such if the email address of a user is updated in the user table the update will need to be replicated in the authorities table.
 
-# Modifying user account access
+# Modify user account access
 
 A user account can be enabled by modifying the ENABLED attribute of a user record. The value of this attribute will determine whether or not the user is able to log into cBioPortal
 
-## Enabling a user account
+## Enable a user account
 
 To enable a user account so that they are able to log into cBioPortal, the ENABLED attribute must be set to 1. For example, 
 ```
 mysql> UPDATE cbioportal.users SET enabled = 1 WHERE email = 'jane.smith@gmail.com';
 ```
 
-## Disabling a user account
+## Disable a user account
 
 To disable a user account so that they are unable to log into cBioPortal, the ENABLED attribute must be set to 0. For example, 
 ```
