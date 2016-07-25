@@ -1,8 +1,10 @@
+**Note:** To execute any of the commands listed below you will need to access the server and connect to the database as the cBioPortal user. For instructions on how to perform this see the page [[Connecting to the Database]].
+
 ## Authorities Table
 
 The authorities table contains the list of cancer studies that each user is authorized to view. The table requires a user email address and an authority (e.g. cancer study) granted to the user. The following snippet shows how the authorities table has been defined.
 ```
-mysql> describe authorities;
+mysql> DESCRIBE cbioportal.authorities;
 +-----------+--------------+------+-----+---------+-------+
 | Field     | Type         | Null | Key | Default | Extra |
 +-----------+--------------+------+-----+---------+-------+
@@ -15,7 +17,7 @@ mysql> describe authorities;
 Some example entries would be:
 
 ```
-mysql> select * from authorities where email = "john.smith@gmail.com";
+mysql> SELECT * FROM cbioportal.authorities WHERE email = 'john.smith@gmail.com';
 +--------------------------+---------------------------+
 | EMAIL                    | AUTHORITY                 |
 +--------------------------+---------------------------+
@@ -72,7 +74,7 @@ mysql> SELECT * FROM cbioportal.cancer_study;
 
 You can also constrain the cancer studies selected based on some condition. For example, the following statement only selects cancer studies whose name is "Cancer study 1".
 ```
-mysql> SELECT * FROM cbioportal.cancer_study WHERE name = 'Cancer study 1;
+mysql> SELECT * FROM cbioportal.cancer_study WHERE name = 'Cancer study 1';
 +-----------------+-------------------------+-------------------+-----------------+-------------+-----------------+--------+----------+----------+-----------------------+--------+
 | CANCER_STUDY_ID | CANCER_STUDY_IDENTIFIER | TYPE_OF_CANCER_ID | NAME            | SHORT_NAME  | DESCRIPTION     | PUBLIC | PMID     | CITATION | GROUPS                | STATUS |
 +-----------------+-------------------------+-------------------+-----------------+-------------+-----------------+--------+----------+----------+-----------------------+--------+
