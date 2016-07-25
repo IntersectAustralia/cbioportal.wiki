@@ -1,0 +1,99 @@
+# Server Requirements
+
+## Hardware requirements
+We recommend a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD. 
+Ports 22, 80 and 443 should also be opened up within the server firewall.  
+
+## Software requirements
+It is expected that the server cBioPortal will be deployed to is running Centos 7 and contains a user account on it named "devel" with sudo privileges.
+
+The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart
+
+1. Log in to your server as the root user. 
+```local$ ssh root@server_ip_address```
+2. Add the devel user to the system, allocate a password and grant sudo access.
+  1. Add the devel user to the system using the adduser command. 
+  ```# adduser devel```
+  2. Use the passwd command to update the new user's password. 
+  ```# passwd devel```
+  3. Use the usermod command to add the user to the wheel group, so that it has sudo access. 
+  ```# usermod -aG wheel devel```
+3. Test the new devel account.
+  1. Use the su command to switch to the new user account.
+  ```# su - devel```
+  2. Verify that you can use sudo by prepending "sudo" to a command that you want to run with superuser privileges. For example, you can list the contents of the /root directory, which is normally only accessible to the root user.
+  ```devel$ sudo ls -la /root```
+  3. The first time you use sudo in a session, you will be prompted for the password of the user account. Enter the password to proceed.
+  ```[sudo] password for devel:```
+
+If your user is in the proper group and you entered the password correctly, the command that you issued with sudo should run with root privileges.
+
+
+# Deploying cBioPortal
+Ansible scripts have been created to automatically deploy and configure cBioPortal on a Centos environment. To run these scripts you will need to download and install Ansible on a control machine, clone the cBioPortal repo within the control machine and run the deployment script against the target machine.
+
+## Control Machine Requirements
+The control machine is the machine from which the deployment script is run, such as a desktop computer or a laptop.
+
+Ansible can be run from any machine with Python 2.6 or 2.7 installed (Windows isn’t supported for the control machine). This includes Red Hat, Debian, CentOS, OS X, any of the BSDs, and so on.
+
+## Installing Ansible
+Ansible 2.0.1.0 or greater is required in order for the deployment script to run as intended. The following instructions for installing Ansible have been adapted from the [official Ansible installation guide](http://docs.ansible.com/ansible/intro_installation.html).
+
+### Latest Release Via Yum
+RPMs are available from yum for [EPEL](http://fedoraproject.org/wiki/EPEL) 6, 7, and currently supported Fedora distributions. Fedora users can install Ansible directly, though if you are using RHEL or CentOS and have not already done so, [configure EPEL](http://fedoraproject.org/wiki/EPEL)
+```
+# install the epel-release RPM if needed on CentOS, RHEL, or Scientific Linux
+$ sudo yum install ansible
+```
+
+### Latest Releases Via Apt (Ubuntu)
+Ubuntu builds are available [in a PPA here](https://launchpad.net/~ansible/+archive/ansible). 
+To configure the PPA on your machine and install ansible run these commands:
+```
+$ sudo apt-get install software-properties-common
+$ sudo apt-add-repository ppa:ansible/ansible
+$ sudo apt-get update
+$ sudo apt-get install ansible
+```
+
+### Latest Releases on Mac OSX
+The preferred way to install ansible on a Mac is via pip, the Python package manager. If ‘pip’ isn’t already available in your version of Python, you can get pip by:
+```
+$ sudo easy_install pip
+```
+Then install Ansible with 
+```
+$ sudo pip install ansible
+```
+
+## Target Machine Requirements
+The target machine is the machine that the deployment script is targeting, for this project the target machine would be the cBioPortal server. 
+
+The target machine requires a way to communicate, normally ssh. By default this uses sftp, if not available you can switch to scp in ansible.cfg. Python 2.7.5 or greater will also need to be installed.
+
+## Deploying with Ansible
+The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repoistory](https://github.com/IntersectAustralia/cbioportal) on the control machine. 
+
+### Modify the target server
+Once the repository has been cloned you will need to change the address of the target deployment server. To do this modify the file cbioportal/scripts/ansible/hosts-cbioportal-production so that it contains the location of the target server for deployment. For example,
+```
+[cbioportal]
+westmead-cbioportal.intersect.org.au
+```
+
+### Running the deployment script
+To run the deployment script using Ansible, first navigate to the ansible scripts directory within the cloned repo
+```
+$ cd cbioportal/scripts/ansible/
+```
+
+For an initial deployment run the command
+```
+ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v
+```
+
+For an update or redeploy run the command
+```
+ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v --skip-tags clean
+```
