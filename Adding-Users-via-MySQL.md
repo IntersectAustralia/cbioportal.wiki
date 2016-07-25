@@ -1,3 +1,5 @@
+**Note:** To execute any of the commands listed below you will need to access the server and connect to the database as the cBioPortal user. For instructions on how to perform this see the page [[Connecting to the Database]]. 
+
 # Users Table
 
 The users table contains all the users that have authorized access to the instance of the portal. The table requires a user email address, name, and integer flag indicating if the account is enabled. The following snippet shows how the users table has been defined.
