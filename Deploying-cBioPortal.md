@@ -7,7 +7,7 @@ Ports 22, 80 and 443 should also be opened up within the server firewall.
 ## Software requirements
 It is expected that the server cBioPortal will be deployed to is running Centos 7 and contains a user account on it named "devel" with sudo privileges.
 
-The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart
+The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from [this tutorial about creating a sudo user on Centos](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart).
 
 1. Log in to your server as the root user. 
 ```local$ ssh root@server_ip_address```
@@ -73,7 +73,7 @@ The target machine is the machine that the deployment script is targeting, for t
 The target machine requires a way to communicate, normally ssh. By default this uses sftp, if not available you can switch to scp in ansible.cfg. Python 2.7.5 or greater will also need to be installed.
 
 ## Deploying with Ansible
-The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repoistory](https://github.com/IntersectAustralia/cbioportal) on the control machine. 
+The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repository](https://github.com/IntersectAustralia/cbioportal) on the control machine. 
 
 ### Modify the target server
 Once the repository has been cloned you will need to change the address of the target deployment server. To do this modify the file cbioportal/scripts/ansible/hosts-cbioportal-production so that it contains the location of the target server for deployment. For example,
@@ -90,10 +90,10 @@ $ cd cbioportal/scripts/ansible/
 
 For an initial deployment run the command
 ```
-ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v
 ```
 
 For an update or redeploy run the command
 ```
-ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v --skip-tags clean
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal --private-key ~/.ssh/engineering_nectar-key -v --skip-tags clean
 ```
