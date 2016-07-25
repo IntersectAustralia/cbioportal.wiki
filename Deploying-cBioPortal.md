@@ -88,12 +88,17 @@ To run the deployment script using Ansible, first navigate to the ansible script
 $ cd cbioportal/scripts/ansible/
 ```
 
-For an initial deployment run the command
+To perform an initial deployment run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key <ssh-key-file> -v
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v
 ```
 
-For an update or redeploy run the command
+To perform an initial deployment and load the sample study run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key <ssh-key-file> -v --skip-tags clean
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v --extra-vars "load_sample_study=true"
+```
+
+To perform an update or redeploy run the command
+```
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v --skip-tags clean
 ```
