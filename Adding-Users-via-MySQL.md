@@ -2,10 +2,10 @@
 
 # Users Table
 
-The users table contains all the users that have authorized access to the instance of the portal. The table requires a user email address, name, and integer flag indicating if the account is enabled. The following snippet shows how the users table has been defined.
+The users table contains all the users that have authorised access to the instance of the portal. The table requires a user email address, name, and integer flag indicating if the account is enabled. The following snippet shows how the users table has been defined.
 
 ```
-mysql> describe users;
+mysql> DESCRIBE cbioportal.users;
 +---------+--------------+------+-----+---------+-------+
 | Field   | Type         | Null | Key | Default | Extra |
 +---------+--------------+------+-----+---------+-------+
@@ -18,7 +18,7 @@ mysql> describe users;
 
 An example entry would be:
 ```
-mysql> select * from users where email = "john.smith@gmail.com";
+mysql> SELECT * FROM cbioportal.users WHERE email = "john.smith@gmail.com";
 +--------------------------+----------------+---------+
 | EMAIL                    | NAME           | ENABLED |
 +--------------------------+----------------+---------+
