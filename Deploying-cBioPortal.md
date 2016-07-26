@@ -38,16 +38,22 @@ The control machine is the machine from which the deployment script is run, such
 Ansible can be run from any machine with Python 2.6 or 2.7 installed (Windows isn’t supported for the control machine). This includes Red Hat, Debian, CentOS, OS X, any of the BSDs, and so on.
 
 ## Installing Ansible
-Ansible 2.0.1.0 or greater is required in order for the deployment script to run as intended. The following instructions for installing Ansible have been adapted from the [official Ansible installation guide](http://docs.ansible.com/ansible/intro_installation.html).
+Ansible 2.0.1.0 or greater is required in order for the deployment script to run as intended. The following environment specific instructions for installing Ansible have been adapted from the [official Ansible installation guide](http://docs.ansible.com/ansible/intro_installation.html). Follow the installation instructions that are applicable to the environment you deploying from.
 
-### Latest Release Via Yum
-RPMs are available from yum for [EPEL](http://fedoraproject.org/wiki/EPEL) 6, 7, and currently supported Fedora distributions. Fedora users can install Ansible directly, though if you are using RHEL or CentOS and have not already done so, [configure EPEL](http://fedoraproject.org/wiki/EPEL)
+### Installing on CentOS/Redhat
+RPMs are available from yum for [EPEL](http://fedoraproject.org/wiki/EPEL) 6, 7, and currently supported Fedora distributions. 
+Fedora users can install Ansible directly.
 ```
-# install the epel-release RPM if needed on CentOS, RHEL, or Scientific Linux
+$ sudo yum install ansible
+```
+However if you are using RHEL or CentOS and have not already done so, you will also need to configure EPEL.
+```
+$ wget http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-7.noarch.rpm
+$ rpm -ivh epel-release-7-7.noarch.rpm
 $ sudo yum install ansible
 ```
 
-### Latest Releases Via Apt (Ubuntu)
+### Installing on Ubuntu
 Ubuntu builds are available [in a PPA here](https://launchpad.net/~ansible/+archive/ansible). 
 To configure the PPA on your machine and install ansible run these commands:
 ```
@@ -57,7 +63,7 @@ $ sudo apt-get update
 $ sudo apt-get install ansible
 ```
 
-### Latest Releases on Mac OSX
+### Installing on Mac OSX
 The preferred way to install ansible on a Mac is via pip, the Python package manager. If ‘pip’ isn’t already available in your version of Python, you can get pip by:
 ```
 $ sudo easy_install pip
@@ -73,13 +79,38 @@ The target machine is the machine that the deployment script is targeting, for t
 The target machine requires a way to communicate, normally ssh. By default this uses sftp, if not available you can switch to scp in ansible.cfg. Python 2.7.5 or greater will also need to be installed.
 
 ## Deploying with Ansible
-The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repository](https://github.com/IntersectAustralia/cbioportal) on the control machine. 
+The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repository](https://github.com/IntersectAustralia/cbioportal) on the control machine.
+
+### Installing Git
+The following steps to install git have been adapted from the [Git installation instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
+#### Installing on Linux
+If you want to install the basic Git tools on Linux via a binary installer, you can generally do so through the basic package-management tool that comes with your distribution. If you’re on Fedora for example, you can use yum:
+```
+$ sudo yum install git-all
+```
+If you’re on a Debian-based distribution like Ubuntu, try apt-get:
+```
+$ sudo apt-get install git-all
+```
+For more options, there are instructions for installing on several different Unix flavors on the Git website, at http://git-scm.com/download/linux.
+
+#### Installing on Mac
+There are several ways to install Git on a Mac. The easiest is probably to install the Xcode Command Line Tools. On Mavericks (10.9) or above you can do this simply by trying to run git from the Terminal the very first time. If you don’t have it installed already, it will prompt you to install it.
+
+If you want a more up to date version, you can also install it via a binary installer. An OSX Git installer is maintained and available for download at the Git website, at http://git-scm.com/download/mac.
+
+### Cloning cBioPortal
+To clone cBioPortal you can run the following command, which will copy the repository contents into a new folder named cbioportal within your current working directory.
+```
+$ git clone https://github.com/IntersectAustralia/cbioportal
+```
 
 ### Modify the target server
 Once the repository has been cloned you will need to change the address of the target deployment server. To do this modify the file cbioportal/scripts/ansible/hosts-cbioportal-production so that it contains the location of the target server for deployment. For example,
 ```
 [cbioportal]
-westmead-cbioportal.intersect.org.au
+cbioportal.westmeadinstitute.org.au
 ```
 
 ### Running the deployment script
@@ -90,15 +121,17 @@ $ cd cbioportal/scripts/ansible/
 
 To perform an initial deployment run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v
 ```
 
 To perform an initial deployment and load the sample study run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v --extra-vars "load_sample_study=true"
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v --extra-vars "load_sample_study=true"
 ```
 
 To perform an update or redeploy run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --private-key ~/.ssh/server-ssh-key -v --skip-tags clean
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v --skip-tags clean
 ```
+
+**Note:** The previous commands assume that password authentication is required to access the server. If you are using SSH keys to access the server, replace the argument `--ask-pass` with `--private-key /path/to/key/file` instead.
