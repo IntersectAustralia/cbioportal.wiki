@@ -5,7 +5,7 @@ We recommend a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD.
 Ports 22, 80 and 443 should also be opened up within the server firewall.  
 
 ## Software requirements
-It is expected that the server cBioPortal will be deployed to is running Centos 7 and contains a user account on it named "devel" with sudo privileges.
+It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges.
 
 The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from [this tutorial about creating a sudo user on Centos](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart).
 
@@ -48,8 +48,7 @@ $ sudo yum install ansible
 ```
 However if you are using RHEL or CentOS and have not already done so, you will also need to configure EPEL.
 ```
-$ wget http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-7.noarch.rpm
-$ rpm -ivh epel-release-7-7.noarch.rpm
+$ sudo yum -y install epel-release
 $ sudo yum install ansible
 ```
 
@@ -72,11 +71,12 @@ Then install Ansible with
 ```
 $ sudo pip install ansible
 ```
+**Note:** When attempting to install Ansible on Mac OSX via pip you may receive a prompt to install some additional dependencies, such as command line developer tools or cctools. If this occurs, follow the prompts to install the required dependencies and then re-run the command to install Ansible via pip.
 
 ## Target Machine Requirements
 The target machine is the machine that the deployment script is targeting, for this project the target machine would be the cBioPortal server. 
 
-The target machine requires a way to communicate, normally ssh. By default this uses sftp, if not available you can switch to scp in ansible.cfg. Python 2.7.5 or greater will also need to be installed.
+The target machine requires a way to communicate, normally ssh. By default this uses sftp, if not available you can switch to scp in ansible.cfg. Python 2.7.5 or greater will also need to be installed on the target machine.
 
 ## Deploying with Ansible
 The Ansible deployment scripts are located within this repository. To run them you will need to clone [the repository](https://github.com/IntersectAustralia/cbioportal) on the control machine.
@@ -119,19 +119,45 @@ To run the deployment script using Ansible, first navigate to the ansible script
 $ cd cbioportal/scripts/ansible/
 ```
 
+**Note:** The following commands assume that password authentication is required to access the server. If you are using SSH keys to access the server, replace the argument `--ask-pass` with `--private-key /path/to/key/file` instead.
+
 To perform an initial deployment run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v
 ```
 
 To perform an initial deployment and load the sample study run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v --extra-vars "load_sample_study=true"
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --extra-vars "load_sample_study=true"
 ```
 
 To perform an update or redeploy run the command
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass -v --skip-tags clean
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --skip-tags clean
 ```
 
-**Note:** The previous commands assume that password authentication is required to access the server. If you are using SSH keys to access the server, replace the argument `--ask-pass` with `--private-key /path/to/key/file` instead.
+#### Troubleshooting
+
+When performing a deployment from Mac OSX you might receive the following error.
+```
+PLAY [cbioportal] **************************************************************
+
+TASK [setup] *******************************************************************
+An exception occurred during task execution. To see the full traceback, use -vvv. The error was: VersionConflict: (setuptools 1.1.6 (/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python), Requirement.parse('setuptools>=11.3'))
+fatal: [cbioportal-test.intersect.org.au]: FAILED! => {"failed": true, "msg": "Unexpected failure during module execution.", "stdout": ""}
+```
+This error can be resolved by upgrading the version of setup tools installed, using the following command.
+```
+$ pip install --upgrade setuptools --user python
+```
+
+You might also obtain the following error.
+```
+AttributeError: 'EntryPoint' object has no attribute 'resolve'
+
+fatal: [cbioportal-test.intersect.org.au]: FAILED! => {"failed": true, "msg": "Unexpected failure during module execution.", "stdout": ""}
+```
+If this is the case, this error may be resolved by downgrading the installed version of the cryptography package.
+```
+$ pip install cryptography==1.2.1
+```
