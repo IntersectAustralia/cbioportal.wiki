@@ -5,29 +5,136 @@ We recommend a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD.
 Ports 22, 80 and 443 should also be opened up within the server firewall.  
 
 ## Software requirements
-It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges.
+It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server.
 
+### Adding a devel user
 The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from [this tutorial about creating a sudo user on Centos](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart).
 
 1. Log in to your server as the root user. 
-```local$ ssh root@server_ip_address```
+
+    ```
+    local$ ssh root@server_ip_address
+    ```
+
 2. Add the devel user to the system, allocate a password and grant sudo access.
   1. Add the devel user to the system using the adduser command. 
-  ```# adduser devel```
+  
+        ```c
+        # adduser devel
+        ```
+
   2. Use the passwd command to update the new user's password. 
-  ```# passwd devel```
+  
+        ```c
+        # passwd devel
+        ```
+
   3. Use the usermod command to add the user to the wheel group, so that it has sudo access. 
-  ```# usermod -aG wheel devel```
+  
+        ```c
+        # usermod -aG wheel devel
+        ```
+
 3. Test the new devel account.
   1. Use the su command to switch to the new user account.
-  ```# su - devel```
+  
+       ```c
+       # su - devel
+       ```
+
   2. Verify that you can use sudo by prepending "sudo" to a command that you want to run with superuser privileges. For example, you can list the contents of the /root directory, which is normally only accessible to the root user.
-  ```devel$ sudo ls -la /root```
+  
+    ```
+    devel$ sudo ls -la /root
+    ```
+
   3. The first time you use sudo in a session, you will be prompted for the password of the user account. Enter the password to proceed.
-  ```[sudo] password for devel:```
+  
+    ```
+    [sudo] password for devel:
+    ```
 
 If your user is in the proper group and you entered the password correctly, the command that you issued with sudo should run with root privileges.
 
+### Setting the server hostname
+The following steps describe how to set the hostname of the server. This is required for the deployment script to be able to properly configure the Apache config file for the application. These steps have adapted from [this tutorial on changing a Centos server hostname](https://support.rackspace.com/how-to/centos-hostname-change/).
+
+1. Open the file "/etc/sysconfig/network" on the server.
+
+    ```
+    $sudo nano /etc/sysconfig/network
+    ```
+
+2. Modify the `HOSTNAME=` value to match your Fully Qualified Domain Name (FQDN) hostname.
+
+    ```
+    HOSTNAME=westmead-cbioportal.intersect.org.au
+    ```
+
+3. For internal networking, change the host that is associated with the main IP address for your server (found at /etc/hosts).
+    1. Open the `/etc/hosts` file
+        
+        ```c
+        $sudo nano /etc/hosts
+        ```
+    
+    2. Edit the host associated with the localhost
+
+        ```c
+        127.0.0.1   westmead-cbioportal.intersect.org.au   westmead-cbioportal.intersect.org.au
+        ```
+4. Run the `hostname` command. This command lets you change the hostname on the server that the command line remembers, but it does not actively update all programs that are running under the old hostname.
+    
+    ```
+    $ sudo hostname westmead-cbioportal.intersect.org.au
+    ```
+
+    If you run the hostname command you should now see the update server hostname
+
+    ```
+    $ hostname
+    westmead-cbioportal.intersect.org.au
+    ```
+
+5. Restart networking on your server to ensure that changes will persist on restart.
+
+    ```
+    $ sudo /etc/init.d/network restart
+    ```
+
+### Setting up SSL certificates
+This guide assumes that a set of SSL certificates have already been obtained from some certificate authority. You should have a `.crt` file (the signed certificate), a `.key` file (the private key to the certificate) and a `.ca-bundle` file (root and intermediate certificates).
+
+These files will need to be copied to some location on the server, which can be performed with the `scp` command to copy the files from a local machine to the server.
+```
+$ scp ~/Desktop/star_westmead_org_au.crt devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.crt
+$ scp ~/Desktop/star_westmead_org_au.key devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.key
+$ scp ~/Desktop/star_westmead_org_au.ca-bundle devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.ca-bundle
+```
+Note the location of these files as they will have to be provided as arguments when running the deployment script later on.
+
+# Registering the application with AAF Rapid Connect
+In order to enable user authentication through AAF, the application will have to be registered as a service with AAF Rapid Connect. To do this access the AAF Rapid Connect website in the [production federation](https://rapid.aaf.edu.au/) or [test federation](https://rapid.test.aaf.edu.au/) and click on the button for "Register a service" which is on the right hand side in a blue colour under the current version information. At that point you will be asked to select your Identity Provider and authenticate. Once this process is complete you will be returned to the service registration page.
+
+To complete registration please provide:
+
+* Organisation - The AAF subscribed organisation which is sponsoring this service.
+* Name - A descriptive name for your service. For example, `Westmead cBioPortal`.
+* URL - The primary URL of your application which users would enter in the browser to visit your application. For example, `https://westmead-cbioportal.intersect.org.au/cbioportal`.
+* Callback URL - The secure URL within your application that AAF Rapid Connect should POST completed responses to. For cBioPortal this should be the index page of the application. For example, `https://westmead-cbioportal.intersect.org.au/cbioportal/index.do`.
+* Secret - Must be random. This value should never be publicly disclosed and is used by the service to verify signed tokens from AAF Rapid Connect. The recommended secret generation method on *nix hosts, 32 characters long is the following command:
+
+    ```
+    LC_CTYPE=C tr -dc '[[:alnum:][:punct:]]' < /dev/urandom | head -c32 ;echo
+    ```
+
+Note the value of the primary URL and the shared secret as these will be required when deploying later on.
+
+Once the registration has been completed and submitted:
+* If you're registering in the production federation, once submitted the AAF will review and contact you with any questions. You should expect a response via email within 2 business days which will include a unique URL within AAF Rapid Connect for cBioPortal to initiate login authentication.
+* If you're registering in the test federation the application will be automatically approved. The completion screen will show the unique URL for cBioPortal to initiate login.
+
+Also note the value of the unique login initiation URL as it will be required later on when deploying.
 
 # Deploying cBioPortal
 Ansible scripts have been created to automatically deploy and configure cBioPortal on a Centos environment. To run these scripts you will need to download and install Ansible on a control machine, clone the cBioPortal repo within the control machine and run the deployment script against the target machine.
@@ -107,10 +214,31 @@ $ git clone https://github.com/IntersectAustralia/cbioportal
 ```
 
 ### Modify the target server
-Once the repository has been cloned you will need to change the address of the target deployment server. To do this modify the file cbioportal/scripts/ansible/hosts-cbioportal-production so that it contains the location of the target server for deployment. For example,
+Once the repository has been cloned you will need to change the address of the target deployment server. To do this modify the file `cbioportal/scripts/ansible/hosts-cbioportal-production` so that it contains the location of the target server for deployment. For example,
 ```
 [cbioportal]
 cbioportal.westmeadinstitute.org.au
+```
+
+### Create a YAML file with the deployment options
+When the deployment script is run some extra variables will need to be provided, such as the path to the certificate files and the AAF login initiation URL. As the values for these variable may be quite long, the easiest way to specify them is within a YAML file, which can then get passed to the deployment script.
+
+For example, a YAML file `extra_variables.yml` could be created with the following contents:
+```
+--- 
+SSLCACertificateFile: /etc/httpd/ssl/star_westmead_org_au.ca-bundle
+SSLCertificateFile: /etc/httpd/ssl/star_westmead_org_au.crt
+SSLCertificateKeyFile: /etc/httpd/ssl/star_westmead_org_au.key
+service_login_initiation_url: "https://rapid.test.aaf.edu.au/jwt/authnrequest/research/wPNguTMx4NW8UykLa5EVsd"
+service_primary_url: "https://westmead-cbioportal.intersect.org.au/cbioportal"
+service_production_federation: true
+service_shared_secret: "f{cd64d\\r+5g|J^E]u_[mJ=s#qB]HvMd"
+```
+**Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. This can be seen in the example above.
+
+As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
+```
+load_sample_study: true
 ```
 
 ### Running the deployment script
@@ -121,14 +249,9 @@ $ cd cbioportal/scripts/ansible/
 
 **Note:** The following commands assume that password authentication is required to access the server. If you are using SSH keys to access the server, replace the argument `--ask-pass` with `--private-key /path/to/key/file` instead.
 
-To perform an initial deployment run the command
+To perform an initial deployment run the following command, substituting the appropriate path to the extra variables YAML file created earlier.
 ```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v
-```
-
-To perform an initial deployment and load the sample study run the command
-```
-$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --extra-vars "load_sample_study=true"
+$ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --extra-vars "@/path/to/extra_variables.yml"
 ```
 
 To perform an update or redeploy run the command
