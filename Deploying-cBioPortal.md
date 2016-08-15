@@ -223,6 +223,8 @@ cbioportal.westmeadinstitute.org.au
 ### Create a YAML file with the deployment options
 When the deployment script is run some extra variables will need to be provided, such as the path to the certificate files and the AAF login initiation URL. As the values for these variable may be quite long, the easiest way to specify them is within a YAML file, which can then get passed to the deployment script.
 
+An explanation of the extra variables can be found within the [Ansible playbook readme](https://github.com/IntersectAustralia/cbioportal/tree/master/scripts/ansible/roles/cbioportal).
+
 For example, a YAML file `extra_variables.yml` could be created with the following contents:
 ```
 --- 
@@ -231,10 +233,10 @@ SSLCertificateFile: /etc/httpd/ssl/star_westmead_org_au.crt
 SSLCertificateKeyFile: /etc/httpd/ssl/star_westmead_org_au.key
 service_login_initiation_url: "https://rapid.test.aaf.edu.au/jwt/authnrequest/research/wPNguTMx4NW8UykLa5EVsd"
 service_primary_url: "https://westmead-cbioportal.intersect.org.au/cbioportal"
-service_production_federation: true
+service_issuer: "https://rapid.aaf.edu.au"
 service_shared_secret: "f{cd64d\\r+5g|J^E]u_[mJ=s#qB]HvMd"
 ```
-**Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. This can be seen in the example above.
+**Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. The issuer should also either be https://rapid.aaf.edu.au or https://rapid.test.aaf.edu.au depending on whether the service is registered under the Rapid Connect production environment. This can be seen in the example above.
 
 As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
 ```
