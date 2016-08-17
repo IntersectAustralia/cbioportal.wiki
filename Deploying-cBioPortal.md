@@ -233,7 +233,7 @@ SSLCertificateFile: /etc/httpd/ssl/star_westmead_org_au.crt
 SSLCertificateKeyFile: /etc/httpd/ssl/star_westmead_org_au.key
 service_login_initiation_url: "https://rapid.test.aaf.edu.au/jwt/authnrequest/research/wPNguTMx4NW8UykLa5EVsd"
 service_primary_url: "https://westmead-cbioportal.intersect.org.au/cbioportal"
-service_issuer: "https://rapid.aaf.edu.au"
+service_issuer: "https://rapid.test.aaf.edu.au"
 service_shared_secret: "f{cd64d\\r+5g|J^E]u_[mJ=s#qB]HvMd"
 ```
 **Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. The issuer should also either be https://rapid.aaf.edu.au or https://rapid.test.aaf.edu.au depending on whether the service is registered under the Rapid Connect production environment. This can be seen in the example above.
