@@ -16,9 +16,9 @@ study_es_0.TCGA-A1-A0SE.TCGA-A1-A0SE-01.pdf
 study_es_0.TCGA-A1-A0SF.TCGA-A1-A0SF-01.pdf
 study_es_0.TCGA-A1-A0SG.TCGA-A1-A0SG-01.pdf
 ```
-and the `internal_path_report_root` on the server has been defined as `/home/devel/pathology_reports`, then the following Rsync command can be used to copy all of the pathology report files to the server that don't exist already.
+and the `internal_path_report_root` on the server has been defined as `/home/devel/pathology_reports`, then the following Rsync command can be used to copy all of the pathology report files to the server that don't exist already and ensure that the file permissions are set so that cBioPortal has read access for each report.
 ```
-$ rsync -avzh ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/home/devel/pathology_reports
+$ rsync -avzh --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/home/devel/pathology_reports
 ```
 
 When successful, the output of this command should be similar to the following.
@@ -44,7 +44,7 @@ $ sudo yum install rsync
 #### Operation not permitted (no write access)
 When using Rsync to copy the pathology reports to the server, a permission denied error may occur if the `internal_path_report_root` directory has restricted access. For example, if using `/data/pathology_reports` as the `internal_path_report_root` then it may already exist and only have write access defined for the root user. If this was the case then the following error message would be raised when attempting to Rsync. 
 ```
-$ rsync -avzh ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
+$ rsync -avzh --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
 building file list ... done
 ./
 rsync: failed to set times on "/data/pathology_reports/.": Operation not permitted (1)
@@ -58,7 +58,7 @@ rsync: mkstemp "/data/pathology_reports/.study_es_0.TCGA-A1-A0SF.TCGA-A1-A0SF-01
 
 To resolve this error an extra argument `--rsync-path="sudo rsync"` can be passed to the Rsync command so that it runs on the remote server using sudo temporary root access. As such, the resulting command would be 
 ```
-$ rsync -avzh --rsync-path="sudo rsync" ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
+$ rsync -avzh --rsync-path="sudo rsync" --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
 ```
 
 #### Permission Denied (ssh protection)
@@ -72,5 +72,5 @@ rsync error: unexplained error (code 255) at /BuildRoot/Library/Caches/com.apple
 
 If this occurs then an extra argument `-e 'ssh -i /path/to/ssh/key'` can be added to the Rsync command so that it connects to the server using the specified ssh key. As such, the resulting command would be
 ```
-$ rsync -avzhe 'ssh -i /User/example/.ssh/ssh-key' ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/home/devel/pathology_reports
+$ rsync -avzhe 'ssh -i /User/example/.ssh/ssh-key' --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/home/devel/pathology_reports
 ```
