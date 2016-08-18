@@ -238,6 +238,11 @@ service_shared_secret: "f{cd64d\\r+5g|J^E]u_[mJ=s#qB]HvMd"
 ```
 **Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. The issuer should also either be https://rapid.aaf.edu.au or https://rapid.test.aaf.edu.au depending on whether the service is registered under the Rapid Connect production environment. This can be seen in the example above.
 
+In order for cBioPortal to be able to serve internal pathology reports it needs to know what the pathology report root directory is, in which all pathology reports are stored. This is done by adding the following line to the extra variables YAML file, with the appropriate path substituted in. If the specified directory doesn't exist on the server prior to running the deployment script then it will be automatically created as part of the deployment process. Ensure that you remember this path as it will required to be able to remotely copy pathology report files to the server.
+```
+internal_path_report_root: "/data/pathology_reports"
+```
+
 As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
 ```
 load_sample_study: true
