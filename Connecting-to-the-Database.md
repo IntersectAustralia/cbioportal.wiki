@@ -31,5 +31,5 @@ MariaDB [(cbioportal)]>
 
 To exit MySQL at any time and return to the command line, the following command can be run:
 ```
-mysql> quit
+MariaDB [(cbioportal)]> quit
 ```
