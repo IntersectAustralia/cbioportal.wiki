@@ -22,7 +22,7 @@ Once connected to MySQL you should see a different terminal prompt "MariaDB [(no
 
 To select the cbioportal database for use, execute the following statement:
 ```
-mysql> use cbioportal;
+MariaDB [(none)]>use cbioportal;
 ```
 Upon selecting the database you should see the terminal prompt change to:
 ```
