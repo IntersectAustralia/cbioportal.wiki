@@ -1,8 +1,10 @@
 # Server Requirements
 
 ## Hardware requirements
-We recommend a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD. 
-Ports 22, 80 and 443 should also be opened up within the server firewall.  
+For hardware requirements see the following specification from the cBioPortal requirements documentation.
+> Hardware requirements will vary depending on the volume of users you anticipate will access your cBioPortal instance. As a guideline, we run cbioportal.org on an Intel Xeon 2.60GHz/8-core processor with 64GB of RAM. The public database consumes ~11 GB of disk space.
+
+As a reference, during testing and staging we have used a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD. Ports 22, 80 and 443 were also be opened up within the server firewall.  
 
 ## Software requirements
 It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server.
