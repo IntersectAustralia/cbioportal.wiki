@@ -59,50 +59,29 @@ The following steps describe how to add a new devel user account to a Centos ser
 If your user is in the proper group and you entered the password correctly, the command that you issued with sudo should run with root privileges.
 
 ### Setting the server hostname
-The following steps describe how to set the hostname of the server. This is required for the deployment script to be able to properly configure the Apache config file for the application. These steps have adapted from [this tutorial on changing a Centos server hostname](https://support.rackspace.com/how-to/centos-hostname-change/).
+The following steps describe how to set the hostname of the server. This is required for the deployment script to be able to properly configure the Apache config file for the application. These steps have adapted from [this tutorial on changing a Centos server hostname](http://www.cyberciti.biz/faq/rhel-redhat-centos-7-change-hostname-command/).
 
-1. Open the file "/etc/sysconfig/network" on the server.
+1. Set the hostname to your Fully Qualified Domain Name (FQDN) hostname.
 
-    ```
-    $sudo nano /etc/sysconfig/network
-    ```
+   ```
+   $ sudo hostnamectl set-hostname westmead-cbioportal.intersect.org.au
+   ```
 
-2. Modify the `HOSTNAME=` value to match your Fully Qualified Domain Name (FQDN) hostname.
+2. Inspect the hostname to see that it has been changed.
 
-    ```
-    HOSTNAME=westmead-cbioportal.intersect.org.au
-    ```
-
-3. For internal networking, change the host that is associated with the main IP address for your server (found at /etc/hosts).
-    1. Open the `/etc/hosts` file
-        
-        ```c
-        $sudo nano /etc/hosts
-        ```
-    
-    2. Edit the host associated with the localhost
-
-        ```c
-        127.0.0.1   westmead-cbioportal.intersect.org.au   westmead-cbioportal.intersect.org.au
-        ```
-4. Run the `hostname` command. This command lets you change the hostname on the server that the command line remembers, but it does not actively update all programs that are running under the old hostname.
-    
-    ```
-    $ sudo hostname westmead-cbioportal.intersect.org.au
-    ```
-
-    If you run the hostname command you should now see the update server hostname
-
-    ```
-    $ hostname
-    westmead-cbioportal.intersect.org.au
-    ```
-
-5. Restart networking on your server to ensure that changes will persist on restart.
-
-    ```
-    $ sudo /etc/init.d/network restart
-    ```
+   ```
+   $ hostnamectl status
+   Static hostname: westmead-cbioportal.intersect.org.au
+         Icon name: computer
+           Chassis: n/a
+        Machine ID: b5470b10ccfd49ed8e4a3b0e953a53c3
+           Boot ID: f79de79e2dac4670bddfe528e826b61f
+    Virtualization: oracle
+  Operating System: CentOS Linux 7 (Core)
+       CPE OS Name: cpe:/o:centos:centos:7
+            Kernel: Linux 3.10.0-229.1.2.el7.x86_64
+      Architecture: x86_64
+   ```
 
 ### Setting up SSL certificates
 This guide assumes that a set of SSL certificates have already been obtained from some certificate authority. You should have a `.crt` file (the signed certificate), a `.key` file (the private key to the certificate) and a `.ca-bundle` file (root and intermediate certificates).
@@ -124,10 +103,11 @@ To complete registration please provide:
 * Name - A descriptive name for your service. For example, `Westmead cBioPortal`.
 * URL - The primary URL of your application which users would enter in the browser to visit your application. For example, `https://westmead-cbioportal.intersect.org.au/cbioportal`.
 * Callback URL - The secure URL within your application that AAF Rapid Connect should POST completed responses to. For cBioPortal this should be the index page of the application. For example, `https://westmead-cbioportal.intersect.org.au/cbioportal/index.do`.
-* Secret - Must be random. This value should never be publicly disclosed and is used by the service to verify signed tokens from AAF Rapid Connect. The recommended secret generation method on *nix hosts, 32 characters long is the following command:
+* Secret - Must be random. This value should never be publicly disclosed and is used by the service to verify signed tokens from AAF Rapid Connect. **Note:** The secret key **must be 32 characters** long and should **only consist of alphanumerical characters** (as some punctuation characters such as "\" and "<" get misinterpreted as escape characters at run time).
+   The recommended secret generation method on *nix hosts, 32 characters long is the following command:
 
     ```
-    LC_CTYPE=C tr -dc '[[:alnum:][:punct:]]' < /dev/urandom | head -c32 ;echo
+    LC_CTYPE=C tr -dc '[:alnum:]' < /dev/urandom | head -c32 ;echo
     ```
 
 Note the value of the primary URL and the shared secret as these will be required when deploying later on.
