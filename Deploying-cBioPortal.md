@@ -88,9 +88,9 @@ This guide assumes that a set of SSL certificates have already been obtained fro
 
 These files will need to be copied to some location on the server, which can be performed with the `scp` command to copy the files from a local machine to the server.
 ```
-$ scp ~/Desktop/star_westmead_org_au.crt devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.crt
-$ scp ~/Desktop/star_westmead_org_au.key devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.key
-$ scp ~/Desktop/star_westmead_org_au.ca-bundle devel@westmead-cbioportal.intersect.org.au:/etc/httpd/ssl/star_westmead_org_au.ca-bundle
+$ scp ~/Desktop/star_westmead_org_au.crt devel@westmead-cbioportal.intersect.org.au:/path/to/star_westmead_org_au.crt
+$ scp ~/Desktop/star_westmead_org_au.key devel@westmead-cbioportal.intersect.org.au:/path/to/star_westmead_org_au.key
+$ scp ~/Desktop/star_westmead_org_au.ca-bundle devel@westmead-cbioportal.intersect.org.au:/path/to/star_westmead_org_au.ca-bundle
 ```
 Note the location of these files as they will have to be provided as arguments when running the deployment script later on.
 
@@ -210,25 +210,34 @@ An explanation of the extra variables can be found within the [Ansible playbook 
 For example, a YAML file `extra_variables.yml` could be created with the following contents:
 ```
 --- 
-SSLCACertificateFile: /etc/httpd/ssl/star_westmead_org_au.ca-bundle
-SSLCertificateFile: /etc/httpd/ssl/star_westmead_org_au.crt
-SSLCertificateKeyFile: /etc/httpd/ssl/star_westmead_org_au.key
-service_login_initiation_url: "https://rapid.test.aaf.edu.au/jwt/authnrequest/research/wPNguTMx4NW8UykLa5EVsd"
+SSLCACertificateFile: /path/to/star_westmead_org_au.ca-bundle
+SSLCertificateFile: /path/to/star_westmead_org_au.crt
+SSLCertificateKeyFile: /path/to/star_westmead_org_au.key
+service_login_initiation_url: "https://rapid.test.aaf.edu.au/jwt/authnrequest/research/wPNguTMx4NZ8UykLa5EVsd"
 service_primary_url: "https://westmead-cbioportal.intersect.org.au/cbioportal"
 service_issuer: "https://rapid.test.aaf.edu.au"
-service_shared_secret: "f{cd64d\\r+5g|J^E]u_[mJ=s#qB]HvMd"
+service_shared_secret: "BqXOXZ3v8hqJrwC3i1jadl6zvgDnh75O"
 ```
-**Note:** Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail. The issuer should also either be https://rapid.aaf.edu.au or https://rapid.test.aaf.edu.au depending on whether the service is registered under the Rapid Connect production environment. This can be seen in the example above.
+**Note:** 
+* The provided path to the SSL certificate files needs to correspond to the location of the SSL certificates on the server. Unless the files have been explicitly moved, this path should be the same as specified earlier when copying the files to the server using the scp command.
 
-In order for cBioPortal to be able to serve internal pathology reports it needs to know what the pathology report root directory is, in which all pathology reports are stored. This is done by adding the following line to the extra variables YAML file, with the appropriate path substituted in. If the specified directory doesn't exist on the server prior to running the deployment script then it will be automatically created as part of the deployment process. Ensure that you remember this path as it will required to be able to remotely copy pathology report files to the server.
-```
-internal_path_report_root: "/data/pathology_reports"
-```
+* The `service_login_initiation_url` needs to be set to the unique login URL provided by AAF Rapid Connect after service registration was approved.
 
-As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
-```
-load_sample_study: true
-```
+* The `service_primary_url` should match the primary URL specified when registering the service with AAF Rapid Connect.
+
+* The `service_issuer` should be `https://rapid.aaf.edu.au` if the service was registered with the AAF Rapid Connect production environment, or `https://rapid.test.aaf.edu.au` if the service was registered with the AAF Rapid Connect test environment.
+
+* Any backslashes `\` within the shared secret **must** be escaped with another backslash `\\` otherwise they will be silently dropped when loaded within cBioPortal and AAF authentication will fail.
+
+* In order for cBioPortal to be able to serve internal pathology reports it needs to know what the pathology report root directory is, in which all pathology reports are stored. This is done by adding the following line to the extra variables YAML file, with the appropriate path substituted in. If the specified directory doesn't exist on the server prior to running the deployment script then it will be automatically created as part of the deployment process. Ensure that you remember this path as it will required to be able to remotely copy pathology report files to the server.
+   ```
+   internal_path_report_root: "/data/pathology_reports"
+   ```
+
+* As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
+   ```
+   load_sample_study: true
+   ```
 
 ### Running the deployment script
 To run the deployment script using Ansible, first navigate to the ansible scripts directory within the cloned repo
