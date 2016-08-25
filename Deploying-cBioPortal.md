@@ -252,7 +252,7 @@ To perform an initial deployment run the following command, substituting the app
 $ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --extra-vars "@/path/to/extra_variables.yml"
 ```
 
-To perform an update or redeploy run the command
+To perform an update or redeploy run the command. Please **DO NOT** forget the "skip-tags clean" otherwise you will lose all your data.
 ```
 $ ansible-playbook site-cbioportal.yml -i hosts-cbioportal-production --ask-pass --ask-sudo-pass -v --skip-tags clean
 ```
