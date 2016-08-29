@@ -7,7 +7,7 @@ For hardware requirements see the following specification from the cBioPortal re
 As a reference, during testing and staging we have used a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD. Ports 22, 80 and 443 were also be opened up within the server firewall.  
 
 ## Software requirements
-It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server.
+It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server. The server also needs to have a NTP client configured so that the time remains synchronised. 
 
 ### Adding a devel user
 The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from [this tutorial about creating a sudo user on Centos](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart).
@@ -93,6 +93,44 @@ $ scp ~/Desktop/star_westmead_org_au.key devel@westmead-cbioportal.intersect.org
 $ scp ~/Desktop/star_westmead_org_au.ca-bundle devel@westmead-cbioportal.intersect.org.au:/path/to/star_westmead_org_au.ca-bundle
 ```
 Note the location of these files as they will have to be provided as arguments when running the deployment script later on.
+
+### Configuring NTP
+The following steps describe how to set up a NTP client on CentOS 7 and have been adapted from this [online guide](http://blog.zwiegnet.com/linux-server/configure-ntp-client-on-centos-7/).
+
+   1. Log in and switch to the superuser
+      ```
+      $ sudo su
+      ```
+
+   2. Install the ntp package
+      ```
+      # yum -y install ntp
+      ```
+
+   3. Issue the ntpdate command to sync with an external time source
+      ```
+      # ntpdate pool.ntp.org
+      ```
+
+   4. Edit the ntp.conf so Linux knows what time servers to sync with on startup
+      ```
+      # vi /etc/ntp.conf
+      ```
+
+      so that it contains the following line
+      ```
+      server pool.ntp.org iburst
+      ```
+
+   6. Set the service to run on startup
+      ```
+      # chkconfig ntpd on
+      ```
+
+   7. Start the service
+      ```
+      # service ntpd start
+      ```
 
 # Registering the application with AAF Rapid Connect
 In order to enable user authentication through AAF, the application will have to be registered as a service with AAF Rapid Connect. To do this access the AAF Rapid Connect website in the [production federation](https://rapid.aaf.edu.au/) or [test federation](https://rapid.test.aaf.edu.au/) and click on the button for "Register a service" which is on the right hand side in a blue colour under the current version information. At that point you will be asked to select your Identity Provider and authenticate. Once this process is complete you will be returned to the service registration page.
