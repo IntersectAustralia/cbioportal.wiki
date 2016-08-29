@@ -1,3 +1,9 @@
+# Requirements
+This document describes how to copy pathology reports and CA125 plots to the server using the `rsync` command. In order for this command to work `rsync` needs to be installed on both the local computer and the remote server. By default Rsync is pre-installed on OS X and should also be pre-installed on CentOS 7. If it is not installed on CentOS 7, then it can be installed via Yum using the following command.
+```
+$ sudo yum install rsync
+```
+
 # Adding Pathology Reports to cBioPortal
 
 Within cBioPortal pathology reports can be added for display within the patient and sample view pages. As part of the automated deployment process, cBioPortal is configured to use pathology reports that are stored internally on the server. Once a pathology report file has been copied to the server in the appropriate location, cBioPortal will automatically detect the added pathology report and display it for the corresponding study sample.
@@ -33,16 +39,45 @@ study_es_0.TCGA-A1-A0SG.TCGA-A1-A0SG-01.pdf
 
 When a new or updated pathology report file needs to be added, the above Rsync command can be run again and it will automatically detect those files that are new or modified and then copy them to the server.
 
-### Installation
-In order to work `rsync` needs to be installed on both the local computer and the remote server. By default Rsync is pre-installed on OS X and should also be pre-installed on CentOS 7. If it is not installed on CentOS 7, then it can be installed via Yum using the following command.
+# Adding CA125 Plots to cBioPortal
+
+Within cBioPortal CA125 plots can be added for display within the patient view pages. As part of the automated deployment process, cBioPortal is configured to use CA125 plots that are stored internally on the server. Once a CA125 plot file has been copied to the server in the appropriate location, cBioPortal will automatically detect the added CA125 plot and display it for the corresponding study sample.
+
+## Expected naming convention
+
+The application expects that all CA125 plot files follow a specific naming convention. This is `studyId.patientId.CA125.pdf`. For example, given that the sample study with id `study_es_0` has been imported into cBioPortal and contains a patient with the id `TCGA-A1-A0SD`, then it would be expected that the CA125 plot file for this sample is named `study_es_0.TCGA-A1-A0SD.CA125.pdf`.
+
+## Copying CA125 plot to the server
+When displaying the patients of a study, cBioPortal looks for CA125 plots internally on the server within the `internal_ca125_plot_root` that is specified within the extra variables YML file as part of deployment and then gets automatically added to the portal configuration. To add CA125 plots to cBioPortal the PDF files need to follow the expected naming convention described above and then be copied to the path defined as the `internal_ca125_plot_root`. Once the CA125 plots get copied to this location they will be automatically detected by cBioPortal and displayed within the patient view page.
+
+To copy a set of CA125 plots from a Linux based or OS X computer to the remote server the `rsync` command can be used similar to as documented for pathology reports, with the difference being the path specified to the local and remote directory. Assuming that there are the following CA125 plot files within a local directory `Desktop/ca125_plots/` on a local computer
 ```
-$ sudo yum install rsync
+study_es_0.TCGA-A1-A0SD.CA125.pdf
+study_es_0.TCGA-A1-A0SE.CA125.pdf
+study_es_0.TCGA-A1-A0SF.CA125.pdf
+study_es_0.TCGA-A1-A0SG.CA125.pdf
+```
+and the `internal_ca125_plot_root` on the server has been defined as `/home/devel/ca125_plots`, then the following Rsync command can be used to copy all of the CA125 plot files to the server that don't exist already and ensure that the file permissions are set so that cBioPortal has read access for each report.
+```
+$ rsync -avzh --chmod=Fu=rwx,Fgo=r ~/Desktop/ca125_plots/ devel@westmead-cbioportal.intersect.org.au:/home/devel/ca125_plots
 ```
 
-### Troubleshooting
+When successful, the output of this command should be similar to the following.
+```
+building file list ... done
+./
+study_es_0.TCGA-A1-A0SD.CA125.pdf
+study_es_0.TCGA-A1-A0SE.CA125.pdf
+study_es_0.TCGA-A1-A0SF.CA125.pdf
+study_es_0.TCGA-A1-A0SG.CA125.pdf
+```
 
-#### Operation not permitted (no write access)
-When using Rsync to copy the pathology reports to the server, a permission denied error may occur if the `internal_path_report_root` directory has restricted access. For example, if using `/data/pathology_reports` as the `internal_path_report_root` then it may already exist and only have write access defined for the root user. If this was the case then the following error message would be raised when attempting to Rsync. 
+When a new or updated CA125 plot file needs to be added, the above Rsync command can be run again and it will automatically detect those files that are new or modified and then copy them to the server.
+
+# Troubleshooting
+
+## Operation not permitted (no write access)
+When using Rsync to copy pathology reports and CA125 plots to the server, a permission denied error may occur if the corresponding `internal_path_report_root` or `internal_ca125_plot_root` directory has restricted access. For example, if using `/data/pathology_reports` as the `internal_path_report_root` then it may already exist and only have write access defined for the root user. If this was the case then the following error message would be raised when attempting to Rsync. 
 ```
 $ rsync -avzh --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
 building file list ... done
@@ -61,7 +96,7 @@ To resolve this error an extra argument `--rsync-path="sudo rsync"` can be passe
 $ rsync -avzh --rsync-path="sudo rsync" --chmod=Fu=rwx,Fgo=r ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/data/pathology_reports
 ```
 
-#### Permission Denied (ssh protection)
+## Permission Denied (ssh protection)
 When running the Rsync command to transfer files to a remote server it will prompt for a password by default. However if a ssh key is required to access the server then it may respond with a permission denied error such as in the example below.
 ```
 $ rsync -avzh ~/Desktop/pathology_reports/ devel@westmead-cbioportal.intersect.org.au:/home/devel/pathology_reports
