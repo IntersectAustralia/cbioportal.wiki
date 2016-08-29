@@ -97,24 +97,19 @@ Note the location of these files as they will have to be provided as arguments w
 ### Configuring NTP
 The following steps describe how to set up a NTP client on CentOS 7 and have been adapted from this [online guide](http://blog.zwiegnet.com/linux-server/configure-ntp-client-on-centos-7/).
 
-   1. Log in and switch to the superuser
+   1. Install the ntp package
       ```
-      $ sudo su
-      ```
-
-   2. Install the ntp package
-      ```
-      # yum -y install ntp
+      $ sudo yum -y install ntp
       ```
 
-   3. Issue the ntpdate command to sync with an external time source
+   2. Issue the ntpdate command to sync with an external time source
       ```
-      # ntpdate pool.ntp.org
+      $ sudo ntpdate pool.ntp.org
       ```
 
-   4. Edit the ntp.conf so Linux knows what time servers to sync with on startup
+   3. Edit the ntp.conf so Linux knows what time servers to sync with on startup
       ```
-      # vi /etc/ntp.conf
+      $ sudo  vi /etc/ntp.conf
       ```
 
       so that it contains the following line
@@ -122,14 +117,14 @@ The following steps describe how to set up a NTP client on CentOS 7 and have bee
       server pool.ntp.org iburst
       ```
 
-   6. Set the service to run on startup
+   4. Set the service to run on startup
       ```
-      # chkconfig ntpd on
+      $ sudo chkconfig ntpd on
       ```
 
-   7. Start the service
+   5. Start the service
       ```
-      # service ntpd start
+      $ sudo service ntpd start
       ```
 
 # Registering the application with AAF Rapid Connect
