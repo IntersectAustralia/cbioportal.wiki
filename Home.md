@@ -12,7 +12,7 @@ To add new users to the database or how to disable a user account, refer to the 
 
 To authorise a user to be able to view a study, refer to the page on [[Authorising Users| Authorising Users to view Studies]].
 
-To add pathology reports for study samples, refer to the page on [[Adding Pathology Reports]].
+To add pathology reports for study samples and CA125 plots for patients, refer to the page on [[Adding Pathology Reports and CA125 Plots]].
 
 ## Important Notes
 
