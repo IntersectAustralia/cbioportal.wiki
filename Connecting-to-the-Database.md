@@ -8,6 +8,10 @@ For example, to access a cbioportal server as the devel user using a SSH key the
 ```
 $ ssh devel@cbioportal.domain.com -i ~/.ssh/server-ssh-key
 ```
+Or to access a cbioportal server as the devel user using a password the following command would be run and the password entered when prompted:
+```
+$ ssh devel@cbioportal.domain.com
+```
 
 # Executing SQL statements
 
