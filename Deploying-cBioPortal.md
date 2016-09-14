@@ -7,7 +7,7 @@ For hardware requirements see the following specification from the cBioPortal re
 As a reference, during testing and staging we have used a server with a minimum of 2 CPUs, 6 GB RAM and 30GB HDD. Ports 22, 80 and 443 were also be opened up within the server firewall.  
 
 ## Software requirements
-It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server. The server also needs to have a NTP client configured so that the time remains synchronised. 
+It is expected that the server cBioPortal will be deployed to is running Centos 7 (64 bit Minimal version) and contains a user account on it named "devel" with sudo privileges. The hostname of the server also needs to be configured and SSL certificates need to be added to the server. The server also needs to have a NTP client configured so that the time remains synchronised. 
 
 ### Adding a devel user
 The following steps describe how to add a new devel user account to a Centos server. These steps have been adapted from [this tutorial about creating a sudo user on Centos](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-centos-quickstart).
