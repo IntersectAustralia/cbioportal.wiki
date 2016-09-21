@@ -14,6 +14,8 @@ To authorise a user to be able to view a study, refer to the page on [[Authorisi
 
 To add pathology reports for study samples and CA125 plots for patients, refer to the page on [[Adding Pathology Reports and CA125 Plots]].
 
+For instructions on how to to import a data study into cBioPortal, refer to the page on [[Importing Study Data]].
+
 ## Important Notes
 
 ### Code Syntax
