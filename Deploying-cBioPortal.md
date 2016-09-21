@@ -267,6 +267,11 @@ service_shared_secret: "BqXOXZ3v8hqJrwC3i1jadl6zvgDnh75O"
    internal_path_report_root: "/data/pathology_reports"
    ```
 
+* Similar to the internal pathology reports, in order for cBioPortal to be able to service internal CA125 plots it needs to know where the CA125 plot root directory is. This is done by adding the following line to the extra variables YAML file, with the appropriate path substituted in. If the specified directory doesn't exist on the server prior to running the deployment script then it will be automatically created as part of the deployment process. Ensure that you remember this path as it will required to be able to remotely copy ca125 plot files to the server.
+   ```
+   internal_ca125_plot_root: "/data/ca125_plots"
+   ```
+
 * As cBioPortal must contain some data study in order to be usable, the sample study included with cBioPortal can be loaded when deploying by adding the following line to the extra variables YAML file before running the deployment script.
    ```
    load_sample_study: true
