@@ -318,5 +318,13 @@ fatal: [cbioportal-test.intersect.org.au]: FAILED! => {"failed": true, "msg": "U
 ```
 If this is the case, this error may be resolved by downgrading the installed version of the cryptography package.
 ```
-$ pip install cryptography==1.2.1
+$ sudo pip install cryptography==1.2.1
+```
+
+Another error 
+```
+Requirement.parse('pyasn1>=0.1.7'), set(['paramiko']))
+In this case you need to upgrade the package
+$sudo pip install pyasn1 --upgrade
+
 ```
