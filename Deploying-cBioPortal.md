@@ -77,7 +77,7 @@ The following steps describe how to set the hostname of the server. This is requ
         Machine ID: b5470b10ccfd49ed8e4a3b0e953a53c3
            Boot ID: f79de79e2dac4670bddfe528e826b61f
     Virtualization: oracle
-  Operating System: CentOS Linux 7 (Core)
+    Operating System: CentOS Linux 7 (Core)
        CPE OS Name: cpe:/o:centos:centos:7
             Kernel: Linux 3.10.0-229.1.2.el7.x86_64
       Architecture: x86_64
